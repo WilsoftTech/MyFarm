@@ -1,0 +1,27 @@
+
+> myfarm@0.1.0 build
+> prisma generate && next build --webpack
+
+npm.cmd : Loaded Prisma config from prisma.config.ts.
+At line:16 char:1
++ npm.cmd run build -- --webpack *> .cache/phase16/build-webpack.log; $ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Loaded Prisma c...isma.config.ts.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+
+Prisma schema loaded from prisma\schema.prisma.
+
+✔ Generated Prisma Client (7.10.0) to .\src\generated\prisma in 656ms
+
+▲ Next.js 16.4.6 (webpack)
+- Environments: .env.local
+✓ Running next.config.ts took 44ms
+
+  Creating an optimized production build ...
+Failed to compile.
+
+Error: EPERM: operation not permitted, mkdir 'D:\Myfarm\.next\server\app\api\v1\farms\[farmId]\seasons\[seasonId]'
+
+
+> Build failed because of webpack errors

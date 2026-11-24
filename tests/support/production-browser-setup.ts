@@ -53,6 +53,15 @@ export default async function setup() {
     const cleanup = new Client({ connectionString: url }); await cleanup.connect();
     try {
       await cleanup.query("BEGIN");
+      // Market children reference farm inventory; remove only this fixture's trade graph first.
+      const marketUsers=Object.values(users);
+      const marketOrders=(await cleanup.query('SELECT o.id FROM "MarketOrder" o JOIN "MarketOffer" s ON s.id=o."offerId" JOIN "MarketRequest" r ON r.id=o."requestId" WHERE s."createdBy"=ANY($1::uuid[]) OR r."createdBy"=ANY($1::uuid[])',[marketUsers])).rows.map(row=>row.id);
+      await cleanup.query('DELETE FROM "StockMovement" WHERE "marketOrderId"=ANY($1::uuid[])',[marketOrders]);
+      await cleanup.query('DELETE FROM "MarketCollection" WHERE "orderId"=ANY($1::uuid[])',[marketOrders]);
+      await cleanup.query('DELETE FROM "MarketOrder" WHERE id=ANY($1::uuid[])',[marketOrders]);
+      await cleanup.query('DELETE FROM "MarketOffer" WHERE "createdBy"=ANY($1::uuid[])',[marketUsers]);
+      await cleanup.query('DELETE FROM "MarketRequest" WHERE "createdBy"=ANY($1::uuid[])',[marketUsers]);
+      await cleanup.query('DELETE FROM "MarketCommand" WHERE "actorId"=ANY($1::uuid[])',[marketUsers]);
       for (const table of ["PilotUsageEvent", "VoiceExpenseDraft", "AssistantQuestion", "AssistantUsage", "FarmInsight", "BatchFeedItem", "RecordPhoto", "ProductionActivity", "ActivityRecurrence", "StockMovement", "StockAdjustment", "StockOperation", "ProductionEvent", "Harvest", "InventoryItem", "StorageLocation", "AccountingReversal", "PaymentAllocation", "PaymentRecord", "AccountingRecord", "CropCycle", "PoultryBatch", "Enterprise", "Season", "Plot", "FarmMember", "Farm"]) await cleanup.query(`DELETE FROM "${table}" WHERE "tenantId" = ANY($1::uuid[])`, [Object.values(tenants)]);
       await cleanup.query('DELETE FROM "AuditEvent" WHERE "actorId" = ANY($1::uuid[])', [Object.values(users)]);
       await cleanup.query('DELETE FROM "FarmerProfile" WHERE "farmerId" = ANY($1::uuid[])', [Object.values(farmers)]);

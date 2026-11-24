@@ -10,7 +10,9 @@ const cell = (column: ExportColumn, index: number) =>
   (column.kind === "time" ? `to_char(${column.sql} AT TIME ZONE 'UTC', ${ISO})` : `${column.sql}::text`) + ` AS c${index}`;
 /** Built only from the fixed catalog; the farm, tenant and (for "mine") the person exporting are bound parameters. */
 function tableSql(file: ExportFile): string {
-  const where = file.scope === "self" ? `"id" = $1::uuid AND "tenantId" = $2::uuid`
+  const where = file.scope === "market-order" ? `EXISTS(SELECT 1 FROM "MarketOffer" mo WHERE mo.id="MarketOrder"."offerId" AND mo."farmId"=$1::uuid AND mo."tenantId"=$2::uuid)`
+    : file.scope === "market-collection" ? `EXISTS(SELECT 1 FROM "MarketOrder" mr JOIN "MarketOffer" mo ON mo.id=mr."offerId" WHERE mr.id="MarketCollection"."orderId" AND mo."farmId"=$1::uuid AND mo."tenantId"=$2::uuid)`
+    : file.scope === "self" ? `"id" = $1::uuid AND "tenantId" = $2::uuid`
     : file.scope === "mine" ? `"farmId" = $1::uuid AND "tenantId" = $2::uuid AND "actorId" = $3::uuid` : `"farmId" = $1::uuid AND "tenantId" = $2::uuid`;
   return `SELECT ${file.columns.map(cell).join(", ")} FROM "${file.table}" WHERE ${where}${file.only ? " AND " + file.only : ""} ORDER BY "createdAt", "id"`;
 }

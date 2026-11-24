@@ -1,13 +1,13 @@
 # Authentication and authorization
 
 <!-- MYFARM-STATUS-START -->
-- Documentation review: REVIEWED - affected Phase 15 scope, ownership, current access, ledger and connectivity behavior; historical evidence retained below.
-- Implementation status: Phase 15 COMPLETED - 7/7 software tasks locally verified; conditional phase acceptance pending.
-- Last reviewed: 2026-11-24 (Africa/Nairobi).
-- Related phase/task IDs: MYF-P15-T001 through T007; D-P15-001 and D-P15-002; earlier references retained in dated sections.
-- Verified completed work: Phase 15 acceptance, cumulative local quality/browser/integration, zero drift and actual recovery checks pass; see closeout for counts and limits.
-- Remaining work/blockers: P15-C1 through C4; owner acceptance, hosted CI/rollout and inherited release conditions remain separate.
-- Evidence/report links: [Phase 15 closeout](../reports/phase-15-closeout-2026-11-24.md).
+- Documentation review: REVIEWED - final Phase 16 ownership, source locks, exact arithmetic/receipts, farm calendar and online recovery.
+- Implementation status: REFERENCE ONLY - Phase 16 software locally verified at 7/7, conditional release gates retained.
+- Last reviewed: 2026-11-25 (Africa/Nairobi).
+- Related phase/task IDs: MYF-P16-T001 through T007; D-P16-003 and D-P16-004.
+- Verified completed work: Current scope and cumulative local evidence are in the Phase 16 closeout; historical bodies retained below.
+- Remaining work/blockers: P16-C1 through C4; owner/hosted/operational/inherited release acceptance remains separate.
+- Evidence/report links: [Phase 16 closeout](../reports/phase-16-closeout-2026-11-25.md).
 <!-- MYFARM-STATUS-END -->
 
 Authentication provider is Supabase Auth (approved by user); existing-account email/password foundation implemented. Recovery and final credential/shared-device policy remain Q03. Investigate farmer phone availability, shared devices and language; do not assume email-only accounts. Session security needs secure/HttpOnly cookies, appropriate SameSite, expiry/rotation/revocation and CSRF/origin protections for cookie-authenticated mutations.
@@ -74,3 +74,8 @@ Named owner consent grants farm-specific officer permissions independently of Fa
 ## Phase 15 organization implementation - 2026-11-24
 
 Institutional MANAGER/FARMER/AGENT/BUYER roles require active accounts and accepted CooperativeMember rows, independently of foundational roles. Managers invite existing users; targets accept; owners separately confirm sharing. Canonical lowercase UUIDs prevent splitting the organization lock/receipt namespace. After acquiring the transaction lock, services reload current authorization. Institutional agents do not acquire Phase 14 visit privileges by role. Browser-table access stays denied; the existing trusted shared-runtime role still relies on application end-user scoping. [Implementation, verification and release limits](../reports/phase-15-closeout-2026-11-24.md).
+
+
+## Phase 16 market implementation - 2026-11-25
+
+Supply requires the current farm owner or an accepted organization manager; business demand/acceptance requires accepted MANAGER/BUYER membership. Market membership is not independent KYC. Buyers receive explicitly published commercial projections only, and order/receipt history is bilateral. Current roles and both approval actors are rechecked after transaction locks and on replay. The shared server runtime role remains trusted application infrastructure; its read policies are not end-user tenant isolation. Browser/Data API roles have no table grants. [Verified scope and release conditions](../reports/phase-16-closeout-2026-11-25.md).

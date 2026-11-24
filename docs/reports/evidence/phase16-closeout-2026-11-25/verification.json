@@ -1,0 +1,126 @@
+{
+  "date": "2026-11-25",
+  "timezone": "Africa/Nairobi",
+  "environment": "Synthetic local PostgreSQL 17 and local Auth adapters; no hosted application/production claim",
+  "taskIds": [
+    "MYF-P16-T001",
+    "MYF-P16-T002",
+    "MYF-P16-T003",
+    "MYF-P16-T004",
+    "MYF-P16-T005",
+    "MYF-P16-T006",
+    "MYF-P16-T007"
+  ],
+  "verdict": "PASS WITH CONDITIONS - LOCAL VERIFICATION",
+  "checks": [
+    {
+      "command": "npm.cmd run lint",
+      "result": "PASS",
+      "exitCode": 0,
+      "log": "lint-final-verified.log"
+    },
+    {
+      "command": "npm.cmd run typecheck",
+      "result": "PASS",
+      "exitCode": 0,
+      "log": "typecheck-verified.log"
+    },
+    {
+      "command": "npm.cmd run check:boundaries",
+      "result": "PASS",
+      "exitCode": 0,
+      "log": "boundaries-verified.log"
+    },
+    {
+      "command": "npm.cmd test -- --maxWorkers=2",
+      "result": "PASS",
+      "exitCode": 0,
+      "log": "unit-verified.log",
+      "tests": 1532
+    },
+    {
+      "command": "$env:TZ='Africa/Nairobi'; node node_modules/vitest/vitest.mjs run --project integration",
+      "result": "PASS",
+      "exitCode": 0,
+      "log": "integration-verified.log",
+      "tests": 507
+    },
+    {
+      "command": "$env:TZ='Africa/Nairobi'; node node_modules/vitest/vitest.mjs run --project integration tests/integration/market-linkages.test.ts tests/integration/cooperatives.test.ts tests/integration/stock-operations.test.ts tests/integration/farm-export.test.ts",
+      "result": "PASS",
+      "exitCode": 0,
+      "log": "non-utc-final.log",
+      "tests": 56
+    },
+    {
+      "command": "node node_modules/prisma/build/index.js migrate diff --from-config-datasource --to-schema prisma/schema.prisma --exit-code",
+      "result": "PASS",
+      "exitCode": 0,
+      "log": "drift-verified.log"
+    },
+    {
+      "command": "node tests/support/phase16-recovery.mjs",
+      "result": "PASS",
+      "exitCode": 0,
+      "log": "recovery-verified.log"
+    },
+    {
+      "command": "npm.cmd run build (normal final build outside sandbox)",
+      "result": "PASS",
+      "exitCode": 0,
+      "log": "normal-build-verified.log"
+    },
+    {
+      "command": "npm.cmd run build (local signed-in fixture URL/key overrides outside sandbox)",
+      "result": "PASS",
+      "exitCode": 0,
+      "log": "fixture-build-verified.log"
+    },
+    {
+      "command": "node node_modules/@playwright/test/cli.js test --workers=1 --output=.cache/phase16-final/anonymous-artifacts --reporter=line",
+      "result": "PASS",
+      "exitCode": 0,
+      "log": "anonymous-browser.log",
+      "tests": 96
+    },
+    {
+      "command": "node node_modules/@playwright/test/cli.js test --config playwright.production.config.ts --output=.cache/phase16-final/signed-in-artifacts --reporter=line",
+      "result": "PASS",
+      "exitCode": 0,
+      "log": "signed-in-browser.log",
+      "tests": 278
+    },
+    {
+      "command": "node node_modules/@playwright/test/cli.js test tests/browser/market-ui.spec.ts --config playwright.production.config.ts --output=.cache/phase16-final/market-browser-verified-artifacts --reporter=line",
+      "result": "PASS",
+      "exitCode": 0,
+      "log": "market-browser-verified.log",
+      "tests": 4
+    },
+    {
+      "command": "canonical migration checksums and runtime/browser privilege catalog validation",
+      "result": "PASS",
+      "exitCode": 0,
+      "evidence": "migration-history.json"
+    },
+    {
+      "command": "changed-document local links, 217-document review metadata inventory and source preservation",
+      "result": "PASS",
+      "exitCode": 0,
+      "evidence": "document-validation.json"
+    },
+    {
+      "command": "git diff --check",
+      "result": "PASS",
+      "exitCode": 0,
+      "log": "diff-final.log"
+    }
+  ],
+  "notRun": [
+    "Final-head hosted CI/publication",
+    "Hosted migration/provider application and live application acceptance",
+    "Real phones/business/KYC acceptance",
+    "Production deployment"
+  ],
+  "browserCheckpointLimit": "The 278-test full browser checkpoint preceded final clock/calendar and presentation audit fixes. Current-code 507 integration/1532 unit-component tests, both builds and focused desktop/mobile market acceptance pass after those fixes."
+}

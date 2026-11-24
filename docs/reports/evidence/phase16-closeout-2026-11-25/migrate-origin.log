@@ -1,0 +1,22 @@
+node : Loaded Prisma config from prisma.config.ts.
+At line:8 char:146
++ ... TABASE_URL; node node_modules/prisma/build/index.js migrate deploy *> ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Loaded Prisma c...isma.config.ts.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+
+Prisma schema loaded from prisma\schema.prisma.
+Datasource "db": PostgreSQL database "myfarm_phase01_test", schema "public" at "127.0.0.1:55486"
+
+31 migrations found in prisma/migrations
+
+Applying migration `20261125000200_market_stock_origin`
+
+The following migration(s) have been applied:
+
+migrations/
+  └─ 20261125000200_market_stock_origin/
+    └─ migration.sql
+
+All migrations have been successfully applied.

@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-24",
+  "timezone": "Africa/Nairobi",
+  "scope": "Progress recheck; T001 partial, 0/7 full tasks; Q25 pending",
+  "checks": [
+    {
+      "command": "node node_modules/vitest/vitest.mjs run --project unit tests/unit/market-availability.test.ts",
+      "result": "PASS",
+      "exitCode": 0,
+      "tests": 22,
+      "log": "availability.log"
+    },
+    {
+      "command": "npm.cmd run lint",
+      "result": "PASS",
+      "exitCode": 0,
+      "log": "lint.log"
+    },
+    {
+      "command": "npm.cmd run typecheck",
+      "result": "PASS",
+      "exitCode": 0,
+      "log": "typecheck.log"
+    },
+    {
+      "command": "npm.cmd test",
+      "result": "PASS",
+      "exitCode": 0,
+      "tests": 1518,
+      "files": 93,
+      "log": "tests.log"
+    },
+    {
+      "command": "npm.cmd run check:boundaries",
+      "result": "PASS",
+      "exitCode": 0,
+      "log": "boundaries.log"
+    },
+    {
+      "command": "npm.cmd run build (sandbox)",
+      "result": "FAIL",
+      "exitCode": 1,
+      "reason": "Turbopack CSS worker exited before connection",
+      "log": "build.log"
+    },
+    {
+      "command": "npm.cmd run build (fresh cache, outside sandbox)",
+      "result": "PASS",
+      "log": "build-final.log",
+      "exitCode": 0
+    },
+    {
+      "command": "git diff --check",
+      "result": "PASS",
+      "exitCode": 0
+    },
+    {
+      "command": "integration/E2E/migration/restore",
+      "result": "NOT RUN",
+      "reason": "No market service, database, route or screen introduced. Required before phase closure."
+    }
+  ],
+  "sourceSha256": {
+    "src/modules/market-linkages/contracts/availability.ts": "75e7cc1ad62fbb4e3fee423e6028a19632c641a634a88d4d021c7584a8e0dd45",
+    "src/modules/market-linkages/domain/availability.ts": "6b17385f6317441704d5b5558428131d88c36721c0f166e81a3621e0cd3e8f2f",
+    "tests/unit/market-availability.test.ts": "453f7abdab288fd47fbca3f8bb57044e3bf08113112240968b6afed8b75118a3"
+  }
+}

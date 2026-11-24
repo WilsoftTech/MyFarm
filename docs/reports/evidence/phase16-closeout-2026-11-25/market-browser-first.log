@@ -1,0 +1,152 @@
+node : [WebServer] (node:5764) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+At line:2 char:101
++ ... se01_test'; node node_modules/@playwright/test/cli.js test tests/brow ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([WebServer] (no... env being set.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+
+[WebServer] (node:18204) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 4 tests using 1 worker
+
+(node:308) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+
+[1/4] [desktop] › tests\browser\market-ui.spec.ts:37:1 › RFQ to published supply, exact reservation, joint pickup and immutable receipt
+  1) [desktop] › tests\browser\market-ui.spec.ts:37:1 › RFQ to published supply, exact reservation, joint pickup and immutable receipt
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: 201
+
+      31 |  const store=await db.storageLocation.create({data:{...s,name:"Market store "+crypto.randomUUID(),nameKey:crypto.randomUUID()}});
+      32 |  const item=await db.inventoryItem.create({data:{...s,name:"Maize",kind:"CROP",unit:"KG",cropCycleId:cycle.id}});
+    > 33 |  await signIn(context,"a");const stock=await context.request.post(`/api/v1/farms/${f.farms.a}/stock-operations`,{headers:{Origin:"http://127.0.0.1:3102"},data:{requestId:crypto.randomUUID(),itemId:item.id,locationId:store.id,type:"ADJUSTMENT",direction:"IN",quantity:"1250",unit:"KG",occurredOn:today(),reason:"Confirmed physical market stock"}});expect(stock.status()).toBe(200);
+         |                                                                                                                                                                                                                                                                                                                                                                                   ^
+      34 |  await signIn(context,"b");const created=await context.request.post("/api/v1/cooperatives",{headers:{Origin:"http://127.0.0.1:3102"},data:{requestId:crypto.randomUUID(),confirmed:true,organizationId:org,name:"Market buyer"}});expect(created.status()).toBe(200);
+      35 |  return{item,store};
+      36 | }
+        at seed (D:\Myfarm\tests\browser\market-ui.spec.ts:33:371)
+        at D:\Myfarm\tests\browser\market-ui.spec.ts:38:10
+
+    Error Context: .cache\phase16-final\market-browser-artifacts\market-ui-RFQ-to-published-e8091-ickup-and-immutable-receipt-desktop\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    .cache\phase16-final\market-browser-artifacts\market-ui-RFQ-to-published-e8091-ickup-and-immutable-receipt-desktop\trace.zip
+    Usage:
+
+        npx playwright show-trace .cache\phase16-final\market-browser-artifacts\market-ui-RFQ-to-published-e8091-ickup-and-immutable-receipt-desktop\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:5472) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+
+[2/4] [desktop] › tests\browser\market-ui.spec.ts:58:1 › market review survives response loss/reload; other accounts and offline writes are refused
+  2) [desktop] › tests\browser\market-ui.spec.ts:58:1 › market review survives response loss/reload; other accounts and offline writes are refused
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: 201
+
+      31 |  const store=await db.storageLocation.create({data:{...s,name:"Market store "+crypto.randomUUID(),nameKey:crypto.randomUUID()}});
+      32 |  const item=await db.inventoryItem.create({data:{...s,name:"Maize",kind:"CROP",unit:"KG",cropCycleId:cycle.id}});
+    > 33 |  await signIn(context,"a");const stock=await context.request.post(`/api/v1/farms/${f.farms.a}/stock-operations`,{headers:{Origin:"http://127.0.0.1:3102"},data:{requestId:crypto.randomUUID(),itemId:item.id,locationId:store.id,type:"ADJUSTMENT",direction:"IN",quantity:"1250",unit:"KG",occurredOn:today(),reason:"Confirmed physical market stock"}});expect(stock.status()).toBe(200);
+         |                                                                                                                                                                                                                                                                                                                                                                                   ^
+      34 |  await signIn(context,"b");const created=await context.request.post("/api/v1/cooperatives",{headers:{Origin:"http://127.0.0.1:3102"},data:{requestId:crypto.randomUUID(),confirmed:true,organizationId:org,name:"Market buyer"}});expect(created.status()).toBe(200);
+      35 |  return{item,store};
+      36 | }
+        at seed (D:\Myfarm\tests\browser\market-ui.spec.ts:33:371)
+        at D:\Myfarm\tests\browser\market-ui.spec.ts:59:2
+
+    Error Context: .cache\phase16-final\market-browser-artifacts\market-ui-market-review-su-2469a--offline-writes-are-refused-desktop\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    .cache\phase16-final\market-browser-artifacts\market-ui-market-review-su-2469a--offline-writes-are-refused-desktop\trace.zip
+    Usage:
+
+        npx playwright show-trace .cache\phase16-final\market-browser-artifacts\market-ui-market-review-su-2469a--offline-writes-are-refused-desktop\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:12548) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+
+[3/4] [mobile] › tests\browser\market-ui.spec.ts:37:1 › RFQ to published supply, exact reservation, joint pickup and immutable receipt
+  3) [mobile] › tests\browser\market-ui.spec.ts:37:1 › RFQ to published supply, exact reservation, joint pickup and immutable receipt
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: 201
+
+      31 |  const store=await db.storageLocation.create({data:{...s,name:"Market store "+crypto.randomUUID(),nameKey:crypto.randomUUID()}});
+      32 |  const item=await db.inventoryItem.create({data:{...s,name:"Maize",kind:"CROP",unit:"KG",cropCycleId:cycle.id}});
+    > 33 |  await signIn(context,"a");const stock=await context.request.post(`/api/v1/farms/${f.farms.a}/stock-operations`,{headers:{Origin:"http://127.0.0.1:3102"},data:{requestId:crypto.randomUUID(),itemId:item.id,locationId:store.id,type:"ADJUSTMENT",direction:"IN",quantity:"1250",unit:"KG",occurredOn:today(),reason:"Confirmed physical market stock"}});expect(stock.status()).toBe(200);
+         |                                                                                                                                                                                                                                                                                                                                                                                   ^
+      34 |  await signIn(context,"b");const created=await context.request.post("/api/v1/cooperatives",{headers:{Origin:"http://127.0.0.1:3102"},data:{requestId:crypto.randomUUID(),confirmed:true,organizationId:org,name:"Market buyer"}});expect(created.status()).toBe(200);
+      35 |  return{item,store};
+      36 | }
+        at seed (D:\Myfarm\tests\browser\market-ui.spec.ts:33:371)
+        at D:\Myfarm\tests\browser\market-ui.spec.ts:38:10
+
+    Error Context: .cache\phase16-final\market-browser-artifacts\market-ui-RFQ-to-published-e8091-ickup-and-immutable-receipt-mobile\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    .cache\phase16-final\market-browser-artifacts\market-ui-RFQ-to-published-e8091-ickup-and-immutable-receipt-mobile\trace.zip
+    Usage:
+
+        npx playwright show-trace .cache\phase16-final\market-browser-artifacts\market-ui-RFQ-to-published-e8091-ickup-and-immutable-receipt-mobile\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:4256) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+
+[4/4] [mobile] › tests\browser\market-ui.spec.ts:58:1 › market review survives response loss/reload; other accounts and offline writes are refused
+  4) [mobile] › tests\browser\market-ui.spec.ts:58:1 › market review survives response loss/reload; other accounts and offline writes are refused
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: 201
+
+      31 |  const store=await db.storageLocation.create({data:{...s,name:"Market store "+crypto.randomUUID(),nameKey:crypto.randomUUID()}});
+      32 |  const item=await db.inventoryItem.create({data:{...s,name:"Maize",kind:"CROP",unit:"KG",cropCycleId:cycle.id}});
+    > 33 |  await signIn(context,"a");const stock=await context.request.post(`/api/v1/farms/${f.farms.a}/stock-operations`,{headers:{Origin:"http://127.0.0.1:3102"},data:{requestId:crypto.randomUUID(),itemId:item.id,locationId:store.id,type:"ADJUSTMENT",direction:"IN",quantity:"1250",unit:"KG",occurredOn:today(),reason:"Confirmed physical market stock"}});expect(stock.status()).toBe(200);
+         |                                                                                                                                                                                                                                                                                                                                                                                   ^
+      34 |  await signIn(context,"b");const created=await context.request.post("/api/v1/cooperatives",{headers:{Origin:"http://127.0.0.1:3102"},data:{requestId:crypto.randomUUID(),confirmed:true,organizationId:org,name:"Market buyer"}});expect(created.status()).toBe(200);
+      35 |  return{item,store};
+      36 | }
+        at seed (D:\Myfarm\tests\browser\market-ui.spec.ts:33:371)
+        at D:\Myfarm\tests\browser\market-ui.spec.ts:59:2
+
+    Error Context: .cache\phase16-final\market-browser-artifacts\market-ui-market-review-su-2469a--offline-writes-are-refused-mobile\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    .cache\phase16-final\market-browser-artifacts\market-ui-market-review-su-2469a--offline-writes-are-refused-mobile\trace.zip
+    Usage:
+
+        npx playwright show-trace .cache\phase16-final\market-browser-artifacts\market-ui-market-review-su-2469a--offline-writes-are-refused-mobile\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  4 failed
+    [desktop] › tests\browser\market-ui.spec.ts:37:1 › RFQ to published supply, exact reservation, joint pickup and immutable receipt
+    [desktop] › tests\browser\market-ui.spec.ts:58:1 › market review survives response loss/reload; other accounts and offline writes are refused
+    [mobile] › tests\browser\market-ui.spec.ts:37:1 › RFQ to published supply, exact reservation, joint pickup and immutable receipt
+    [mobile] › tests\browser\market-ui.spec.ts:58:1 › market review survives response loss/reload; other accounts and offline writes are refused

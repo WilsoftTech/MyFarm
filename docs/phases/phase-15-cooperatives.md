@@ -2,15 +2,15 @@
 
 <!-- MYFARM-STATUS-START -->
 - Documentation review: REVIEWED - approved Q24 scope, source P0745-P0769 and observed implementation/evidence.
-- Implementation status: COMPLETED - 7/7 software tasks locally verified; conditional phase acceptance pending.
+- Implementation status: CLOSED - owner accepted conditional closeout; 7/7 locally and hosted-CI verified.
 - Last reviewed: 2026-11-24 (Africa/Nairobi).
 - Related phase/task IDs: MYF-P15-T001 through T007; D-P15-001 through D-P15-003.
 - Verified completed work: Consented institutional roles, shared registry/location, declared estimates, procurement/stock/payment ledgers, origin references, reports and scoped UI acceptance.
-- Remaining work/blockers: P15-C1 through C4; owner acceptance, hosted CI/rollout and inherited release conditions remain separate.
+- Remaining work/blockers: P15-C1 resolved by final-commit CI and owner advancement; P15-C2 through C4 release conditions persist.
 - Evidence/report links: [Phase 15 closeout](../reports/phase-15-closeout-2026-11-24.md).
 <!-- MYFARM-STATUS-END -->
 
-Status: **SOFTWARE COMPLETE - 7/7 tasks locally verified**, 2026-11-24; **PASS WITH CONDITIONS - LOCAL VERIFICATION**. Owner phase acceptance and hosted rollout remain pending. Q24 is resolved for this scope under D-P15-002. [Implementation and limits](../reports/phase-15-closeout-2026-11-24.md). The proposal sections below are historical design; the closeout records the implemented subset. Farmer-declared forecasts, optional shared coordinates, institutional bookkeeping and origin references are delivered; payment execution and full custody remain later phases.
+Status: **CLOSED - 7/7 tasks**, owner accepted 2026-11-24 by instructing advancement to Phase 16; **PASS WITH CONDITIONS - LOCAL AND HOSTED CI VERIFICATION**. P15-C1 is resolved; P15-C2 through C4 persist. [Acceptance and final CI](../reports/phase-15-closeout-2026-11-24.md#owner-acceptance-and-hosted-ci---2026-11-24). Q24 remains resolved under D-P15-002; historical proposals below are bounded by the implemented scope in the closeout.
 
 ## A. Phase Overview
 
@@ -79,7 +79,7 @@ Loading announced; recoverable errors retain input and safe retry. Empty states 
 
 ## H. Implementation Tasks
 
-Execute these small stages sequentially after authorization. Field/model/provider policies remain proposals until affected decisions are resolved. Each capability separates contract/domain work, authorized service/evidence work, and user-visible acceptance. T001-T007 are locally verified; owner acceptance and hosted rollout remain pending.
+Execute these small stages sequentially after authorization. Field/model/provider policies remain proposals until affected decisions are resolved. Each capability separates contract/domain work, authorized service/evidence work, and user-visible acceptance. T001-T007 are locally verified and owner-accepted with final hosted CI; hosted rollout and P15-C2 through C4 remain pending.
 
 ### MYF-P15-T001 — Specify and implement domain contract for MYF-P15-R001
 

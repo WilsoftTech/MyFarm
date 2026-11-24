@@ -1,13 +1,13 @@
 COMPLETED, hosted CI verified, owner accepted 2026-11-09; AC004 PASS locally; Phase 0 gate rests on owner acceptance, not farmer evidence ([audit](reports/phase-08-closeout-2026-11-08.md)) |COMPLETED, hosted CI verified, owner accepted 2026-11-09; AC003 PASS locally ([audit](reports/phase-08-closeout-2026-11-08.md)) |COMPLETED, hosted CI verified, owner accepted 2026-11-09; AC002 PASS locally ([audit](reports/phase-08-closeout-2026-11-08.md)) |COMPLETED, hosted CI verified, owner accepted 2026-11-09; AC001 PASS locally ([audit](reports/phase-08-closeout-2026-11-08.md)) |# Requirements traceability
 
 <!-- MYFARM-STATUS-START -->
-- Documentation review: REVIEWED - Phase 14 R001/R002 and AC001/AC002 final local evidence; historical rows preserved.
-- Implementation status: REFERENCE ONLY - N/A.
-- Last reviewed: 2026-11-22 (Africa/Nairobi).
-- Related phase/task IDs: MYF-P14-R001/R002; MYF-P14-T001 through T007.
-- Verified completed work: Phase 14 T001-T007 software tasks locally verified (7/7); PASS WITH CONDITIONS - LOCAL VERIFICATION. Owner acceptance and hosted rollout remain pending.
-- Remaining work/blockers: Owner acceptance, hosted rollout and P14-C1 through C4 remain.
-- Evidence/report links: [Phase 14 closeout](reports/phase-14-closeout-2026-11-22.md).
+- Documentation review: REVIEWED - approved Q25 scope, final Phase 16 implementation and evidence-backed closeout.
+- Implementation status: REFERENCE ONLY - Phase 16 COMPLETED - 100% (7/7 software tasks), PASS WITH CONDITIONS - LOCAL VERIFICATION.
+- Last reviewed: 2026-11-25 (Africa/Nairobi).
+- Related phase/task IDs: MYF-P16-T001 through T007; D-P16-003 and D-P16-004.
+- Verified completed work: Exact supply/demand, source-protected holds, bilateral collection/disputes/immutable receipts, scoped export and cumulative local checks.
+- Remaining work/blockers: P16-C1 through C4; owner/hosted/operational and inherited release gates remain separate; no Phase 17 start.
+- Evidence/report links: [Phase 16 closeout](reports/phase-16-closeout-2026-11-25.md).
 <!-- MYFARM-STATUS-END -->
 
 Status date: 2026-10-08. Grouped explicit capabilities map to unique requirements/tasks/acceptance tests below. Phase0 is COMPLETED100% by owner acceptance, without empirical research verification. Phase1 is BLOCKED30.77% (4/13 verified tasks); Phases2–24 remain NOT STARTED0%. Proposed safeguards/schema are identified in phase F and [decisions](DECISION-LOG.md). Paragraph locators refer to [complete normalized source](reports/source-extract.md), not guessed page numbers.
@@ -144,15 +144,15 @@ Status date: 2026-10-08. Grouped explicit capabilities map to unique requirement
 
 | ID | Source | Requirement | Phase/task | Acceptance | Test expectation | Status |
 |---|---|---|---|---|---|---|
-| MYF-P15-R001 | P0747–P0756 | Connect organization agents/farmers/buyers to operations. | [Phase 15](phases/phase-15-cooperatives.md) / MYF-P15-T001, MYF-P15-T002, MYF-P15-T003 | MYF-P15-AC001: Explicit scope governs each relationship; buyers cannot see private farmer finances. | Consent revocation, foreign membership and least privilege. | T001-T003 and AC001 PASS locally; T007 audit complete. [Evidence](reports/phase-15-closeout-2026-11-24.md); owner acceptance/hosted rollout pending |
-| MYF-P15-R002 | P0757–P0769 | Registry, members, mapping, forecasts, aggregation, procurement, payment records, inventory, traceability references, reports, agents. | [Phase 15](phases/phase-15-cooperatives.md) / MYF-P15-T004, MYF-P15-T005, MYF-P15-T006 | MYF-P15-AC002: Eleven capabilities scoped; forecasts labeled; 17/21 interfaces defer provider settlement/full custody. | Membership, conservation, origin linkage and deferred-module contract tests. | T004-T006 and AC002 PASS locally in approved declared-estimate/bookkeeping/origin scope; T007 audit complete. [Evidence](reports/phase-15-closeout-2026-11-24.md); owner acceptance/hosted rollout pending |
+| MYF-P15-R001 | P0747–P0756 | Connect organization agents/farmers/buyers to operations. | [Phase 15](phases/phase-15-cooperatives.md) / MYF-P15-T001, MYF-P15-T002, MYF-P15-T003 | MYF-P15-AC001: Explicit scope governs each relationship; buyers cannot see private farmer finances. | Consent revocation, foreign membership and least privilege. | T001-T003 and AC001 PASS locally; T007 audit complete. [Evidence](reports/phase-15-closeout-2026-11-24.md); owner accepted conditional closeout; final hosted CI PASS; hosted rollout remains pending |
+| MYF-P15-R002 | P0757–P0769 | Registry, members, mapping, forecasts, aggregation, procurement, payment records, inventory, traceability references, reports, agents. | [Phase 15](phases/phase-15-cooperatives.md) / MYF-P15-T004, MYF-P15-T005, MYF-P15-T006 | MYF-P15-AC002: Eleven capabilities scoped; forecasts labeled; 17/21 interfaces defer provider settlement/full custody. | Membership, conservation, origin linkage and deferred-module contract tests. | T004-T006 and AC002 PASS locally in approved declared-estimate/bookkeeping/origin scope; T007 audit complete. [Evidence](reports/phase-15-closeout-2026-11-24.md); owner accepted conditional closeout; final hosted CI PASS; hosted rollout remains pending |
 
 ## Phase 16 Buyer and Market Linkages
 
 | ID | Source | Requirement | Phase/task | Acceptance | Test expectation | Status |
 |---|---|---|---|---|---|---|
-| MYF-P16-R001 | P0773–P0800 | Show produce quantity/grade/date and demand quantity/district/min grade; aggregate supply. | [Phase 16](phases/phase-16-market-linkages.md) / MYF-P16-T001, MYF-P16-T002, MYF-P16-T003 | MYF-P16-AC001: 1,250 kg=1.25 t against 20-tonne demand; count only eligible unreserved stock. | Unit conversion, expired offers, reservations and buyer visibility. | NOT STARTED |
-| MYF-P16-R002 | P0801–P0811 | RFQs/offers/orders/collection/weights/grading/digital receipts/buyer history. | [Phase 16](phases/phase-16-market-linkages.md) / MYF-P16-T004, MYF-P16-T005, MYF-P16-T006 | MYF-P16-AC002: Acceptance reserves atomically; receipt shows agreed measured quality/quantity. | Concurrent acceptance, cancellation, disputes, receipt replay and order access. | NOT STARTED |
+| MYF-P16-R001 | P0773–P0800 | Show produce quantity/grade/date and demand quantity/district/min grade; aggregate supply. | [Phase 16](phases/phase-16-market-linkages.md) / MYF-P16-T001, MYF-P16-T002, MYF-P16-T003 | MYF-P16-AC001: 1,250 kg=1.25 t against 20-tonne demand; count only eligible unreserved stock. | Unit conversion, expired offers, reservations and buyer visibility. | T001-T003 and AC001 PASS locally; T007 audit complete. [Evidence](reports/phase-16-closeout-2026-11-25.md); P16-C1 through C4 remain |
+| MYF-P16-R002 | P0801–P0811 | RFQs/offers/orders/collection/weights/grading/digital receipts/buyer history. | [Phase 16](phases/phase-16-market-linkages.md) / MYF-P16-T004, MYF-P16-T005, MYF-P16-T006 | MYF-P16-AC002: Acceptance reserves atomically; receipt shows agreed measured quality/quantity. | Concurrent acceptance, cancellation, disputes, receipt replay and order access. | T004-T006 and AC002 PASS locally; T007 audit complete. [Evidence](reports/phase-16-closeout-2026-11-25.md); P16-C1 through C4 remain |
 
 ## Phase 17 Payments and Farmer Wallet Ledger
 

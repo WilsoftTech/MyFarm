@@ -68,6 +68,14 @@ jobs:
         run: node tests/support/phase15-recovery.mjs
         env:
           MYFARM_TEST_CONTAINER: ${{ job.services.postgres.id }}
+      - name: Market stock and joint receipt verification outside UTC
+        run: npm run test:integration -- tests/integration/market-linkages.test.ts
+        env:
+          TZ: Africa/Nairobi
+      - name: Joint market receipt recovery rehearsal
+        run: node tests/support/phase16-recovery.mjs
+        env:
+          MYFARM_TEST_CONTAINER: ${{ job.services.postgres.id }}
       - run: npm run build
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e

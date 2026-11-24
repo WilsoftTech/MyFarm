@@ -1,0 +1,2 @@
+PASS: actual market dump/restore preserves RFQ/offer/order/collection/command records, issued receipt hash, 2.5 kg remaining stock with 2 kg actively held and 0.5 kg free, duplicate rejection and receipt immutability.
+PASS: actual dump/restore preserves membership/consent, estimates, procurement origin, exact stock/payment reconstruction, immutable ledger/receipt permissions, audit history, duplicate rejection and browser denial.

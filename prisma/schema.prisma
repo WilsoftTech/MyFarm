@@ -62,6 +62,13 @@ enum PoultryPurpose {
   BREEDING
 }
 model User {
+  marketOffers MarketOffer[]
+  marketRequests MarketRequest[]
+  marketOrders MarketOrder[]
+  marketCommands MarketCommand[]
+  marketSellerApprovals MarketCollection[] @relation("MarketSellerApproval")
+  marketBuyerApprovals MarketCollection[] @relation("MarketBuyerApproval")
+
   id String @id @default(uuid()) @db.Uuid
   authSubject String @unique @db.Uuid
   status AccountStatus @default(ACTIVE)
@@ -116,6 +123,9 @@ model User {
   receivedRegistrations OfficerRegistrationDraft[] @relation("RegistrationTarget")
 }
 model Organization {
+  marketOffers MarketOffer[]
+  marketRequests MarketRequest[]
+
   id String @id @default(uuid()) @db.Uuid
   name String @db.VarChar(120)
   kind OrganizationKind
@@ -647,6 +657,8 @@ model AccountingReversal {
 
 
 model StorageLocation {
+  marketOffers MarketOffer[]
+
   id String @id @default(uuid()) @db.Uuid
   tenantId String @db.Uuid
   farmId String @db.Uuid
@@ -669,6 +681,8 @@ model StorageLocation {
   incomingOperations StockOperation[] @relation("OperationDestination")
 }
 model InventoryItem {
+  marketOffers MarketOffer[]
+
   id String @id @default(uuid()) @db.Uuid
   tenantId String @db.Uuid
   farmId String @db.Uuid
@@ -733,6 +747,8 @@ model Harvest {
   cooperativeLots CooperativeLot[]
 }
 model StockMovement {
+  marketOrderId String? @unique @db.Uuid
+  marketOrder MarketOrder? @relation(fields:[marketOrderId],references:[id],onDelete:Restrict)
   id String @id @default(uuid()) @db.Uuid
   tenantId String @db.Uuid
   farmId String @db.Uuid
@@ -1491,6 +1507,8 @@ model CooperativeForecast {
   @@index([createdBy])
 }
 model CooperativeLot {
+  marketOffers MarketOffer[]
+
   id String @id @default(uuid()) @db.Uuid
   organizationId String @db.Uuid
   shareId String @db.Uuid
@@ -1558,4 +1576,118 @@ model CooperativeReceipt {
   actor User @relation(fields: [actorId], references: [id], onDelete: Restrict)
   @@unique([organizationId, requestId])
   @@index([actorId])
+}
+
+// Phase 16. Source fields are immutable; services authorize before source access.
+model MarketOffer {
+  id String @id @default(uuid()) @db.Uuid
+  createdBy String @db.Uuid
+  organizationId String? @db.Uuid
+  farmId String? @db.Uuid
+  tenantId String? @db.Uuid
+  itemId String? @db.Uuid
+  storageLocationId String? @db.Uuid
+  lotId String? @db.Uuid
+  location String @db.VarChar(120)
+  sourceKey String @db.VarChar(240)
+  sellerName String @db.VarChar(120)
+  product String @db.VarChar(120)
+  grade String @db.VarChar(80)
+  district String @db.VarChar(120)
+  quantity Decimal @db.Decimal(18,6)
+  unitPrice Decimal @db.Decimal(20,4)
+  currency String @db.VarChar(3)
+  availableOn DateTime @db.Date
+  expiresAt DateTime @db.Timestamptz(6)
+  closed Boolean @default(false)
+  version Int @default(1)
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  creator User @relation(fields:[createdBy], references:[id], onDelete:Restrict)
+  organization Organization? @relation(fields:[organizationId], references:[id], onDelete:Restrict)
+  item InventoryItem? @relation(fields:[itemId,farmId,tenantId], references:[id,farmId,tenantId], onDelete:Restrict)
+  storage StorageLocation? @relation(fields:[storageLocationId,farmId,tenantId], references:[id,farmId,tenantId], onDelete:Restrict)
+  lot CooperativeLot? @relation(fields:[lotId,organizationId], references:[id,organizationId], onDelete:Restrict)
+  orders MarketOrder[]
+  @@index([sourceKey])
+  @@index([organizationId,id])
+  @@index([farmId,tenantId,id])
+  @@index([createdBy])
+  @@index([closed,expiresAt,id])
+}
+model MarketRequest {
+  id String @id @default(uuid()) @db.Uuid
+  organizationId String @db.Uuid
+  createdBy String @db.Uuid
+  buyerName String @db.VarChar(120)
+  product String @db.VarChar(120)
+  grade String @db.VarChar(80)
+  district String @db.VarChar(120)
+  quantity Decimal @db.Decimal(18,6)
+  expiresAt DateTime @db.Timestamptz(6)
+  closed Boolean @default(false)
+  version Int @default(1)
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  creator User @relation(fields:[createdBy], references:[id], onDelete:Restrict)
+  organization Organization @relation(fields:[organizationId], references:[id], onDelete:Restrict)
+  orders MarketOrder[]
+  @@index([organizationId,id])
+  @@index([createdBy])
+  @@index([closed,expiresAt,id])
+}
+model MarketOrder {
+  movements StockMovement[]
+  id String @id @default(uuid()) @db.Uuid
+  createdBy String @db.Uuid
+  creator User @relation(fields:[createdBy],references:[id],onDelete:Restrict)
+  offerId String @db.Uuid
+  requestId String @db.Uuid
+  quantity Decimal @db.Decimal(18,6)
+  unitPrice Decimal @db.Decimal(20,4)
+  currency String @db.VarChar(3)
+  grade String @db.VarChar(80)
+  status String @db.VarChar(16)
+  reason String @default("") @db.VarChar(500)
+  holdUntil DateTime @db.Timestamptz(6)
+  version Int @default(1)
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  offer MarketOffer @relation(fields:[offerId], references:[id], onDelete:Restrict)
+  request MarketRequest @relation(fields:[requestId], references:[id], onDelete:Restrict)
+  collections MarketCollection[]
+  @@index([offerId,status,holdUntil])
+  @@index([requestId,id])
+}
+model MarketCollection {
+  id String @id @default(uuid()) @db.Uuid
+  orderId String @db.Uuid
+  sequence Int
+  quantity Decimal @db.Decimal(18,6)
+  unitPrice Decimal @db.Decimal(20,4)
+  grade String @db.VarChar(80)
+  collectedOn DateTime @db.Date
+  reason String @db.VarChar(500)
+  sellerApproved Boolean
+  buyerApproved Boolean
+  disputed Boolean @default(false)
+  cancel Boolean @default(false)
+  sellerActorId String? @db.Uuid
+  buyerActorId String? @db.Uuid
+  sellerActor User? @relation("MarketSellerApproval",fields:[sellerActorId],references:[id],onDelete:Restrict)
+  buyerActor User? @relation("MarketBuyerApproval",fields:[buyerActorId],references:[id],onDelete:Restrict)
+  receiptHash String? @unique @db.VarChar(64)
+  issuedAt DateTime? @db.Timestamptz(6)
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  order MarketOrder @relation(fields:[orderId], references:[id], onDelete:Restrict)
+  @@unique([orderId,sequence])
+}
+model MarketCommand {
+  id String @id @default(uuid()) @db.Uuid
+  actorId String @db.Uuid
+  requestId String @db.Uuid
+  requestHash String @db.VarChar(64)
+  payload Json
+  targetId String @db.Uuid
+  targetVersion Int
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  actor User @relation(fields:[actorId], references:[id], onDelete:Restrict)
+  @@unique([actorId,requestId])
 }

@@ -9,7 +9,7 @@ export interface ExportColumn { header: string; sql: string; kind?: ExportColumn
 export interface ExportFile {
   file: string; table: string;
   /** How rows are found: by farm, by the farm's own id, or by farm and the person exporting (rows private to them). */
-  scope: "farm" | "self" | "mine";
+  scope: "farm" | "self" | "mine" | "market-order" | "market-collection";
   /** A fixed extra condition written in code, never from a request. */
   only?: string;
   description: string; columns: readonly ExportColumn[];
@@ -20,6 +20,9 @@ const time = (header: string, sql = header) => col(header, sql, "time");
 const created = time("createdAt");
 
 export const EXPORT_FILES: readonly ExportFile[] = Object.freeze([
+  { file: "market-offers.csv",table:"MarketOffer",scope:"farm",description:"Commercial produce publications and withdrawals",columns:[col("offerId","id"),col("sellerName"),col("product"),col("grade"),col("district"),col("quantity"),col("unitPrice"),col("currency"),col("availableOn"),time("expiresAt"),col("closed"),created]},
+  { file: "market-orders.csv",table:"MarketOrder",scope:"market-order",description:"Bilateral market orders; bookkeeping remains separate",columns:[col("orderId","id"),col("offerId"),col("buyerRequestId","requestId"),col("quantity"),col("unitPrice"),col("currency"),col("grade"),col("status"),col("reason"),time("holdUntil"),created]},
+  { file: "market-collections.csv",table:"MarketCollection",scope:"market-collection",description:"All joint collection proposals, disputes and immutable receipt revisions",columns:[col("collectionId","id"),col("orderId"),col("sequence"),col("quantity"),col("unitPrice"),col("grade"),col("collectedOn"),col("reason"),col("cancel"),col("sellerApproved"),col("buyerApproved"),col("disputed"),col("receiptHash"),time("issuedAt"),created]},
   { file: "officer-registration-receipts.csv", table: "OfficerRegistrationDraft", scope: "farm", description: "Completed farmer-confirmed registration receipts, without copied profile data", columns: [col("draftId", "id"), time("acceptedAt"), created] },
   { file: "officer-visit-photos.csv", table: "OfficerVisitPhoto", scope: "farm", only: '"uploadedAt" IS NOT NULL', description: "Private photos attached to officer visits", columns: [col("photoId", "id"), col("visitId"), col("contentType"), col("byteSize"), col("sha256"), time("uploadedAt"), created] },
   // Owner-only farm export; officer account IDs and internal consent/request hashes stay out.
@@ -40,7 +43,7 @@ export const EXPORT_FILES: readonly ExportFile[] = Object.freeze([
   { file: "storage-locations.csv", table: "StorageLocation", scope: "farm", description: "Stores", columns: [col("locationId", "id"), col("name"), created] },
   { file: "stock-items.csv", table: "InventoryItem", scope: "farm", description: "Things kept in stock", columns: [col("itemId", "id"), col("name"), col("kind"), col("unit"), col("cropCycleId"), col("batchId"), created] },
   { file: "harvests.csv", table: "Harvest", scope: "farm", description: "Harvests", columns: [col("harvestId", "id"), col("harvestDate"), col("cropName"), col("cropCycleId"), col("plotId"), col("store", "storageLocationName"), col("itemId"), col("quantity"), col("unit"), col("grade"), col("lossQuantity"), created] },
-  { file: "stock-movements.csv", table: "StockMovement", scope: "farm", description: "Every change in stock", columns: [col("movementId", "id"), col("occurredOn"), col("itemId"), col("locationId"), col("quantityChange", "quantityDelta"), col("reason"), col("harvestId"), col("poultryProductionId", "productionEventId"), col("stockOperationId"), col("openingBatchId"), col("reversalOfId"), created] },
+  { file: "stock-movements.csv", table: "StockMovement", scope: "farm", description: "Every change in stock", columns: [col("movementId", "id"), col("occurredOn"), col("itemId"), col("locationId"), col("quantityChange", "quantityDelta"), col("reason"), col("harvestId"), col("poultryProductionId", "productionEventId"), col("stockOperationId"), col("marketOrderId"), col("openingBatchId"), col("reversalOfId"), created] },
   { file: "poultry-production.csv", table: "ProductionEvent", scope: "farm", description: "Eggs, birds and other poultry production", columns: [col("poultryProductionId", "id"), col("batchId"), col("occurredOn"), col("type"), col("quantity"), col("unit"), col("locationId"), col("note"), col("recordId", "accountingRecordId"), created] },
   { file: "stock-operations.csv", table: "StockOperation", scope: "farm", description: "Stock used, sold, moved or counted", columns: [col("stockOperationId", "id"), col("type"), col("occurredOn"), col("itemId"), col("locationId"), col("destinationLocationId"), col("quantity"), col("unit"), col("direction"), col("reason"), col("targetType"), col("targetId"), col("recordId", "accountingRecordId"), created] },
   { file: "stock-adjustments.csv", table: "StockAdjustment", scope: "farm", description: "Stock count corrections", columns: [col("adjustmentId", "id"), col("stockOperationId", "operationId"), col("reason"), created] },

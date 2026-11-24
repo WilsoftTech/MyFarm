@@ -1,0 +1,23 @@
+{
+  "prisma/migrations/20261125000100_market_linkages/migration.sql": {
+    "sha256": "45c0e7c1fbf93e3f4cca5dc9036862a820f6de98e6a7cd5dc15eb5577dbd3f8c",
+    "containsCRLF": false,
+    "bytes": 9144
+  },
+  "prisma/migrations/20261125000200_market_stock_origin/migration.sql": {
+    "sha256": "f27df358286f1b25c5fe00b8ff93ced12c659c8f9913c68c95dd1e39d2f83ec5",
+    "containsCRLF": false,
+    "bytes": 724
+  },
+  "prisma/migrations/20261125000300_market_calendar/migration.sql": {
+    "sha256": "681712cf882b35bc801b8e885ef2746595d1a981cb269c298c53e45afbfab117",
+    "containsCRLF": false,
+    "bytes": 848
+  },
+  "supabase/policies/market-runtime.sql": {
+    "sha256": "a5cf96aa5b3f0d4e81240cc6eed183577bcd19d6de4515a86813a10ad0826531",
+    "containsCRLF": false,
+    "bytes": 4648
+  },
+  "orderedProviderFiles": 23
+}

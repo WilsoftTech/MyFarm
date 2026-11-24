@@ -1,0 +1,42 @@
+
+> myfarm@0.1.0 test
+> vitest run --project unit --project component --maxWorkers=2
+
+
+ RUN  v5.0.3 D:/Myfarm
+
+ ❯ |component| tests/component/market-command.test.tsx (4 tests | 1 failed) 1839ms
+   × retains the exact market review after reload and uncertain save 961ms
+npm.cmd :
+At line:19 char:16
++ ... | python -; npm.cmd test -- --maxWorkers=2 *> .cache/phase16-final/un ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  |component| tests/component/market-command.test.tsx > retains the exact market review after reload and
+uncertain save
+AssertionError: expected '{"type":"CANCEL","asSide":"BUYER","or…' to be '{"requestId":"321aafd8-fe05-4f0c-aa62…' //
+Object.is equality
+
+Expected: "{"requestId":"321aafd8-fe05-4f0c-aa62-892c77440231","confirmed":true,"asSide":"BUYER","type":"CANCEL","order
+Id":"9483722a-a64f-4cbc-9498-73e69c339afe","expectedVersion":1,"reason":"Pickup cancelled together"}"
+Received: "{"type":"CANCEL","asSide":"BUYER","orderId":"9483722a-a64f-4cbc-9498-73e69c339afe","expectedVersion":1,"reas
+on":"Pickup cancelled together","requestId":"321aafd8-fe05-4f0c-aa62-892c77440231","confirmed":true}"
+
+ ❯ tests/component/market-command.test.tsx:16:326
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 94 passed (95)
+      Tests  1 failed | 1529 passed (1530)
+   Start at  01:22:48
+   Duration  85.44s (tests 42%, environment 32%, import 14%, setup 8%, transform 3%, worker 1%)
+
+Environment  |component| jsdom was created 25 times · 48.53s total, 37% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments

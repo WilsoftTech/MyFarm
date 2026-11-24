@@ -1,0 +1,69 @@
+{
+  "environment": "Synthetic loopback PostgreSQL 17 on port 55486",
+  "migrationCount": 32,
+  "migrations": [
+    {
+      "migration_name": "20261125000100_market_linkages",
+      "checksum": "45c0e7c1fbf93e3f4cca5dc9036862a820f6de98e6a7cd5dc15eb5577dbd3f8c",
+      "finished_at": "2026-11-24T22:11:27.743Z",
+      "rolled_back_at": null,
+      "artifactSha256": "45c0e7c1fbf93e3f4cca5dc9036862a820f6de98e6a7cd5dc15eb5577dbd3f8c"
+    },
+    {
+      "migration_name": "20261125000200_market_stock_origin",
+      "checksum": "f27df358286f1b25c5fe00b8ff93ced12c659c8f9913c68c95dd1e39d2f83ec5",
+      "finished_at": "2026-11-24T22:17:22.447Z",
+      "rolled_back_at": null,
+      "artifactSha256": "f27df358286f1b25c5fe00b8ff93ced12c659c8f9913c68c95dd1e39d2f83ec5"
+    },
+    {
+      "migration_name": "20261125000300_market_calendar",
+      "checksum": "681712cf882b35bc801b8e885ef2746595d1a981cb269c298c53e45afbfab117",
+      "finished_at": "2026-11-24T22:57:04.398Z",
+      "rolled_back_at": null,
+      "artifactSha256": "681712cf882b35bc801b8e885ef2746595d1a981cb269c298c53e45afbfab117"
+    }
+  ],
+  "grants": [
+    {
+      "relname": "MarketCollection",
+      "relrowsecurity": true,
+      "anon_read": false,
+      "browser_read": false,
+      "server_read": true,
+      "server_delete": false
+    },
+    {
+      "relname": "MarketCommand",
+      "relrowsecurity": true,
+      "anon_read": false,
+      "browser_read": false,
+      "server_read": true,
+      "server_delete": false
+    },
+    {
+      "relname": "MarketOffer",
+      "relrowsecurity": true,
+      "anon_read": false,
+      "browser_read": false,
+      "server_read": true,
+      "server_delete": false
+    },
+    {
+      "relname": "MarketOrder",
+      "relrowsecurity": true,
+      "anon_read": false,
+      "browser_read": false,
+      "server_read": true,
+      "server_delete": false
+    },
+    {
+      "relname": "MarketRequest",
+      "relrowsecurity": true,
+      "anon_read": false,
+      "browser_read": false,
+      "server_read": true,
+      "server_delete": false
+    }
+  ]
+}

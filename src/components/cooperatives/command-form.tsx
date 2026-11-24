@@ -5,7 +5,8 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { procurementTotal } from "@/modules/cooperatives/domain/operations";
 import { createCooperativeSchema, operationCommandSchema, relationshipCommandSchema } from "@/modules/cooperatives/contracts/cooperative";
-export interface Field { name: string; label: string; type?: "text" | "date" | "checkbox"; options?: { value: string; label: string }[]; optional?: boolean; initial?: string }
+import { marketCommandSchema } from "@/modules/market-linkages/contracts/market";
+export interface Field { name: string; label: string; type?: "text" | "date" | "checkbox" | "datetime-local"; options?: { value: string; label: string }[]; optional?: boolean; initial?: string }
 const messages: Record<string, string> = { FORBIDDEN: "Your access has changed. Reload to check your access. Your details are still here.", CONFLICT: "These details conflict with the current records. Reload and review before making a new request.", INVALID_INPUT: "Check quantities, dates and other details. Your details are still here.", RATE_LIMITED: "Too many attempts. Wait a minute, then retry the same review.", UNAUTHENTICATED: "Your session has ended. Sign in again, then retry." };
 /** A reviewed request remains identical through uncertain network failures. No success before commit. */
 interface CommandFormProps {
@@ -25,7 +26,7 @@ function ReviewedCommandForm({ actorId, title, endpoint, fixed = {}, fields = []
       try {
         const saved: unknown = JSON.parse(sessionStorage.getItem(recoveryKey) ?? "null");
         if (!saved || typeof saved !== "object" || !("review" in saved) || !("submitted" in saved)) return;
-        const parsed = endpoint === "/api/v1/cooperatives" ? createCooperativeSchema.safeParse(saved.review) : endpoint.endsWith("/relationships") ? relationshipCommandSchema.safeParse(saved.review) : operationCommandSchema.safeParse(saved.review);
+        const parsed = endpoint === "/api/v1/market" ? marketCommandSchema.safeParse(saved.review) : endpoint === "/api/v1/cooperatives" ? createCooperativeSchema.safeParse(saved.review) : endpoint.endsWith("/relationships") ? relationshipCommandSchema.safeParse(saved.review) : operationCommandSchema.safeParse(saved.review);
         if (parsed.success) { setReview(parsed.data); setUncertain(saved.submitted === true); setMessage("Recovered this tab’s exact review. Retry it to recover any saved result."); }
       } catch { /* A browser may deny session storage; saves check persistence before sending. */ }
     }
@@ -39,13 +40,24 @@ function ReviewedCommandForm({ actorId, title, endpoint, fixed = {}, fields = []
   function prepare(data: FormData) {
     const values: Record<string, string | number | boolean | null> = { ...fixed };
     for (const field of fields) values[field.name] = field.type === "checkbox" ? data.get(field.name) === "on" : String(data.get(field.name) ?? "").trim();
+    for (const field of fields.filter(field => field.type === "datetime-local")) {
+      const date = new Date(String(values[field.name]));
+      if (!Number.isFinite(date.getTime())) { setMessage("Choose a valid date and time."); return; }
+      values[field.name] = date.toISOString();
+    }
     if (values.type === "PROCURE" && !values.harvestId) values.harvestId = null;
     if (!values.type) values.organizationId = crypto.randomUUID();
     if (values.type === "PROCURE") {
       try { procurementTotal(String(values.quantity), String(values.unitPrice), String(values.unit)); }
       catch { setMessage("Check the quantity and price. Eggs and birds must be whole numbers, and the total must be greater than zero."); return; }
     }
-    const candidate = { ...values, requestId: crypto.randomUUID(), confirmed: true };
+    let candidate: Record<string, string | number | boolean | null> = { ...values, requestId: crypto.randomUUID(), confirmed: true };
+    if (endpoint === "/api/v1/market") {
+      const parsed = marketCommandSchema.safeParse(candidate);
+      if (!parsed.success) { setMessage("Check the quantities, dates and other details before reviewing."); return; }
+      // Use the same validated key order before the first send and after recovery.
+      candidate = parsed.data;
+    }
     if (!retain(candidate, false)) return;
     setReview(candidate); setUncertain(false); setMessage("");
   }

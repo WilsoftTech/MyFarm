@@ -1,13 +1,13 @@
 # Offline synchronization architecture
 
 <!-- MYFARM-STATUS-START -->
-- Documentation review: REVIEWED - affected Phase 15 scope, ownership, current access, ledger and connectivity behavior; historical evidence retained below.
-- Implementation status: Phase 15 COMPLETED - 7/7 software tasks locally verified; conditional phase acceptance pending.
-- Last reviewed: 2026-11-24 (Africa/Nairobi).
-- Related phase/task IDs: MYF-P15-T001 through T007; D-P15-001 and D-P15-002; earlier references retained in dated sections.
-- Verified completed work: Phase 15 acceptance, cumulative local quality/browser/integration, zero drift and actual recovery checks pass; see closeout for counts and limits.
-- Remaining work/blockers: P15-C1 through C4; owner acceptance, hosted CI/rollout and inherited release conditions remain separate.
-- Evidence/report links: [Phase 15 closeout](../reports/phase-15-closeout-2026-11-24.md).
+- Documentation review: REVIEWED - final Phase 16 ownership, source locks, exact arithmetic/receipts, farm calendar and online recovery.
+- Implementation status: REFERENCE ONLY - Phase 16 software locally verified at 7/7, conditional release gates retained.
+- Last reviewed: 2026-11-25 (Africa/Nairobi).
+- Related phase/task IDs: MYF-P16-T001 through T007; D-P16-003 and D-P16-004.
+- Verified completed work: Current scope and cumulative local evidence are in the Phase 16 closeout; historical bodies retained below.
+- Remaining work/blockers: P16-C1 through C4; owner/hosted/operational/inherited release acceptance remains separate.
+- Evidence/report links: [Phase 16 closeout](../reports/phase-16-closeout-2026-11-25.md).
 <!-- MYFARM-STATUS-END -->
 
 Offline farmer experience is mandatory by MVP Phase 8. Source P0456–P0479 requires expense/income/harvest/activity/task/photo recording and cached farm/record viewing; clientMutationId, deviceId, createdAt, updatedAt, syncStatus, version; six source states. Foundation prepares command boundaries, but complete sync is Phase 7.
@@ -76,3 +76,8 @@ Named owner consent grants farm-specific officer permissions independently of Fa
 ## Phase 15 organization implementation - 2026-11-24
 
 Institutional writes require online confirmation. Unreviewed offline inputs are explicitly unsaved. Exact reviewed commands are retained in actor/organization/form-partitioned tab sessionStorage before submission; storage failure prevents sending. A lost response locks editing until the same request recovers, and reload retains its request ID. Account changes remount the form and hide the prior actor review. No organization Dexie outbox, background replay or IndexedDB migration is added. Tab closure, storage eviction and device loss can lose recovery data; current revocation may refuse replay. Existing farmer/officer offline contracts remain unchanged. [Implementation, verification and release limits](../reports/phase-15-closeout-2026-11-24.md).
+
+
+## Phase 16 market implementation - 2026-11-25
+
+Market mutations require online confirmation; no market outbox, background replay or IndexedDB migration is added. The existing reviewed-command form retains validated account/endpoint/scope-specific requests in sessionStorage before sending. Canonical key order preserves the exact retry body through response loss and reload. Unknown outcomes remain locked for recovery; server authorization is always current. Tab closure, storage clearing/eviction or device loss may lose that review. An as-of market projection is not a stock guarantee; acceptance rechecks authoritative availability and expiry under locks. [Verified scope and release conditions](../reports/phase-16-closeout-2026-11-25.md).

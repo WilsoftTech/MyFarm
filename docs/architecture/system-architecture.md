@@ -1,13 +1,13 @@
 # System architecture
 
 <!-- MYFARM-STATUS-START -->
-- Documentation review: REVIEWED - affected Phase 15 scope, ownership, current access, ledger and connectivity behavior; historical evidence retained below.
-- Implementation status: Phase 15 COMPLETED - 7/7 software tasks locally verified; conditional phase acceptance pending.
-- Last reviewed: 2026-11-24 (Africa/Nairobi).
-- Related phase/task IDs: MYF-P15-T001 through T007; D-P15-001 and D-P15-002; earlier references retained in dated sections.
-- Verified completed work: Phase 15 acceptance, cumulative local quality/browser/integration, zero drift and actual recovery checks pass; see closeout for counts and limits.
-- Remaining work/blockers: P15-C1 through C4; owner acceptance, hosted CI/rollout and inherited release conditions remain separate.
-- Evidence/report links: [Phase 15 closeout](../reports/phase-15-closeout-2026-11-24.md).
+- Documentation review: REVIEWED - final Phase 16 ownership, source locks, exact arithmetic/receipts, farm calendar and online recovery.
+- Implementation status: REFERENCE ONLY - Phase 16 software locally verified at 7/7, conditional release gates retained.
+- Last reviewed: 2026-11-25 (Africa/Nairobi).
+- Related phase/task IDs: MYF-P16-T001 through T007; D-P16-003 and D-P16-004.
+- Verified completed work: Current scope and cumulative local evidence are in the Phase 16 closeout; historical bodies retained below.
+- Remaining work/blockers: P16-C1 through C4; owner/hosted/operational/inherited release acceptance remains separate.
+- Evidence/report links: [Phase 16 closeout](../reports/phase-16-closeout-2026-11-25.md).
 <!-- MYFARM-STATUS-END -->
 
 Baseline required by source/request: Next.js App Router/React/TypeScript PWA, server application services/domain/repositories, Prisma and PostgreSQL/Supabase, Vercel, private object storage, Dexie/IndexedDB and custom sync. Proposed deployment is one modular application, not microservices.
@@ -76,3 +76,8 @@ Six ephemeral synthetic forecast capabilities reuse current authorized farm/acti
 ## Phase 15 organization implementation - 2026-11-24
 
 The cooperatives module follows UI -> application service -> deterministic domain -> scoped Prisma repository. Organization pages/API use existing current-session authorization, private responses, SAVE limits and shared UI. Institutional role membership is distinct from private farm membership; no new provider or dependency is introduced. [Implementation, verification and release limits](../reports/phase-15-closeout-2026-11-24.md).
+
+
+## Phase 16 market implementation - 2026-11-25
+
+The market module follows authenticated UI/API -> application service -> exact domain rules -> Prisma transaction. It reuses current farm-owner and institutional membership checks, reviewed-command forms, source ledgers, decimal helpers and command/audit receipts. Its five additive models separate publications, demand, orders/holds, collection/receipt revisions and private retry commands. No provider or new dependency is introduced. [Verified scope and release conditions](../reports/phase-16-closeout-2026-11-25.md).

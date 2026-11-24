@@ -1,0 +1,16 @@
+
+> myfarm@0.1.0 test
+> vitest run --project unit --project component
+
+
+ RUN  v5.0.3 D:/Myfarm
+
+
+ Test Files  93 passed (93)
+      Tests  1518 passed (1518)
+   Start at  23:39:08
+   Duration  93.17s (environment 50%, tests 21%, import 14%, setup 12%, transform 3%)
+
+Environment  |component| jsdom was created 24 times · 208.34s total, 56% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments

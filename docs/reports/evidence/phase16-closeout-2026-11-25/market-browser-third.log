@@ -1,0 +1,36 @@
+
+node : [WebServer] (node:14676) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+At line:2 char:101
++ ... se01_test'; node node_modules/@playwright/test/cli.js test tests/brow ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([WebServer] (no... env being set.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+[WebServer] (node:15276) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 4 tests using 1 worker
+
+(node:2200) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[1/4] [desktop] › tests\browser\market-ui.spec.ts:37:1 › RFQ to published supply, exact reservation, joint pickup and immutable receipt
+[2/4] [desktop] › tests\browser\market-ui.spec.ts:61:1 › market review survives response loss/reload; other accounts and offline writes are refused
+[WebServer] {"event":"request_failed","requestId":"e6dda048-0e3a-4abf-9cba-013c3a0791ed","code":"FORBIDDEN"}
+
+[WebServer] {"event":"request_failed","requestId":"03eaa64c-aaf2-47a3-abe8-3c228356231c","code":"UNAUTHENTICATED"}
+
+(node:17760) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+
+[3/4] [mobile] › tests\browser\market-ui.spec.ts:37:1 › RFQ to published supply, exact reservation, joint pickup and immutable receipt
+[4/4] [mobile] › tests\browser\market-ui.spec.ts:61:1 › market review survives response loss/reload; other accounts and offline writes are refused
+[WebServer] {"event":"request_failed","requestId":"5ee56828-4c4d-425f-a617-73830b0dc122","code":"FORBIDDEN"}
+
+[WebServer] {"event":"request_failed","requestId":"08cd8599-2c74-4546-b089-20a0704b1225","code":"UNAUTHENTICATED"}
+
+  4 passed (22.3s)

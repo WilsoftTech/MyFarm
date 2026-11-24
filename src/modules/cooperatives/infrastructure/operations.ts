@@ -1,4 +1,5 @@
 import "server-only";
+import { protectOrganizationHolds } from "@/modules/market-linkages/infrastructure/holds";
 import type { Prisma, PrismaClient, CooperativeLot, CooperativeEntry } from "@/generated/prisma/client";
 import { FoundationError } from "@/modules/engineering-foundation/domain/errors";
 import { quantityUnits, quantityString } from "@/modules/harvest-inventory/domain/harvest";
@@ -66,11 +67,13 @@ export function operation(db: PrismaClient, actorId: string, organizationId: str
       operationId = lot.id;
       await append({ lotId: lot.id, kind: "STOCK", location: command.location, quantityDelta: command.quantity, amountDelta: "0", occurredOn: lot.occurredOn, reason: "PROCUREMENT" });
       const state = await ledger(tx, organizationId); organizationReport(state.lots, state.entries);
+      await protectOrganizationHolds(tx, organizationId);
       return { targetId: lot.id, version: lot.version };
     }
     if (command.type === "REVERSE") {
       const rows = await tx.cooperativeEntry.findMany({ where: { operationId: command.operationId, organizationId }, orderBy: { id: "asc" }, take: 3 });
       if (!rows.length || rows.length > 2 || rows.some(r => r.reversalOfId)) throw new FoundationError("FORBIDDEN");
+      if (await tx.marketOrder.findFirst({ where: { id: command.operationId, offer: { organizationId } } })) throw new FoundationError("FORBIDDEN");
       if (await tx.cooperativeEntry.findFirst({ where: { organizationId, reversalOfId: { in: rows.map(r => r.id) } } })) throw new FoundationError("CONFLICT");
       for (const row of rows) {
         const signedAmount = row.amountDelta.toString();
@@ -102,6 +105,7 @@ export function operation(db: PrismaClient, actorId: string, organizationId: str
       }
     }
     const state = await ledger(tx, organizationId); organizationReport(state.lots, state.entries);
+    await protectOrganizationHolds(tx, organizationId);
     return { targetId: operationId, version: 1 };
   });
 }

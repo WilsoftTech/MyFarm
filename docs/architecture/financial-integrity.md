@@ -1,13 +1,13 @@
 # Financial and inventory integrity
 
 <!-- MYFARM-STATUS-START -->
-- Documentation review: REVIEWED - affected Phase 15 scope, ownership, current access, ledger and connectivity behavior; historical evidence retained below.
-- Implementation status: Phase 15 COMPLETED - 7/7 software tasks locally verified; conditional phase acceptance pending.
-- Last reviewed: 2026-11-24 (Africa/Nairobi).
-- Related phase/task IDs: MYF-P15-T001 through T007; D-P15-001 and D-P15-002; earlier references retained in dated sections.
-- Verified completed work: Phase 15 acceptance, cumulative local quality/browser/integration, zero drift and actual recovery checks pass; see closeout for counts and limits.
-- Remaining work/blockers: P15-C1 through C4; owner acceptance, hosted CI/rollout and inherited release conditions remain separate.
-- Evidence/report links: [Phase 15 closeout](../reports/phase-15-closeout-2026-11-24.md).
+- Documentation review: REVIEWED - final Phase 16 ownership, source locks, exact arithmetic/receipts, farm calendar and online recovery.
+- Implementation status: REFERENCE ONLY - Phase 16 software locally verified at 7/7, conditional release gates retained.
+- Last reviewed: 2026-11-25 (Africa/Nairobi).
+- Related phase/task IDs: MYF-P16-T001 through T007; D-P16-003 and D-P16-004.
+- Verified completed work: Current scope and cumulative local evidence are in the Phase 16 closeout; historical bodies retained below.
+- Remaining work/blockers: P16-C1 through C4; owner/hosted/operational/inherited release acceptance remains separate.
+- Evidence/report links: [Phase 16 closeout](../reports/phase-16-closeout-2026-11-25.md).
 <!-- MYFARM-STATUS-END -->
 
 All authoritative money/quantity calculations are deterministic application/domain services. AI may explain returned values; it cannot invent balances, recognize revenue or post financial entries. Money uses exact decimals plus currency, explicit rounding and approved basis (Q09). Do not aggregate currencies or confuse household consumption, transfers and income.
@@ -54,3 +54,8 @@ Offline money entries go through the existing accounting service, so a lost resp
 ## Phase 15 organization implementation - 2026-11-24
 
 Organization procurement uses the existing exact four-place money and six-place quantity helpers. Price multiplication rounds half up once; overflows, mixed currencies, fractional birds/eggs, overpayment and negative effective-date stock are refused. One organization lot creates one acquisition entry, receipt and audit atomically. Store transfers and their reversals conserve quantity; payments never create stock/revenue. Reverse payments before reversing procurement. The organization ledger records its own accepted produce; no farmer stock/accounting deduction occurs and no provider payment is executed. [Implementation, verification and release limits](../reports/phase-15-closeout-2026-11-24.md).
+
+
+## Phase 16 market implementation - 2026-11-25
+
+Acceptance reserves exact KG quantities for 24 hours, respecting both confirmed source stock and unfilled demand. The market coordinator acquires sorted institutional locks, then the existing farm item lock; old stock mutations never acquire the market coordinator and inspect holds while holding their own source lock. Existing losses, sales, transfers, adjustments and reversals cannot deplete held stock. Current and future closing balances must support a present hold. Proposed/disputed collection retains its hold past the deadline. Two current, distinct parties confirm one exact measurement before a linked append-only stock movement and immutable receipt are issued atomically. Existing unilateral stock reversal cannot undo that trade. Corrections append receipt revisions, retain originals and keep the collected stock quantity unchanged; a changed quantity needs a newly agreed order. Trade value reuses exact quantity/money arithmetic and one half-up rounding. Market stock release does not automatically post duplicate financial entries or move funds. [Verified scope and release conditions](../reports/phase-16-closeout-2026-11-25.md).

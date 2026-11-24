@@ -1,13 +1,13 @@
 # Decision log
 
 <!-- MYFARM-STATUS-START -->
-- Documentation review: REVIEWED - Phase 12 T003-T010 implementation, full local audit and approved staged scope; historical evidence preserved.
-- Implementation status: REFERENCE ONLY - N/A.
-- Last reviewed: 2026-11-20 (Africa/Nairobi).
-- Related phase/task IDs: D-P12-001; D-P12-002; D-P12-003.
-- Verified completed work: Phase 11 closure accepted, P11-C4 explicitly confirmed, Phase 12 test-adapter start authorized.
-- Remaining work/blockers: Real speech/provider/privacy and measured-language policies remain decisions before dependent work; no hosted approval.
-- Evidence/report links: [Transition and verification](reports/phase-11-12-transition-2026-11-18.md).
+- Documentation review: REVIEWED - approved Q25 scope, final Phase 16 implementation and evidence-backed closeout.
+- Implementation status: REFERENCE ONLY - Phase 16 COMPLETED - 100% (7/7 software tasks), PASS WITH CONDITIONS - LOCAL VERIFICATION.
+- Last reviewed: 2026-11-25 (Africa/Nairobi).
+- Related phase/task IDs: MYF-P16-T001 through T007; D-P16-003 and D-P16-004.
+- Verified completed work: Exact supply/demand, source-protected holds, bilateral collection/disputes/immutable receipts, scoped export and cumulative local checks.
+- Remaining work/blockers: P16-C1 through C4; owner/hosted/operational and inherited release gates remain separate; no Phase 17 start.
+- Evidence/report links: [Phase 16 closeout](reports/phase-16-closeout-2026-11-25.md).
 <!-- MYFARM-STATUS-END -->
 
 Date: 2026-10-08, Africa/Nairobi. Human owner roles below are **unassigned**, not invented personnel. No field research has been verified. Phase1 local engineering/test evidence is in the current closeout. [ADRs](architecture/architecture-decisions.md) explain tradeoffs.
@@ -63,7 +63,7 @@ Q01 is **PARTIALLY RESOLVED**: user selected Rukungiri. Remaining components and
 | Q22 | Weather source/license, accuracy/location, growth-stage input, agronomic thresholds | Agronomic/product owner | 13 | Reviewed provider/rule/freshness contracts |
 | Q23 | Officer assignment/on-behalf onboarding/consent and offline revocation | Product/security owner | 14 | Current scoped grant model and denial/recovery tests |
 | Q24 | Organization vs private farmer ownership/sharing, procurement and forecasts | Product/domain/security owner | 15 | Approved D-P15-002: scoped consent, institutional bookkeeping and farmer-declared estimates; later custody/payment execution remain phased |
-| Q25 | Order reserve/expiry, delivery, buyer verification, weight/grade disputes | Commerce/product owner | 16 | State machine, stock reservation and bilateral access contract |
+| Q25 | RESOLVED for the scoped business market under D-P16-003: 24-hour holds, joint pickup/disputes, published fields and institutional buyers | Owner approved 2026-11-25 | 16 | State machine, source-lock reservation and bilateral receipt contract; independent KYC/provider execution remain separate |
 | Q26 | Payment provider, custody/legal role, KYC responsibility, fees/refunds/settlement/region | Product/legal/accounting owner | 17 | Current official/qualified review and sandbox evidence before activation |
 | Q27 | Wallet chart/counteraccounts, pending/available/settled balances and reconciliation | Accounting owner | 17 | Balanced journal/state machine proposal reviewed |
 | Q28 | Economic profile windows/coverage, verified years/repayment history, sharing expiry | Product/accounting/privacy owner | 18 | Reproducible profile and field-scoped consent |
@@ -790,3 +790,27 @@ Engineering record, 2026-11-24: T001-T007 and both acceptance criteria pass loca
 ## D-P15-004 - Commit and push authorized
 
 AUTHORIZED, owner 2026-11-24: "commit and push". Commit the verified Phase 15 implementation, tests, additive migration/provider artifacts and evidence, including the preserved Phase 14 acceptance/CI documentation, and push to `origin/main`. This supersedes the earlier Git-publication restriction for this work. Owner phase acceptance, hosted migration/policy application, production deployment and Phase 16 remain separate; no hosted CI success is inferred from publication.
+
+
+## D-P15-005 - Conditional closeout accepted and final hosted CI observed
+
+APPROVED, owner 2026-11-24: "PROCEED TO PHASE 16" accepts Phase 15's conditional software closeout for sequencing. Phase 15 is CLOSED at 7/7, PASS WITH CONDITIONS - LOCAL AND HOSTED CI VERIFICATION. Published commit `9bcb50835221a257112021ed34b4ba19c300da26` passed [quality run 45327838811](https://github.com/WilsoftTech/MyFarm/actions/runs/45327838811); status, exact head and all verify-job steps were inspected. P15-C1 is resolved; P15-C2 through C4 retain their owners and release gates. No hosted SQL/deployment or real institutional acceptance is claimed.
+
+## D-P16-001 - Phase 16 implementation authorized; Q25 remains pending
+
+AUTHORIZED by the same owner instruction, 2026-11-24. Start Phase 16 Buyer and Market Linkages within its approved source/requirements and architecture. Implement policy-independent exact quantity and stock-availability primitives while concrete Q25 buyer-access, reservation, collection/dispute proposals await actual approval. The instruction to start does not itself approve those proposed policy terms. No dependent access or financial/stock writes, later-phase payment execution, hosted rollout or new Phase 16 Git publication is inferred. [Transition, proposals and verification](reports/phase-15-16-transition-2026-11-24.md). T001 is partial; 0/7 tasks are complete.
+
+
+## D-P16-002 - Progress review and continuation request
+
+AUTHORIZED, owner 2026-11-24: "check yhe progress of current phase- complte to next phase" requests a current progress review, completion of Phase 16 and advancement after its verified exit gate. Inspection confirms only T001 policy-independent primitives exist; no complete Phase 16 task or full acceptance criterion passes yet. This does not supply the missing Q25 policy choices. A consolidated decision request covers explicit organization buyers/publications, 24-hour holds enforced across all stock-depleting paths, bilateral pickup/measurement/dispute resolution and immutable receipts without funds transfer or duplicate accounting. These are pending proposals until the owner answers. Continue independent deterministic demand comparison and verification; do not mark Phase 16 closed or begin dependent Phase 17 implementation before its prerequisites are met. Provider/custody/legal and journal policies remain Phase 17 decisions, not inferred approvals.
+
+
+## D-P16-003 - Q25 approved and completed-phase commit authorized
+
+APPROVED, owner 2026-11-25: "approved" in response to the concrete Q25 defaults. Accepted organization MANAGER/BUYER users see explicitly published commercial fields; membership is not independent KYC. Only confirmed KG stock qualifies, with exact tonne conversion and exact product/grade/district matching. Exact order acceptance reserves for 24 hours across existing depletion paths. Either party may cancel before a collection proposal; unused holds expire, while proposed/disputed collections remain held until bilateral resolution. Both sides arrange pickup and confirm measured quantity, grade and price. No delivery guarantee or funds transfer; no duplicate automatic accounting posting. Receipts/corrections preserve originals. The earlier instruction "complete all 7 tasks and commit them" authorizes the verified Phase 16 commit; it does not request a push, shared SQL or deployment.
+
+
+## D-P16-004 - Local software verification and conditional closeout
+
+Engineering record, 2026-11-25: T001-T007, AC001/AC002 and the local RFQ-to-order-to-collection/receipt software gate pass within D-P16-003's approved scope. Verdict **PASS WITH CONDITIONS - LOCAL VERIFICATION**, 7/7 software tasks. 1,532 unit/component tests, 507 full integration tests in Africa/Nairobi, 96 anonymous and 278 full signed-in desktop/mobile checks pass; final focused market acceptance, both builds, zero drift, canonical SQL checksums and actual active-hold/receipt recovery also pass. The final clock/calendar fixes and presentation cleanup are covered by current-code integration, build and focused browser checks; the earlier complete browser checkpoint is distinguished in the evidence. [Closeout](reports/phase-16-closeout-2026-11-25.md) records corrected failures, known limits and P16-C1 through C4. Commit is explicitly authorized under D-P16-003; no push, shared/hosted SQL, real business/KYC acceptance, deployment or Phase 17 start is claimed.

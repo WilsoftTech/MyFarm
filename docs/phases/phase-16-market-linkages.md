@@ -1,16 +1,16 @@
 # Phase 16 Buyer and Market Linkages
 
 <!-- MYFARM-STATUS-START -->
-- Documentation review: REVIEWED — T013 metadata/status scope and evidence-link relevance; historical and future-phase facts unchanged.
-- Implementation status: NOT STARTED — 0% (0/7 verified tasks).
-- Last reviewed: 2026-10-25 (Africa/Nairobi), T013 audit.
-- Related phase/task IDs: Phase 16; MYF-P16-T001 through MYF-P16-T007; review session Phase01; Phase02 review session (MYF-P02-T001–T013).
-- Verified completed work: No tasks implemented or verified in this phase; status/provider applicability reviewed only.
-- Remaining work/blockers: All 7 tasks and their acceptance/exit gates pending; Phase01 completion and future phase authorization required.
-- Evidence/report links: [Phase02 closeout](../reports/phase-02-closeout-2026-10-09.md); [Phase02 every-document review](../reports/phase-02-document-review-2026-10-09.md); [Phase01 closeout](../reports/phase-01-closeout-2026-10-08.md); [every-document review](../reports/phase-01-document-review-2026-10-08.md); [latest provider/security report](../reports/phase-01-provider-verification-2026-10-08.md). [T013 audit](../reports/phase-03-closeout-2026-10-25.md).
+- Documentation review: REVIEWED - approved Q25 scope, final Phase 16 implementation and evidence-backed closeout.
+- Implementation status: Phase 16 COMPLETED - 100% (7/7 software tasks), PASS WITH CONDITIONS - LOCAL VERIFICATION.
+- Last reviewed: 2026-11-25 (Africa/Nairobi).
+- Related phase/task IDs: MYF-P16-T001 through T007; D-P16-003 and D-P16-004.
+- Verified completed work: Exact supply/demand, source-protected holds, bilateral collection/disputes/immutable receipts, scoped export and cumulative local checks.
+- Remaining work/blockers: P16-C1 through C4; owner/hosted/operational and inherited release gates remain separate; no Phase 17 start.
+- Evidence/report links: [Phase 16 closeout](../reports/phase-16-closeout-2026-11-25.md).
 <!-- MYFARM-STATUS-END -->
 
-Status: **NOT STARTED**. Date: 2026-10-08. This is a specification, not implementation approval. Related: [architecture](../architecture/system-architecture.md), [security](../architecture/security-architecture.md), [testing](../architecture/testing-strategy.md), [decisions](../DECISION-LOG.md), [traceability](../REQUIREMENTS-TRACEABILITY.md).
+Status: **SOFTWARE COMPLETED - 7/7 (100%), PASS WITH CONDITIONS - LOCAL VERIFICATION**, 2026-11-25. Q25 is approved under D-P16-003. Both acceptance criteria and the local software exit gate have evidence. Owner acceptance, hosted rollout and P16-C1 through C4 release conditions remain separate. [Closeout](../reports/phase-16-closeout-2026-11-25.md). Historical design proposals below are bounded by the actual approved implementation in the closeout.
 
 ## A. Phase Overview
 
@@ -22,7 +22,7 @@ Target users: Farmers/cooperative procurement/business buyers. Expected outcomes
 
 Source: P0771–P0811 in [complete extract](../reports/source-extract.md). Examples are illustrative. Exclusions: later phase features and any application implementation during this assignment. Farm-to-business only; agreed bilateral fields visible, never full tenant records.
 
-Ambiguities: Q25 reservations/weights/quality disputes/delivery/buyer verification. Resolve affected policy before dependent tasks; do not invent rules.
+Q25 reservations/weights/quality disputes/delivery/buyer verification are resolved for the scoped implementation under D-P16-003. Historical design proposals below do not expand that approved scope.
 
 | Requirement | Source | Capability |
 |---|---|---|
@@ -79,7 +79,7 @@ Loading announced; recoverable errors retain input and safe retry. Empty states 
 
 ## H. Implementation Tasks
 
-Execute these small stages sequentially after authorization. Field/model/provider policies remain proposals until affected decisions are resolved. Each capability separates contract/domain work, authorized service/evidence work, and user-visible acceptance. All task IDs remain pending.
+Execute these small stages sequentially after authorization. Field/model/provider policies remain proposals until affected decisions are resolved. Each capability separates contract/domain work, authorized service/evidence work, and user-visible acceptance. T001-T007 software tasks are locally verified; release conditions are recorded in the closeout.
 
 ### MYF-P16-T001 — Specify and implement domain contract for MYF-P16-R001
 
@@ -175,14 +175,14 @@ Reviewed phase module/mobile UI, approved/rehearsed migrations where needed, API
 
 ## O. Completion Checklist
 
-- [ ] MYF-P16-T001 complete with evidence.
-- [ ] MYF-P16-T002 complete with evidence.
-- [ ] MYF-P16-T003 complete with evidence.
-- [ ] MYF-P16-T004 complete with evidence.
-- [ ] MYF-P16-T005 complete with evidence.
-- [ ] MYF-P16-T006 complete with evidence.
-- [ ] MYF-P16-T007 complete with evidence.
-- [ ] Every K criterion verified.
-- [ ] Security/integrity audit, remediation and retest complete.
-- [ ] Applicable quality/E2E/integration/migration evidence recorded.
-- [ ] L gate approved; closeout/status updated from evidence.
+- [x] MYF-P16-T001 complete with evidence in the current closeout.
+- [x] MYF-P16-T002 complete with evidence in the current closeout.
+- [x] MYF-P16-T003 complete with evidence in the current closeout.
+- [x] MYF-P16-T004 complete with evidence in the current closeout.
+- [x] MYF-P16-T005 complete with evidence in the current closeout.
+- [x] MYF-P16-T006 complete with evidence in the current closeout.
+- [x] MYF-P16-T007 complete with closeout evidence.
+- [x] Every K criterion verified.
+- [x] Security/integrity audit, remediation and retest complete.
+- [x] Applicable quality/E2E/integration/migration evidence recorded.
+- [x] L gate approved; closeout/status updated from evidence.

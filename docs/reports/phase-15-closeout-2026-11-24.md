@@ -2,11 +2,11 @@
 
 <!-- MYFARM-STATUS-START -->
 - Documentation review: REVIEWED - approved scope, source P0745-P0769, final code/schema, acceptance, security/recovery and cumulative evidence.
-- Implementation status: COMPLETED - 7/7 software tasks locally verified; conditional phase acceptance remains with the owner.
+- Implementation status: CLOSED - 7/7 software tasks; owner accepted conditional closeout with final hosted CI evidence.
 - Last reviewed: 2026-11-24 (Africa/Nairobi).
 - Related phase/task IDs: MYF-P15-T001 through T007; MYF-P15-AC001 and AC002; D-P15-001 and D-P15-002.
 - Verified completed work: Both acceptance criteria, local software gate and final cumulative/recovery checks pass.
-- Remaining work/blockers: P15-C1 through C4; owner acceptance, hosted rollout and inherited release gates are not waived.
+- Remaining work/blockers: P15-C1 resolved in acceptance addendum; P15-C2 through C4 release gates persist.
 - Evidence/report links: [Authorization and transition](phase-14-15-transition-2026-11-23.md).
 <!-- MYFARM-STATUS-END -->
 
@@ -118,3 +118,8 @@ Pre-publication byte review found Git's repository-wide SQL LF policy would norm
 Project checkpoint, roadmap, Phase 15 task checklist, requirement traceability, canonical decisions and affected architecture notes are reconciled to the observed results. The [document review register](phase-15-document-review-2026-11-24.md) distinguishes affected-content review from the full metadata/title/status inventory. Historical bodies and the Farm Master source extract are preserved. Final documentation/source-preservation checks PASS: 214 Markdown documents have status metadata, changed-document local links resolve, the source extract is unchanged, and `git diff --check` exits 0. [Validation evidence](evidence/phase15-closeout-2026-11-24/document-validation.json).
 
 Visual review: [manager desktop](evidence/phase15-closeout-2026-11-24/manager-desktop.png), [manager mobile](evidence/phase15-closeout-2026-11-24/manager-mobile.png), [buyer desktop](evidence/phase15-closeout-2026-11-24/buyer-desktop.png), [buyer mobile](evidence/phase15-closeout-2026-11-24/buyer-mobile.png). Readable forms, wrapping navigation and report separation were inspected; browser checks verify no horizontal overflow on manager and buyer views. This is emulated-browser evidence, not real-device acceptance.
+
+
+## Owner acceptance and hosted CI - 2026-11-24
+
+The owner instructed "PROCEED TO PHASE 16", accepting the conditional software closeout for phase sequencing (D-P15-005). Phase 15 is **CLOSED - PASS WITH CONDITIONS, LOCAL AND HOSTED CI VERIFICATION**, 7/7 software tasks. Final published commit `9bcb50835221a257112021ed34b4ba19c300da26` passed [MyFarm quality run 45327838811](https://github.com/WilsoftTech/MyFarm/actions/runs/45327838811), completed 2026-11-24T04:57:10Z. The inspected verify job passed all quality, integration, non-UTC, migration/drift, recovery, build and desktop/mobile browser steps. P15-C1 is resolved. P15-C2 through C4 persist with their existing owners and release deadlines; no hosted migration, application acceptance or deployment is inferred. Earlier pending/NOT RUN statements describe the original local checkpoint. [Phase 16 start and pending Q25 decisions](phase-15-16-transition-2026-11-24.md).

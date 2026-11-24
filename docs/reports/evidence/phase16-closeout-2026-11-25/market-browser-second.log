@@ -1,0 +1,115 @@
+node : [WebServer] (node:18224) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+At line:5 char:116
++ ... se01_test'; node node_modules/@playwright/test/cli.js test tests/brow ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([WebServer] (no... env being set.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+
+[WebServer] (node:17516) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 4 tests using 1 worker
+
+(node:16116) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+
+[1/4] [desktop] › tests\browser\market-ui.spec.ts:37:1 › RFQ to published supply, exact reservation, joint pickup and immutable receipt
+  1) [desktop] › tests\browser\market-ui.spec.ts:37:1 › RFQ to published supply, exact reservation, joint pickup and immutable receipt
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Maize ? A ? Consenting farmer' })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { name: 'Maize ? A ? Consenting farmer' }) with timeout 5000ms
+      - waiting for getByRole('heading', { name: 'Maize ? A ? Consenting farmer' })
+
+
+      44 |  for(const[label,value]of [["Public seller display name","Consenting farmer"],["Product","Maize"],["Grade (exact label)","A"],["District (exact name)","Rukungiri"],["Quantity","1250"],["Agreed price per kg","2000"],["Available date",today()],["Offer expiry","2026-12-31T18:00"]])await offer.getByLabel(label,{exact:true}).fill(value);
+      45 |  await confirm(page,"Publish confirmed produce");
+    > 46 |  await expect(page.getByRole("heading",{name:"Maize ? A ? Consenting farmer"})).toBeVisible();
+         |                                                                                 ^
+      47 |  await page.screenshot({path:`.cache/phase16-final/market-seller-${test.info().project.name}.png`,fullPage:true});
+      48 |  await signIn(context,"b");await page.goto(`/market?organizationId=${org}&section=requests`);await expect(page.getByText("Matching unreserved supply: 1250 kg = 1.25 tonnes")).toBeVisible();
+      49 |  await page.goto(`/market?organizationId=${org}`);const accept=form(page,"Accept offer and reserve stock");await accept.getByLabel("Quantity",{exact:true}).fill("1250");await confirm(page,"Accept offer and reserve stock");
+        at D:\Myfarm\tests\browser\market-ui.spec.ts:46:81
+
+    Error Context: .cache\phase16-final\market-browser-retest-artifacts\market-ui-RFQ-to-published-e8091-ickup-and-immutable-receipt-desktop\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    .cache\phase16-final\market-browser-retest-artifacts\market-ui-RFQ-to-published-e8091-ickup-and-immutable-receipt-desktop\trace.zip
+    Usage:
+
+        npx playwright show-trace .cache\phase16-final\market-browser-retest-artifacts\market-ui-RFQ-to-published-e8091-ickup-and-immutable-receipt-desktop\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:12532) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+
+[2/4] [desktop] › tests\browser\market-ui.spec.ts:61:1 › market review survives response loss/reload; other accounts and offline writes are refused
+
+[WebServer] {"event":"request_failed","requestId":"a71354db-8181-4798-8671-3d94edaee3db","code":"FORBIDDEN"}
+
+[WebServer] {"event":"request_failed","requestId":"e572bb45-b6a3-47db-92aa-aeeb0add30cf","code":"UNAUTHENTICATED"}
+(node:18316) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+
+[3/4] [mobile] › tests\browser\market-ui.spec.ts:37:1 › RFQ to published supply, exact reservation, joint pickup and immutable receipt
+  2) [mobile] › tests\browser\market-ui.spec.ts:37:1 › RFQ to published supply, exact reservation, joint pickup and immutable receipt
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Maize ? A ? Consenting farmer' })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { name: 'Maize ? A ? Consenting farmer' }) with timeout 5000ms
+      - waiting for getByRole('heading', { name: 'Maize ? A ? Consenting farmer' })
+
+
+      44 |  for(const[label,value]of [["Public seller display name","Consenting farmer"],["Product","Maize"],["Grade (exact label)","A"],["District (exact name)","Rukungiri"],["Quantity","1250"],["Agreed price per kg","2000"],["Available date",today()],["Offer expiry","2026-12-31T18:00"]])await offer.getByLabel(label,{exact:true}).fill(value);
+      45 |  await confirm(page,"Publish confirmed produce");
+    > 46 |  await expect(page.getByRole("heading",{name:"Maize ? A ? Consenting farmer"})).toBeVisible();
+         |                                                                                 ^
+      47 |  await page.screenshot({path:`.cache/phase16-final/market-seller-${test.info().project.name}.png`,fullPage:true});
+      48 |  await signIn(context,"b");await page.goto(`/market?organizationId=${org}&section=requests`);await expect(page.getByText("Matching unreserved supply: 1250 kg = 1.25 tonnes")).toBeVisible();
+      49 |  await page.goto(`/market?organizationId=${org}`);const accept=form(page,"Accept offer and reserve stock");await accept.getByLabel("Quantity",{exact:true}).fill("1250");await confirm(page,"Accept offer and reserve stock");
+        at D:\Myfarm\tests\browser\market-ui.spec.ts:46:81
+
+    Error Context: .cache\phase16-final\market-browser-retest-artifacts\market-ui-RFQ-to-published-e8091-ickup-and-immutable-receipt-mobile\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    .cache\phase16-final\market-browser-retest-artifacts\market-ui-RFQ-to-published-e8091-ickup-and-immutable-receipt-mobile\trace.zip
+    Usage:
+
+        npx playwright show-trace .cache\phase16-final\market-browser-retest-artifacts\market-ui-RFQ-to-published-e8091-ickup-and-immutable-receipt-mobile\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+
+(node:14796) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[4/4] [mobile] › tests\browser\market-ui.spec.ts:61:1 › market review survives response loss/reload; other accounts and offline writes are refused
+[WebServer] {"event":"request_failed","requestId":"d9f520ee-5bed-40f8-a996-6cdff9056e7d","code":"FORBIDDEN"}
+
+
+[WebServer] {"event":"request_failed","requestId":"f50e1212-cc58-4039-85a0-4304f97129e4","code":"UNAUTHENTICATED"}
+  2 failed
+    [desktop] › tests\browser\market-ui.spec.ts:37:1 › RFQ to published supply, exact reservation, joint pickup and immutable receipt
+    [mobile] › tests\browser\market-ui.spec.ts:37:1 › RFQ to published supply, exact reservation, joint pickup and immutable receipt
+  2 passed (28.0s)

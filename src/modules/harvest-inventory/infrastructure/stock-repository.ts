@@ -1,4 +1,5 @@
 import "server-only";
+import { protectFarmHolds } from "@/modules/market-linkages/infrastructure/holds";
 import { Prisma, type PrismaClient, type StockOperation, type StockMovement } from "@/generated/prisma/client";
 import type { ProductionWriteScope } from "@/modules/enterprises-seasons/contracts/production";
 import { textKey } from "@/modules/enterprises-seasons/domain/production";
@@ -25,7 +26,9 @@ export async function lockStockItem(tx:Prisma.TransactionClient,scope:Production
 }
 async function validateTimeline(tx:Prisma.TransactionClient,scope:ProductionWriteScope,itemId:string,deltas:StockDelta[]) {
  const history=await tx.stockMovement.findMany({where:{...stockScope(scope),itemId}});
- const totals = reconstructStock([...history.map(movementDelta),...deltas]);
+ const all = [...history.map(movementDelta),...deltas];
+ const totals = reconstructStock(all);
+ await protectFarmHolds(tx,itemId,all);
  const item = await tx.inventoryItem.findFirst({where:{...stockScope(scope),id:itemId}});
  if (item?.kind === "BIRD" && [...totals.values()].reduce((a,b)=>a+b,0n) > 2_147_483_647_000_000n) throw new FoundationError("CONFLICT");
 }

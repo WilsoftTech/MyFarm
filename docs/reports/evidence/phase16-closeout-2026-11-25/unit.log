@@ -1,0 +1,84 @@
+
+> myfarm@0.1.0 test
+> vitest run --project unit --project component --maxWorkers=2
+
+
+ RUN  v5.0.3 D:/Myfarm
+
+ ❯ |unit| tests/unit/mvp-scope.test.ts (4 tests | 1 failed) 272ms
+   ❯ MVP scope: later-phase capabilities are absent (MYF-P08-R004) (4)
+     × no route, module or component for markets, wallets, lending or billing 10ms
+ ❯ |unit| tests/unit/farm-export.test.ts (8 tests | 1 failed) 34ms
+   ❯ the full farm export keeps up with the schema (D-P09-013, Phase 10 audit) (1)
+     × exports every model scoped to a farm, except the membership list of other people's accounts 8ms
+npm.cmd :
+At line:16 char:1
++ npm.cmd test -- --maxWorkers=2 *> .cache/phase16-final/unit.log; $che ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  |unit| tests/unit/farm-export.test.ts > the full farm export keeps up with the schema (D-P09-013, Phase 10
+audit) > exports every model scoped to a farm, except the membership list of other people's accounts
+AssertionError: expected [ 'MarketOffer' ] to deeply equal []
+
+- Expected
++ Received
+
+- []
++ [
++   "MarketOffer",
++ ]
+
+ ❯ tests/unit/farm-export.test.ts:94:111
+     92|     const excluded = new Map([["FarmMember", "lists other people's acc…
+     93|     expect(farmScoped.length).toBeGreaterThan(20);
+     94|     expect(farmScoped.filter(name => !excluded.has(name) && !EXPORT_FI…
+       |
+^
+     95|   });
+     96| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  |unit| tests/unit/mvp-scope.test.ts > MVP scope: later-phase capabilities are absent (MYF-P08-R004) > no route,
+module or component for markets, wallets, lending or billing
+AssertionError: expected [ 'src\app\api\v1\market', …(8) ] to deeply equal []
+
+- Expected
++ Received
+
+- []
++ [
++   "src\\app\\api\\v1\\market",
++   "src\\app\\api\\v1\\market\\route.ts",
++   "src\\app\\market",
++   "src\\app\\market\\page.tsx",
++   "src\\components\\market",
++   "src\\components\\market\\forms.tsx",
++   "src\\components\\market\\orders.tsx",
++   "src\\modules\\market-linkages\\application\\market.ts",
++   "src\\modules\\market-linkages\\contracts\\market.ts",
++ ]
+
+ ❯ tests/unit/mvp-scope.test.ts:28:82
+     26| describe("MVP scope: later-phase capabilities are absent (MYF-P08-R004…
+     27|   it("no route, module or component for markets, wallets, lending or b…
+     28|     expect(source.filter(path => segments(path).some(part => later.tes…
+       |                                                                                  ^
+     29|   });
+     30|   it("no AI, payment-provider or messaging package is installed", () =…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  2 failed | 92 passed (94)
+      Tests  2 failed | 1524 passed (1526)
+   Start at  01:19:50
+   Duration  77.80s (tests 44%, environment 31%, import 14%, setup 9%, transform 3%, worker 1%)
+
+Environment  |component| jsdom was created 24 times · 41.87s total, 35% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments

@@ -1,0 +1,91 @@
+
+ RUN  v5.0.3 D:/Myfarm
+
+ ❯ |integration| tests/integration/market-linkages.test.ts (19 tests | 3 failed) 7162ms
+   ❯ Phase 16 market against isolated PostgreSQL (19)
+     × protects farm loss, transfer, adjustment and source reversal paths 258ms
+     × requires two distinct parties and issues one immutable receipt/stock release 226ms
+     × retains original receipts through joint corrections without a second stock deduction 242ms
+node :
+At line:166 char:116
++ ... se01_test'; node node_modules/vitest/vitest.mjs run --project integra ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  |integration| tests/integration/market-linkages.test.ts > Phase 16 market against isolated PostgreSQL >
+protects farm loss, transfer, adjustment and source reversal paths
+AssertionError: expected FoundationError: INVALID_INPUT { …(1) } to match object { code: 'CONFLICT' }
+(1 matching property omitted from actual)
+
+- Expected
++ Received
+
+- {
+-   "code": "CONFLICT",
++ FoundationError {
++   "code": "INVALID_INPUT",
+  }
+
+ ❯ tests/integration/market-linkages.test.ts:94:184
+
+ Test Files  1 failed (1)
+      Tests  3 failed | 16 passed (19)
+   Start at  01:15:41
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/3]⎯
+
+ FAIL  |integration| tests/integration/market-linkages.test.ts > Phase 16 market against isolated PostgreSQL >
+requires two distinct parties and issues one immutable receipt/stock release
+PrismaClientKnownRequestError:
+Invalid `tx.stockMovement.create()` invocation in
+D:/Myfarm/src/modules/market-linkages/infrastructure/trading.ts:94:32
+
+  91   await protectOrganizationHolds(tx,order.offer.organizationId);
+  92 } else {
+  93   const offer = order.offer;
+→ 94   await tx.stockMovement.create(
+Database error. Code: `23514`. Message: `new row for relation "StockMovement" violates check constraint
+"StockMovement_source_check"`
+ ❯ vn.handleRequestError node_modules/@prisma/client/src/runtime/RequestHandler.ts:238:13
+ ❯ vn.handleAndLogRequestError node_modules/@prisma/client/src/runtime/RequestHandler.ts:184:12
+ ❯ vn.request node_modules/@prisma/client/src/runtime/RequestHandler.ts:153:12
+ ❯ a node_modules/@prisma/client/src/runtime/getPrismaClient.ts:1014:24
+ ❯ changeOrder src/modules/market-linkages/infrastructure/trading.ts:94:9
+
+ ❯ db.$transaction.timeout src/modules/market-linkages/infrastructure/repository.ts:93:44
+ ❯ Proxy._transactionWithCallback node_modules/@prisma/client/src/runtime/getPrismaClient.ts:861:18
+ ❯ collect tests/integration/market-linkages.test.ts:52:251
+ ❯ tests/integration/market-linkages.test.ts:101:11
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/3]⎯
+
+ FAIL  |integration| tests/integration/market-linkages.test.ts > Phase 16 market against isolated PostgreSQL > retains
+original receipts through joint corrections without a second stock deduction
+PrismaClientKnownRequestError:
+Invalid `tx.stockMovement.create()` invocation in
+D:/Myfarm/src/modules/market-linkages/infrastructure/trading.ts:94:32
+
+  91   await protectOrganizationHolds(tx,order.offer.organizationId);
+  92 } else {
+  93   const offer = order.offer;
+→ 94   await tx.stockMovement.create(
+Database error. Code: `23514`. Message: `new row for relation "StockMovement" violates check constraint
+"StockMovement_source_check"`
+ ❯ vn.handleRequestError node_modules/@prisma/client/src/runtime/RequestHandler.ts:238:13
+ ❯ vn.handleAndLogRequestError node_modules/@prisma/client/src/runtime/RequestHandler.ts:184:12
+ ❯ vn.request node_modules/@prisma/client/src/runtime/RequestHandler.ts:153:12
+ ❯ a node_modules/@prisma/client/src/runtime/getPrismaClient.ts:1014:24
+ ❯ changeOrder src/modules/market-linkages/infrastructure/trading.ts:94:9
+
+ ❯ db.$transaction.timeout src/modules/market-linkages/infrastructure/repository.ts:93:44
+ ❯ Proxy._transactionWithCallback node_modules/@prisma/client/src/runtime/getPrismaClient.ts:861:18
+ ❯ collect tests/integration/market-linkages.test.ts:52:251
+ ❯ tests/integration/market-linkages.test.ts:122:11
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/3]⎯
+
+   Duration  8.72s (tests 86%, import 8%, transform 6%)

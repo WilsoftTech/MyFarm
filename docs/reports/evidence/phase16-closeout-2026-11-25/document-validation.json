@@ -1,0 +1,1314 @@
+{
+  "date": "2026-11-25",
+  "timezone": "Africa/Nairobi",
+  "documentCount": 217,
+  "missing": [],
+  "newOrChangedLocalLinks": "PASS",
+  "sourceExtractUnchanged": true,
+  "sourceCanonicalSha256": "6dc9904b6979daeb84a391595648b3d3d9b6b6c5347043a1dab29770a6c35ef1",
+  "reviewLimit": "Inventory checks metadata/title/status relevance for all documents. Affected content and phase-specific references were read substantively; no complete re-audit of all historical requirements is claimed.",
+  "inventory": [
+    {
+      "path": "docs/architecture/api-design-standards.md",
+      "title": "API design standards",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/architecture/architecture-decisions.md",
+      "title": "Architecture decisions",
+      "metadataPresent": true,
+      "reviewDepth": "affected-content / task-relevant reference"
+    },
+    {
+      "path": "docs/architecture/authentication-authorization.md",
+      "title": "Authentication and authorization",
+      "metadataPresent": true,
+      "reviewDepth": "affected-content / task-relevant reference"
+    },
+    {
+      "path": "docs/architecture/database-architecture.md",
+      "title": "Database architecture",
+      "metadataPresent": true,
+      "reviewDepth": "affected-content / task-relevant reference"
+    },
+    {
+      "path": "docs/architecture/deployment-infrastructure.md",
+      "title": "Deployment and infrastructure",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/architecture/domain-model.md",
+      "title": "Domain model",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/architecture/financial-integrity.md",
+      "title": "Financial and inventory integrity",
+      "metadataPresent": true,
+      "reviewDepth": "affected-content / task-relevant reference"
+    },
+    {
+      "path": "docs/architecture/metric-formulas.md",
+      "title": "Metric formula catalog",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/architecture/multi-tenancy.md",
+      "title": "Multi tenancy",
+      "metadataPresent": true,
+      "reviewDepth": "affected-content / task-relevant reference"
+    },
+    {
+      "path": "docs/architecture/observability.md",
+      "title": "Observability",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/architecture/offline-sync-architecture.md",
+      "title": "Offline synchronization architecture",
+      "metadataPresent": true,
+      "reviewDepth": "affected-content / task-relevant reference"
+    },
+    {
+      "path": "docs/architecture/security-architecture.md",
+      "title": "Security architecture",
+      "metadataPresent": true,
+      "reviewDepth": "affected-content / task-relevant reference"
+    },
+    {
+      "path": "docs/architecture/system-architecture.md",
+      "title": "System architecture",
+      "metadataPresent": true,
+      "reviewDepth": "affected-content / task-relevant reference"
+    },
+    {
+      "path": "docs/architecture/technology-stack.md",
+      "title": "Technology stack",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/architecture/testing-strategy.md",
+      "title": "Testing strategy",
+      "metadataPresent": true,
+      "reviewDepth": "affected-content / task-relevant reference"
+    },
+    {
+      "path": "docs/DECISION-LOG.md",
+      "title": "Decision log",
+      "metadataPresent": true,
+      "reviewDepth": "affected-content / task-relevant reference"
+    },
+    {
+      "path": "docs/engineering/ai-agent-instructions.md",
+      "title": "AI coding agent instructions",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/engineering/coding-standards.md",
+      "title": "Coding standards",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/engineering/definition-of-done.md",
+      "title": "Definition of done",
+      "metadataPresent": true,
+      "reviewDepth": "affected-content / task-relevant reference"
+    },
+    {
+      "path": "docs/engineering/document-status-policy.md",
+      "title": "Document status and verified progress policy",
+      "metadataPresent": true,
+      "reviewDepth": "affected-content / task-relevant reference"
+    },
+    {
+      "path": "docs/engineering/foundation-dependencies.md",
+      "title": "Foundation dependency decisions",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/engineering/foundation-local-setup.md",
+      "title": "Foundation local setup and provider verification",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/engineering/git-workflow.md",
+      "title": "Git workflow",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/engineering/migration-policy.md",
+      "title": "Migration policy",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/engineering/phase-audit-template.md",
+      "title": "Phase audit template",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/engineering/phase-closeout-template.md",
+      "title": "Phase closeout template",
+      "metadataPresent": true,
+      "reviewDepth": "affected-content / task-relevant reference"
+    },
+    {
+      "path": "docs/engineering/security-checklist.md",
+      "title": "Security checklist",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/MASTER-IMPLEMENTATION-ROADMAP.md",
+      "title": "Master implementation roadmap",
+      "metadataPresent": true,
+      "reviewDepth": "affected-content / task-relevant reference"
+    },
+    {
+      "path": "docs/phases/phase-00-product-discovery.md",
+      "title": "Phase 00 Product Discovery and Scope Definition",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/phases/phase-01-engineering-foundation.md",
+      "title": "Phase 01 Engineering Foundation",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/phases/phase-02-farmer-registry.md",
+      "title": "Phase 02 Farmer Identity and Farm Registry",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/phases/phase-03-enterprises-seasons.md",
+      "title": "Phase 03 Enterprises Crops Livestock and Seasons",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/phases/phase-04-farm-accounting.md",
+      "title": "Phase 04 Farm Accounting Engine",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/phases/phase-05-harvest-inventory.md",
+      "title": "Phase 05 Harvest Production and Inventory",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/phases/phase-06-farm-activities.md",
+      "title": "Phase 06 Production Activities and Farm Calendar",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/phases/phase-07-offline-first.md",
+      "title": "Phase 07 Offline First Architecture",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/phases/phase-08-analytics-profitability.md",
+      "title": "Phase 08 Farm Analytics and Profitability Engine",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/phases/phase-09-field-pilot.md",
+      "title": "Phase 09 Field Pilot and Product Validation",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/phases/phase-10-farm-intelligence.md",
+      "title": "Phase 10 Farm Intelligence Engine",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/phases/phase-11-ai-assistant.md",
+      "title": "Phase 11 AI Farm Assistant",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/phases/phase-12-voice-experience.md",
+      "title": "Phase 12 Voice First Farmer Experience",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/phases/phase-13-weather-intelligence.md",
+      "title": "Phase 13 Weather and Agronomic Intelligence",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/phases/phase-14-extension-officers.md",
+      "title": "Phase 14 Extension Officer and Field Agent Platform",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/phases/phase-15-cooperatives.md",
+      "title": "Phase 15 Cooperative and Agribusiness Platform",
+      "metadataPresent": true,
+      "reviewDepth": "affected-content / task-relevant reference"
+    },
+    {
+      "path": "docs/phases/phase-16-market-linkages.md",
+      "title": "Phase 16 Buyer and Market Linkages",
+      "metadataPresent": true,
+      "reviewDepth": "affected-content / task-relevant reference"
+    },
+    {
+      "path": "docs/phases/phase-17-payments-wallet.md",
+      "title": "Phase 17 Payments and Farmer Wallet Ledger",
+      "metadataPresent": true,
+      "reviewDepth": "affected-content / task-relevant reference"
+    },
+    {
+      "path": "docs/phases/phase-18-economic-profile.md",
+      "title": "Phase 18 Farmer Economic Profile",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/phases/phase-19-financing-insurance.md",
+      "title": "Phase 19 Financing and Insurance Integrations",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/phases/phase-20-image-intelligence.md",
+      "title": "Phase 20 Image Based Crop Intelligence",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/phases/phase-21-traceability.md",
+      "title": "Phase 21 Traceability",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/phases/phase-22-advanced-intelligence.md",
+      "title": "Phase 22 Advanced Agriculture Intelligence",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/phases/phase-23-saas-commercialization.md",
+      "title": "Phase 23 SaaS and Multi Tenant Commercialization",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/phases/phase-24-production-hardening.md",
+      "title": "Phase 24 Production Hardening and Scale",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/product/discovery-decision.md",
+      "title": "Phase 0 discovery decision memo",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/product/farmer-personas.md",
+      "title": "Farmer personas",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/product/field-research.md",
+      "title": "Field research plan",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/product/glossary.md",
+      "title": "Glossary",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/product/mvp-scope.md",
+      "title": "MVP scope",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/product/non-goals.md",
+      "title": "Non goals",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/product/problem-statements.md",
+      "title": "Problem statements",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/product/product-requirements.md",
+      "title": "Product requirements",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/product/product-vision.md",
+      "title": "Product vision",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/product/research-evidence-register.md",
+      "title": "Phase 0 research evidence register",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/product/research-operations.md",
+      "title": "Phase 0 research operations",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/PROJECT-STATUS.md",
+      "title": "Project status",
+      "metadataPresent": true,
+      "reviewDepth": "affected-content / task-relevant reference"
+    },
+    {
+      "path": "docs/README.md",
+      "title": "MyFarm engineering implementation blueprint",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/documentation-audit.md",
+      "title": "Documentation audit",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/nextjs-security-upgrade-2026-10-24.md",
+      "title": "Next.js security upgrade \u2014 2026-10-24",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-00-audit-2026-10-08.md",
+      "title": "Phase 00 interim audit 2026-10-08",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-00-closeout-2026-10-08.md",
+      "title": "Phase 00 interim closeout 2026-10-08",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-00-document-review-2026-10-08.md",
+      "title": "Phase 00 document review register 2026-10-08",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-00-owner-approval-2026-10-08.md",
+      "title": "Phase 00 owner approval 2026-10-08",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-01-02-integration-2026-10-09.md",
+      "title": "Phase 1 and Phase 2 integration \u2014 2026-10-09",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-01-audit-2026-10-08.md",
+      "title": "Phase 01 session audit \u2014 2026-10-08",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-01-closeout-2026-10-08.md",
+      "title": "Phase 01 closeout \u2014 2026-10-08",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-01-document-review-2026-10-08.md",
+      "title": "Phase01 every-document review \u2014 2026-10-08",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-01-hosted-verification-2026-10-08.md",
+      "title": "Phase 01 hosted verification \u2014 2026-10-08",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-01-local-verification.md",
+      "title": "Phase 01 local verification and final closeout",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-01-provider-verification-2026-10-08.md",
+      "title": "Phase 01 provider verification follow-up - 2026-10-08",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-02-closeout-2026-10-08.md",
+      "title": "Phase 02 closeout \u2014 2026-10-08",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-02-closeout-2026-10-09.md",
+      "title": "Phase 02 closeout \u2014 2026-10-09",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-02-document-review-2026-10-09.md",
+      "title": "Phase02 every-document review \u2014 2026-10-09",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-03-closeout-2026-10-25.md",
+      "title": "Phase 3 T013 audit and closeout",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-03-document-review-2026-10-25.md",
+      "title": "Phase 3 T013 document review",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-03-runtime-permissions-2026-10-25.md",
+      "title": "Phase 3 runtime permission repair",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-03-start-2026-10-18.md",
+      "title": "Phase 03 start \u2014 2026-10-18",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-03-t002-2026-10-18.md",
+      "title": "Phase 03 T002 \u2014 authorized production services",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-03-t003-2026-10-18.md",
+      "title": "Phase 03 T003 \u2014 enterprise and season screens",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-03-t004-2026-10-18.md",
+      "title": "Phase 03 T004 \u2014 crop-cycle domain contract",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-03-t005-2026-10-18.md",
+      "title": "Phase 03 T005 \u2014 authorized crop-cycle persistence",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-03-t006-2026-10-19.md",
+      "title": "Phase 03 T006 \u2014 crop-cycle UI and AC002 acceptance",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-03-t007-2026-10-19.md",
+      "title": "Phase 03 T007 \u2014 poultry batch domain contract",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-03-t007-2026-10-24.md",
+      "title": "Phase 03 T007 \u2014 poultry-batch domain contract",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-03-t008-2026-10-19.md",
+      "title": "Phase 03 T008 \u2014 authorized poultry batch persistence",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-03-t008-2026-10-24.md",
+      "title": "Phase 03 T008 \u2014 authorized poultry-batch persistence",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-03-t009-2026-10-19.md",
+      "title": "Phase 03 T009 \u2014 poultry batch UI and AC003 acceptance",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-03-t010-2026-10-19.md",
+      "title": "Phase 03 T010 \u2014 R004 extensibility contract",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-03-t011-2026-10-25.md",
+      "title": "Phase 03 T011 \u2014 reviewed crop release and authorized capabilities",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-03-t012-2026-10-25.md",
+      "title": "Phase 03 T012 \u2014 capability-driven production UI and R004 acceptance",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-04-closeout-2026-10-26.md",
+      "title": "Phase 4 T016 audit and closeout",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-04-t001-2026-10-25.md",
+      "title": "Phase 04 T001 \u2014 farm accounting domain contract",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-04-t002-2026-10-25.md",
+      "title": "Phase 04 T002 \u2014 authorized accounting persistence and API",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-04-t003-2026-10-26.md",
+      "title": "Phase 04 T003 \u2014 accounting screens and AC001 acceptance",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-04-t004-2026-10-26.md",
+      "title": "Phase 04 T004 \u2014 category catalog domain contract",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-04-t005-2026-10-26.md",
+      "title": "Phase 04 T005 \u2014 category history persistence and archive proof",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-04-t006-t015-2026-10-26.md",
+      "title": "Phase 04 T006\u2013T015 \u2014 categories, allocation links, gross margin and money summary",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-05-closeout-2026-10-29.md",
+      "title": "Phase 5 closeout - 2026-10-29",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-05-document-review-2026-10-29.md",
+      "title": "Phase 5 document review - 2026-10-29",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-05-start-2026-10-29.md",
+      "title": "Phase 5 start and T001 implementation plan",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-05-t001-2026-10-29.md",
+      "title": "Phase 5 T001 - Harvest domain contract",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-05-t002-2026-10-29.md",
+      "title": "Phase 5 T002 - Authorized harvest persistence and API",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-05-t003-2026-10-29.md",
+      "title": "Phase 5 T003 - Harvest and store screens",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-05-t004-2026-10-29.md",
+      "title": "Phase 5 T004 - Poultry event and flock domain contract",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-05-t005-2026-10-29.md",
+      "title": "Phase 5 T005 - Authorized poultry events and atomic bird sales",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-05-t006-2026-10-29.md",
+      "title": "Phase 5 T006 - Poultry production screens and reconstructed batch counts",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-05-t007-2026-10-29.md",
+      "title": "Phase 5 T007 - Stock operation and reconstruction contracts",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-05-t008-2026-10-29.md",
+      "title": "Phase 5 T008 - Atomic stock operations, transfers and coordinated reversals",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-05-t009-2026-10-29.md",
+      "title": "Phase 5 T009 - Stock entry, balances, transfers and confirmed reversal screens",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-05-t010-2026-10-29.md",
+      "title": "Phase 5 T010 - Deterministic balance reconstruction and reconciliation contract",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-05-t011-2026-10-29.md",
+      "title": "Phase 5 T011 - Authorized snapshot reconciliation and movement history API",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-05-t012-2026-10-29.md",
+      "title": "Phase 5 T012 - Stock reconstruction, recalculation and history screens",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-06-closeout-2026-11-03.md",
+      "title": "Phase 6 closeout - 2026-11-03",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-06-document-review-2026-11-03.md",
+      "title": "Phase 6 document review - 2026-11-03",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-06-t001-2026-11-02.md",
+      "title": "Phase 6 start and T001 - Activity catalog contract",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-06-t002-2026-11-02.md",
+      "title": "Phase 6 T002 - Authorized activity persistence and API",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-06-t003-2026-11-02.md",
+      "title": "Phase 6 T003 - Activity screens and AC001 acceptance",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-06-t004-2026-11-02.md",
+      "title": "Phase 6 T004 - Activity state and completion contract",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-06-t005-2026-11-02.md",
+      "title": "Phase 6 T005 - Activity completion persistence",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-06-t006-2026-11-02.md",
+      "title": "Phase 6 T006 - Activity lists, completion screens and AC002",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-06-t007-2026-11-02.md",
+      "title": "Phase 6 T007 - Recurrence domain contract",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-06-t008-2026-11-02.md",
+      "title": "Phase 6 T008 - Recurring activity persistence",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-06-t009-2026-11-02.md",
+      "title": "Phase 6 T009 - Repeating activity and calendar screens",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-07-closeout-2026-11-03.md",
+      "title": "Phase 7 closeout - 2026-11-03",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-07-document-review-2026-11-03.md",
+      "title": "Phase 7 document review - 2026-11-03",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-07-start-2026-11-03.md",
+      "title": "Phase 7 start and T001 - Offline storage contract",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-07-t002-2026-11-03.md",
+      "title": "Phase 7 T002 - Local database and storage adapter",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-07-t003-2026-11-03.md",
+      "title": "Phase 7 T003 - Service worker and offline shell",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-07-t004-2026-11-03.md",
+      "title": "Phase 7 T004 - Offline command contract",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-07-t005-2026-11-03.md",
+      "title": "Phase 7 T005 - Offline commands, photos and pull on the server",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-07-t006-2026-11-03.md",
+      "title": "Phase 7 T006 - Offline work screen, AC001 and AC002",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-07-t007-2026-11-03.md",
+      "title": "Phase 7 T007 - Sync state contract",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-07-t008-2026-11-03.md",
+      "title": "Phase 7 T008 - Push service and sync engine",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-07-t009-2026-11-03.md",
+      "title": "Phase 7 T009 - Sync Center and AC003",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-07-t010-2026-11-03.md",
+      "title": "Phase 7 T010 - Replay contract",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-07-t011-2026-11-03.md",
+      "title": "Phase 7 T011 - Replay enforcement and proofs",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-07-t012-2026-11-03.md",
+      "title": "Phase 7 T012 - Reconnect and replay journeys, AC004",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-08-closeout-2026-11-08.md",
+      "title": "Phase 8 closeout - 2026-11-08",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-08-document-review-2026-11-08.md",
+      "title": "Phase 8 document review - 2026-11-08",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-08-formula-review-pack-2026-11-09.md",
+      "title": "MyFarm figures: review pack for an accountant and an agronomist",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-08-start-2026-11-03.md",
+      "title": "Phase 8 start and T001 - Dashboard contract",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-08-t002-2026-11-03.md",
+      "title": "Phase 8 T002 - Dashboard service and API",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-08-t003-2026-11-03.md",
+      "title": "Phase 8 T003 - Dashboard screen and AC001",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-08-t004-2026-11-04.md",
+      "title": "Phase 8 T004 - Metric contract and schema",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-08-t005-2026-11-04.md",
+      "title": "Phase 8 T005 - Metric service, API and batch link",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-08-t006-2026-11-05.md",
+      "title": "Phase 8 T006 - Metric screens and batch link on forms",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-08-t007-2026-11-07.md",
+      "title": "Phase 8 T007 - Trend contract",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-08-t008-2026-11-07.md",
+      "title": "Phase 8 T008 - Trend service and endpoint",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-08-t009-2026-11-07.md",
+      "title": "Phase 8 T009 - Trends on the farm screen",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-08-t010-2026-11-07.md",
+      "title": "Phase 8 T010 - MVP completion contract",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-08-t011-2026-11-08.md",
+      "title": "Phase 8 T011 - Farm screen service and full journey regression",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-08-t012-2026-11-08.md",
+      "title": "Phase 8 T012 - Farm screen reconciliation and the source farmer journey",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-09-closeout-2026-11-10.md",
+      "title": "Phase 9 closeout - 2026-11-10",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-09-document-review-2026-11-10.md",
+      "title": "Phase 9 document review - 2026-11-10",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-09-farm-export-2026-11-10.md",
+      "title": "Phase 9 pilot-start: full farm export (D-P09-013)",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-09-pilot-start-pack-2026-11-10.md",
+      "title": "Phase 9 pilot-start pack: hosted schema evidence and proposals for the owner",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-09-request-limits-2026-11-10.md",
+      "title": "Phase 9 pilot-start: request limits (P7-C6, P4-C4, P5-C3) and approved consent words",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-09-start-2026-11-09.md",
+      "title": "Phase 9 start and plan - 2026-11-09",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-09-t001-2026-11-09.md",
+      "title": "Phase 9 T001 - Pilot measure contract and schema",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-09-t002-2026-11-10.md",
+      "title": "Phase 9 T002 - Pilot services and API",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-09-t003-2026-11-10.md",
+      "title": "Phase 9 T003 - Pilot screens and AC001",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-09-t004-2026-11-10.md",
+      "title": "Phase 9 T004 - Observation and decision contract",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-09-t005-2026-11-10.md",
+      "title": "Phase 9 T005 - Evidence service and API",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-09-t006-2026-11-10.md",
+      "title": "Phase 9 T006 - Observations and decision screen, and AC002",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-10-closeout-2026-11-12.md",
+      "title": "Phase 10 closeout - Farm Intelligence Engine - 2026-11-12",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-10-t001-2026-11-12.md",
+      "title": "Phase 10 start and T001 - 2026-11-12",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-10-t002-2026-11-12.md",
+      "title": "Phase 10 T002 - insight service, storage and API - 2026-11-12",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-10-t003-2026-11-12.md",
+      "title": "Phase 10 T003 - Alerts screen and AC001 acceptance - 2026-11-12",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-10-t004-2026-11-12.md",
+      "title": "Phase 10 T004 - threshold warning rules (R002) - 2026-11-12",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-10-t005-2026-11-12.md",
+      "title": "Phase 10 T005 - threshold warnings service, feed link and storage - 2026-11-12",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-10-t006-2026-11-12.md",
+      "title": "Phase 10 T006 - feed item on screen and AC002 acceptance - 2026-11-12",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-11-12-document-review-2026-11-18.md",
+      "title": "Phase 11/12 document review - 2026-11-18",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-11-12-transition-2026-11-18.md",
+      "title": "Phase 11 closure and Phase 12 start - 2026-11-18",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-11-closeout-2026-11-13.md",
+      "title": "Phase 11 closeout - AI Farm Assistant - 2026-11-13",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-11-t001-2026-11-12.md",
+      "title": "Phase 11 start and T001 - 2026-11-12",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-11-t002-2026-11-12.md",
+      "title": "Phase 11 T002 - 2026-11-12",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-11-t003-2026-11-12.md",
+      "title": "Phase 11 T003 - 2026-11-12",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-11-t004-2026-11-13.md",
+      "title": "Phase 11 T004 - 2026-11-13",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-11-t005-2026-11-13.md",
+      "title": "Phase 11 T005 - 2026-11-13",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-11-t006-2026-11-13.md",
+      "title": "Phase 11 T006 - 2026-11-13",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-11-t007-2026-11-13.md",
+      "title": "Phase 11 T007 - 2026-11-13",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-11-t008-2026-11-13.md",
+      "title": "Phase 11 T008 - 2026-11-13",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-11-t009-2026-11-13.md",
+      "title": "Phase 11 T009 - 2026-11-13",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-12-closeout-2026-11-20.md",
+      "title": "Phase 12 closeout - Voice-first farmer experience",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-12-document-review-2026-11-20.md",
+      "title": "Phase 12 document review - 2026-11-20",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-12-migration-push-2026-11-20.md",
+      "title": "Phase 12 migration and push follow-up",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-12-t001-2026-11-18.md",
+      "title": "Phase 12 T001 - Feed expense review contract - 2026-11-18",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-12-t002-2026-11-20.md",
+      "title": "Phase 12 T002 - Persisted expense drafts and exact confirmation",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-13-14-transition-2026-11-21.md",
+      "title": "Phase 13 closure and Phase 14 start - 2026-11-21",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-13-closeout-2026-11-21.md",
+      "title": "Phase 13 staged software closeout - 2026-11-21",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-13-document-review-2026-11-21.md",
+      "title": "Phase 13 document review - 2026-11-21",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-13-t001-2026-11-20.md",
+      "title": "Phase 13 T001 - contextual test-forecast contract",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-14-15-transition-2026-11-23.md",
+      "title": "Phase 14 closure and Phase 15 implementation start - 2026-11-23",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-14-closeout-2026-11-22.md",
+      "title": "Phase 14 closeout - 2026-11-22",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-14-document-review-2026-11-22.md",
+      "title": "Phase 14 document review - 2026-11-22",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-14-t001-2026-11-21.md",
+      "title": "Phase 14 T001 - assigned-officer dashboard domain",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-14-t002-t003-2026-11-21.md",
+      "title": "Phase 14 T002-T003 - owner-consented officer dashboard",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-14-t004-2026-11-21.md",
+      "title": "Phase 14 T004 - farmer-confirmed registration and visit contracts",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-14-t005-t006-2026-11-22.md",
+      "title": "Phase 14 T005-T006 verification",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-15-16-transition-2026-11-24.md",
+      "title": "Phase 15 closure and Phase 16 start - 2026-11-24",
+      "metadataPresent": true,
+      "reviewDepth": "affected-content / task-relevant reference"
+    },
+    {
+      "path": "docs/reports/phase-15-closeout-2026-11-24.md",
+      "title": "Phase 15 implementation and closeout - 2026-11-24",
+      "metadataPresent": true,
+      "reviewDepth": "affected-content / task-relevant reference"
+    },
+    {
+      "path": "docs/reports/phase-15-document-review-2026-11-24.md",
+      "title": "Phase 15 document review - 2026-11-24",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/phase-16-closeout-2026-11-25.md",
+      "title": "Phase 16 implementation and closeout - 2026-11-25",
+      "metadataPresent": true,
+      "reviewDepth": "affected-content / task-relevant reference"
+    },
+    {
+      "path": "docs/reports/phase-16-document-review-2026-11-25.md",
+      "title": "Phase 16 document review - 2026-11-25",
+      "metadataPresent": true,
+      "reviewDepth": "affected-content / task-relevant reference"
+    },
+    {
+      "path": "docs/reports/README.md",
+      "title": "Reports and evidence",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/source-analysis.md",
+      "title": "Source analysis and coverage review",
+      "metadataPresent": true,
+      "reviewDepth": "metadata/title/status relevance; historical body retained"
+    },
+    {
+      "path": "docs/reports/source-extract.md",
+      "title": "Farm master document source extract",
+      "metadataPresent": true,
+      "reviewDepth": "affected-content / task-relevant reference"
+    },
+    {
+      "path": "docs/REQUIREMENTS-TRACEABILITY.md",
+      "title": "Phase 00 Product Discovery and Scope Definition",
+      "metadataPresent": true,
+      "reviewDepth": "affected-content / task-relevant reference"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "date": "2026-11-24",
+  "timezone": "Africa/Nairobi",
+  "scope": "Phase 16 T001 partial; 0/7 full tasks; Q25 pending",
+  "checks": [
+    {
+      "command": "node node_modules/vitest/vitest.mjs run --project unit tests/unit/market-availability.test.ts",
+      "result": "PASS",
+      "exitCode": 0,
+      "tests": 18,
+      "log": "availability.log"
+    },
+    {
+      "command": "npm.cmd run lint",
+      "result": "PASS",
+      "exitCode": 0,
+      "log": "lint.log"
+    },
+    {
+      "command": "npm.cmd run typecheck",
+      "result": "PASS",
+      "exitCode": 0,
+      "log": "typecheck.log"
+    },
+    {
+      "command": "npm.cmd test",
+      "result": "PASS",
+      "exitCode": 0,
+      "tests": 1514,
+      "files": 93,
+      "log": "tests.log"
+    },
+    {
+      "command": "npm.cmd run check:boundaries",
+      "result": "PASS",
+      "exitCode": 0,
+      "log": "boundaries.log"
+    },
+    {
+      "command": "npm.cmd run build",
+      "result": "FAIL",
+      "exitCode": 1,
+      "reason": "Turbopack CSS worker exited before connecting; persisted with a clean cache and outside sandbox",
+      "logs": [
+        "build.log",
+        "build-clean.log",
+        "build-retry.log"
+      ]
+    },
+    {
+      "command": "npm.cmd run build -- --webpack",
+      "result": "FAIL",
+      "exitCode": 1,
+      "reason": "Sandbox EPERM creating build output directory",
+      "log": "build-webpack.log"
+    },
+    {
+      "command": "npm.cmd run build -- --webpack (outside sandbox)",
+      "result": "PASS",
+      "exitCode": 0,
+      "log": "build-webpack-retry.log"
+    },
+    {
+      "command": "npm.cmd run build (final clean default build, outside sandbox)",
+      "result": "PASS",
+      "exitCode": 0,
+      "log": "build-final.log"
+    },
+    {
+      "command": "git diff --check",
+      "result": "PASS",
+      "exitCode": 0
+    },
+    {
+      "command": "integration/E2E/migration/restore suites",
+      "result": "NOT RUN",
+      "reason": "Pure new domain primitives only; no database, route, UI or deployment changes. Required for subsequent services/phase closure."
+    }
+  ]
+}

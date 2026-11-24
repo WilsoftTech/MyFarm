@@ -1,0 +1,53 @@
+git : warning: in the working copy of '.github/workflows/quality.yml', LF will be replaced by CRLF the next time Git
+touches it
+At line:33 char:16
++ ... | python -; git diff --check *> .cache/phase16-final/diff-final.log;  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (warning: in the... Git touches it:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+warning: in the working copy of 'docs/DECISION-LOG.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/MASTER-IMPLEMENTATION-ROADMAP.md', LF will be replaced by CRLF the next time Git
+touches it
+warning: in the working copy of 'docs/PROJECT-STATUS.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/REQUIREMENTS-TRACEABILITY.md', LF will be replaced by CRLF the next time Git
+touches it
+warning: in the working copy of 'docs/architecture/authentication-authorization.md', LF will be replaced by CRLF the
+next time Git touches it
+warning: in the working copy of 'docs/architecture/financial-integrity.md', LF will be replaced by CRLF the next time
+Git touches it
+warning: in the working copy of 'docs/architecture/offline-sync-architecture.md', LF will be replaced by CRLF the next
+time Git touches it
+warning: in the working copy of 'docs/architecture/system-architecture.md', LF will be replaced by CRLF the next time
+Git touches it
+warning: in the working copy of 'docs/phases/phase-15-cooperatives.md', LF will be replaced by CRLF the next time Git
+touches it
+warning: in the working copy of 'docs/phases/phase-16-market-linkages.md', LF will be replaced by CRLF the next time
+Git touches it
+warning: in the working copy of 'docs/reports/phase-15-closeout-2026-11-24.md', LF will be replaced by CRLF the next
+time Git touches it
+warning: in the working copy of 'prisma/schema.prisma', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/app/cooperatives/[organizationId]/page.tsx', LF will be replaced by CRLF the next
+time Git touches it
+warning: in the working copy of 'src/app/farms/[farmId]/inventory/page.tsx', LF will be replaced by CRLF the next time
+Git touches it
+warning: in the working copy of 'src/app/workspace/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/cooperatives/command-form.tsx', LF will be replaced by CRLF the next
+time Git touches it
+warning: in the working copy of 'src/modules/cooperatives/infrastructure/operations.ts', LF will be replaced by CRLF
+the next time Git touches it
+warning: in the working copy of 'src/modules/farm-export/domain/catalog.ts', LF will be replaced by CRLF the next time
+Git touches it
+warning: in the working copy of 'src/modules/farm-export/infrastructure/export-repository.ts', LF will be replaced by
+CRLF the next time Git touches it
+warning: in the working copy of 'src/modules/harvest-inventory/infrastructure/stock-repository.ts', LF will be
+replaced by CRLF the next time Git touches it
+warning: in the working copy of 'supabase/provisioning.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/integration/catalog-release-migration.test.ts', LF will be replaced by CRLF the
+next time Git touches it
+warning: in the working copy of 'tests/support/phase15-recovery.mjs', LF will be replaced by CRLF the next time Git
+touches it
+warning: in the working copy of 'tests/support/production-browser-setup.ts', LF will be replaced by CRLF the next time
+Git touches it
+warning: in the working copy of 'tests/unit/mvp-scope.test.ts', LF will be replaced by CRLF the next time Git touches
+it
