@@ -1,0 +1,629 @@
+[WebServer] (node:15908) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 100 tests using 3 workers
+
+(node:3560) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:3776) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:19304) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] {"event":"request_failed","requestId":"e8af9cf7-c923-4b7b-bdfe-df1609c210ae","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"35c90c1c-3b5f-4d04-bd2a-eab621652ba6","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"82dbbda4-6d37-45f4-986c-a8b104a57c8a","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"ad977616-47cd-439a-bece-e9dfe7cfe0d7","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"351a6a61-fea0-40b0-a05f-082972755249","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"969c1662-266e-40fb-aa41-13111fcea932","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"beb060e0-62f8-4855-b5af-77f280c2391f","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"590f56b6-3745-4f08-8430-7e930123a656","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"d1702031-a2bf-4aea-84c9-927024977fb9","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"9541707b-c6f9-433b-b1e8-3f9f4128afdf","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"4fa5cc09-dc88-43f8-b44c-51ee872cc6bd","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"1992c896-3e57-40f3-b77f-1b51e9ac92d9","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"2863c39f-cf10-46e2-b424-39e096328716","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"47910f64-f858-4ca9-a9ad-58afb40ae1c7","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"13ff96d3-5915-4c87-bc2e-30f45d5c80e9","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"3435b406-53ca-4f59-be59-cfddc01562db","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"37c7b1fd-721d-4fc5-ab02-2dff4eea2ff6","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"4828f17d-54d9-4745-8d53-bb1f17fb677b","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"fd950594-c544-4116-857d-396b1f5c7ec2","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"54e1c1ad-174f-47a3-93c1-2948488f2c8d","code":"FORBIDDEN"}
+  ok   1 [desktop] › tests\e2e\accounting-api.spec.ts:16:1 › accounting writes require a session and fail without leaking data (P04-T002) (247ms)
+[WebServer] {"event":"request_failed","requestId":"d9a616e7-0d14-4c2c-a824-31fe5eccef16","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"8cedf09c-7d73-4e3a-8c4b-fdf34b70e7e3","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"326444a2-5ad3-41f3-a169-c5c71acbe7f6","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"7561c905-8b8f-498b-a430-c902e457d8ee","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"6c9282f1-f756-4eb6-8700-b1b1755f56ce","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"8c9bbf03-6ec6-4969-b79c-1bef021a9bd3","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"16a7e768-8ebf-4179-82d2-ae1129edc3d1","code":"UNAUTHENTICATED"}
+  ok   4 [desktop] › tests\e2e\accounting-api.spec.ts:35:1 › accounting records are not writable or removable through unsupported methods (P04-T002) (42ms)
+[WebServer] {"event":"request_failed","requestId":"ae16f750-3df0-4529-8312-8d042b84766f","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"c997e6c7-ca09-4d85-8a5b-33eda70a57d5","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"2977ffc5-19d1-4541-a449-c4198239add1","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"9f47fb65-6592-44a3-af7f-0f585b358bbf","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"5a573a9a-c297-4c35-9132-3467c44f9e4d","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"12c7c4ef-3718-4eb3-8f91-622cdcf749c8","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"4c50d739-0fd0-4be0-b9b6-bb173736fa49","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"a75e3530-9958-4278-bbd3-867df63b7e34","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"6f395dcd-88c9-4b95-a3b8-a0333f31e9d1","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"6465b6e9-6760-4190-91fb-30afc7f0d2f7","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"708a22d0-d881-4cb8-90d0-0c2ac92d7580","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"5954598d-d326-4c6c-aacd-0e515e97eff6","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"0688325f-d130-4bf9-a5b3-e3ecfc5519d1","code":"FORBIDDEN"}
+  ok   5 [desktop] › tests\e2e\cooperatives-access.spec.ts:3:1 › organization reads authenticate before validating guessed scopes and never cache private data (80ms)
+[WebServer] {"event":"request_failed","requestId":"fcc81675-bf19-4033-899d-bf77346f0d82","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"37f0ef2b-c41b-4b2e-a561-b58f335eb4fc","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"728121f8-aafe-4075-868c-749e7908ddd5","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"b269b271-c47d-4a87-bba3-e04716bae11a","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"c8dbaf5c-8090-408d-8f62-3a07d121e16a","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"7ec827af-adaa-446f-94a4-e92f23bb2745","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"6c003173-9577-49a2-aaa6-ffdc8ef3555a","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"b29d7978-65d9-495b-942b-2ff7f9e6979a","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"35ea3506-30d2-4d2d-a459-99e58e3c3bb3","code":"UNAUTHENTICATED"}
+  ok   2 [desktop] › tests\e2e\accounting-api.spec.ts:23:1 › accounting writes reject cross-origin, missing-origin and malformed JSON (P04-T002) (409ms)
+[WebServer] {"event":"request_failed","requestId":"2a655863-a4b8-4fc4-8ae7-3b62f4925aed","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"f9d15c8a-99fb-4566-b1ae-b6d3f7c4b3ec","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"68736557-0cfd-4a99-bd63-8fd1846061ef","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"c45c2b32-bbd9-4f57-9124-48b3798f5003","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"1b7366f8-f3cc-457e-9f3b-34e3674f4ab1","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"a9b82fc5-6ce2-4f67-9a88-efb5b728017d","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"efead6c9-790e-4e71-ad49-521474c1dc94","code":"UNAUTHENTICATED"}
+  ok   6 [desktop] › tests\e2e\cooperatives-access.spec.ts:9:1 › organization creation, consent and ledger writes enforce session and same origin (74ms)
+[WebServer] {"event":"request_failed","requestId":"0619ca91-a095-44a3-81da-137973280132","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"10629e23-a39c-4b93-aed5-3c083feb094d","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"dcd7a9cb-b830-467c-9c82-aa5ad3a53f22","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"9ffab0c6-69e5-48ab-9ff8-dc8c43d52fb1","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"7720455e-165b-43d5-b1b5-6c1f181b35c0","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"4ab5b2ec-eb83-449b-b3b6-ec76a78be48a","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"c78b639d-4992-4206-a589-541a4b862ef2","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"a65d2b50-da4a-477c-8b27-5c114534816a","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"8c6bc831-79fc-4b2f-9c1f-0fff04063bc2","code":"UNAUTHENTICATED"}
+  ok   8 [desktop] › tests\e2e\farmer-registry.spec.ts:8:1 › anonymous protected pages get a real redirect, not a streamed page (88ms)
+[WebServer] {"event":"request_failed","requestId":"8f6e9e53-36b4-43ea-ab47-1c62b7c2a2ea","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"0e5ddc03-0943-45b5-ad8e-47431c2ad173","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"7e4b2958-a864-4e67-ae5f-f6dbbe695ca3","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"5875b2ea-1deb-40bb-b7ba-fee8ba725a59","code":"UNAUTHENTICATED"}
+  ok   3 [desktop] › tests\e2e\accounting-api.spec.ts:7:1 › accounting reads deny anonymous callers before query or ID validation (P04-T002) (605ms)
+[WebServer] {"event":"request_failed","requestId":"f57597f6-07ad-4047-a557-46965e27f438","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"23920132-3742-4cec-ac70-6951e0451a6c","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"dfd511d3-9b3e-45a7-969f-741baefdec8c","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"5690d5e2-6f97-4f55-8aa4-bd3decce2b6b","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"5ff38b9f-ac52-40dd-a2fb-1ba7c1b1bb5b","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"1793c373-3da4-4f61-a074-1e715fa4df22","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"85d9ed1c-6e3b-44af-870f-0561075109c5","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"053fd710-cd3a-4a2f-b51e-e276adc4f584","code":"UNAUTHENTICATED"}
+  ok  10 [desktop] › tests\e2e\farmer-registry.spec.ts:23:1 › anonymous registry APIs fail closed with no caching or detail (284ms)
+[WebServer] {"event":"request_failed","requestId":"1df22c89-5a42-4f13-bd38-61497a34b989","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"c6f349af-d449-4b6d-ab19-16570c431ca1","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"b4d2f1db-47a8-4170-afbf-351748cfa41c","code":"FORBIDDEN"}
+  ok  11 [desktop] › tests\e2e\farmer-registry.spec.ts:34:1 › registry commands reject cross-origin requests (62ms)
+  ok   7 [desktop] › tests\e2e\farmer-registry.spec.ts:3:1 › anonymous users cannot open registry pages (1.1s)
+  ok   9 [desktop] › tests\e2e\farmer-registry.spec.ts:17:1 › header account link leads anonymous visitors to sign-in (953ms)
+[WebServer] {"event":"request_failed","requestId":"35bd7a48-8080-4b1f-b9f1-f57e573424ad","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"a6dedd36-3146-42d9-aa57-d2f444940435","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"635182af-db12-4961-a8e0-34791847b1e4","code":"UNAUTHENTICATED"}
+  ok  14 [desktop] › tests\e2e\foundation.spec.ts:16:1 › anonymous APIs fail closed with no caching (75ms)
+  ok  15 [desktop] › tests\e2e\foundation.spec.ts:22:1 › health and manifest expose no secrets (94ms)
+  ok  13 [desktop] › tests\e2e\foundation.spec.ts:11:1 › anonymous users cannot open protected workspace (399ms)
+  ok  16 [desktop] › tests\e2e\foundation.spec.ts:27:1 › keyboard skip link targets content (303ms)
+[WebServer] {"event":"request_failed","requestId":"af99fa5a-fb50-4fe0-8ccf-5a880725746b","code":"FORBIDDEN"}
+  ok  12 [desktop] › tests\e2e\foundation.spec.ts:2:1 › public shell works on desktop and mobile (879ms)
+  ok  18 [desktop] › tests\e2e\foundation.spec.ts:37:1 › private-file grants reject cross-origin requests (20ms)
+[WebServer] {"event":"request_failed","requestId":"06cf82c4-0b88-4d9d-aa2c-c6e32b18ad2e","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"4ac50470-9213-4bcf-8b9e-a0768fd51d16","code":"FORBIDDEN"}
+  ok  19 [desktop] › tests\e2e\market-access.spec.ts:2:1 › market reads require authentication before guessed scope validation (24ms)
+[WebServer] {"event":"request_failed","requestId":"522ef19e-4115-4a5a-ae9b-c10113b73c3b","code":"UNAUTHENTICATED"}
+  ok  20 [desktop] › tests\e2e\market-access.spec.ts:5:1 › market mutations require authentication and same origin (19ms)
+[WebServer] {"event":"request_failed","requestId":"449f1532-ae6d-4349-858e-4d0ec4a25bc4","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"c521c423-b6c6-494f-8ad3-1a208d27df47","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"cdd9e2e4-0308-45c2-b9e4-4e3338dee4a6","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"43bb5a3c-b11d-465a-9f5f-7596127105f4","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"b99d2575-d34f-43f3-8c6e-068229959fc0","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"f93e3e64-85a3-4e44-ae8b-7f3d1b46e59c","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"25f74c14-4a15-4a24-8841-6aacfe1472bb","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"fb4e35a5-db19-4aea-ae4c-57ee46ed8d35","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"d5c12d87-e01e-4ca8-8ccd-81a21fc1b350","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"e6dcb76a-dede-4a4e-bf81-84af128fc0e6","code":"FORBIDDEN"}
+  ok  21 [desktop] › tests\e2e\officer-access.spec.ts:3:1 › officer dashboard and consent reads authenticate before scope validation (92ms)
+[WebServer] {"event":"request_failed","requestId":"30a64a15-c5db-4b5e-ab89-24bc1e5fd81a","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"1705c43c-8a13-4dfd-9cbf-f8a38ecc1885","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"d1e02256-af78-41c9-be4a-dc4f11b9c65a","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"8e4c8fb9-92de-4cdb-84d8-dcd0804b9f82","code":"FORBIDDEN"}
+  ok  22 [desktop] › tests\e2e\officer-access.spec.ts:12:1 › registration and visit writes authenticate and reject cross-origin requests (127ms)
+[WebServer] {"event":"request_failed","requestId":"2518ea42-8fdf-4507-8e2f-254255a86270","code":"UNAUTHENTICATED"}
+  ok  17 [desktop] › tests\e2e\foundation.spec.ts:32:1 › invalid sign-in is rejected without auth request (341ms)
+[WebServer] {"event":"request_failed","requestId":"250a2865-8629-4674-8a82-e0a0a1feee1c","code":"FORBIDDEN"}
+  ok  23 [desktop] › tests\e2e\officer-access.spec.ts:18:1 › officer consent writes require a current session and same origin (42ms)
+[WebServer] {"event":"request_failed","requestId":"44781c73-fa6a-4775-abe7-96cc710f0e5b","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"266d52f9-b906-466d-a923-f28a9e525103","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"adaf6c70-ee66-4555-9a21-8603b956610b","code":"UNAUTHENTICATED"}
+  ok  25 [desktop] › tests\e2e\payments-access.spec.ts:6:1 › payment writes require same origin and current authentication (40ms)
+  ok  24 [desktop] › tests\e2e\payments-access.spec.ts:2:1 › payment reads authenticate before parsing a guessed scope (41ms)
+[WebServer] {"event":"request_failed","requestId":"feaf2741-ef04-410b-83ac-b841bb5cfb68","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"fb7d21f4-bcb4-46a6-9eaf-8a3beb73bcb3","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"92943ca2-26f4-4f35-b422-076effe53d63","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"5f445a7c-9413-4d8c-bb49-fa1352c9ac8f","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"0fa39f8b-546b-4a13-89e4-6ca39b61cf31","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"072f9dc8-92f2-4245-aa64-71989b5a08e1","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"49ed21fc-87bf-4a53-ad85-385251a328b0","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"26c18cce-39b0-425d-ac90-123fa3585189","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"6540bdca-2f20-489c-a26e-f86c9dba7f18","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"a770dfa0-76de-4784-a43b-2a6397acd009","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"e95a166b-c9c3-45b7-90d0-e08584b6a5b9","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"20fee596-ef9e-4bf4-ab5a-4abd64990a1a","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"5ea69ced-0d73-424d-a605-ea654fc79be2","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"3d7df7fb-d9f1-4112-bb92-b3798d4d1f71","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"27177a0c-4bff-4595-9ad6-815ef840351e","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"20a6887f-02ce-47b1-a32d-60001dd660d6","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"911921a2-fed1-4333-b74c-4f40b8ef930d","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"ab9f7721-3ee5-4a9b-bceb-72a906686e72","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"4ce23cc6-02eb-4554-a9d4-2b8987a1b72c","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"d4170dd3-0bb8-41b7-824f-b68fc3429515","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"4d15c3d0-31c4-4694-9630-f979d46d7911","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"80a10b17-20ac-414a-b30c-bf82d9bb75ee","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"af36a690-e024-4e4e-bc7a-b117b1163ab1","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"1a6fd419-4098-4b51-b206-b00b301c48e0","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"f387cf95-82b7-492a-bb1e-424929b52919","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"62b2489c-4f6d-46f5-a088-9268709a5cb4","code":"FORBIDDEN"}
+  ok  28 [desktop] › tests\e2e\pilot.spec.ts:14:1 › pilot API routes deny anonymous callers and cross-origin writes without leaking data (236ms)
+[WebServer] {"event":"request_failed","requestId":"49a68ec6-f4f0-418d-89fc-ad4e6c2da379","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"55960052-7a15-414a-a64b-32bb45728c22","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"2acbb791-b100-4623-806b-4b093b56deb1","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"54e49a45-2115-4a57-b30c-e23f5cfca45c","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"35391ba3-ac07-4883-a88c-a79fe670233a","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"50bf9264-d26d-4757-a93a-22d88323781f","code":"FORBIDDEN"}
+  ok  29 [desktop] › tests\e2e\production-api.spec.ts:4:1 › weather checks and confirmations require authentication, same-origin JSON and private failures (118ms)
+[WebServer] {"event":"request_failed","requestId":"bc26740a-3eaa-48ec-82d5-501981deb3e1","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"5234241e-3b03-4610-a83f-9d5e11527662","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"72e9407c-4d72-4691-8df5-ab9da561d8f1","code":"FORBIDDEN"}
+  ok  27 [desktop] › tests\e2e\pilot.spec.ts:26:1 › pilot evidence routes deny anonymous callers and cross-origin writes (P09-T006) (465ms)
+[WebServer] {"event":"request_failed","requestId":"53002880-aa5a-443b-b6ff-f43ca295cecd","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"ed7ec531-611b-4601-bed2-788276ccabcf","code":"UNAUTHENTICATED"}
+  ok  26 [desktop] › tests\e2e\pilot.spec.ts:5:1 › pilot pages send anonymous users to sign-in before showing anything (P09-T003) (528ms)
+[WebServer] {"event":"request_failed","requestId":"1c78be07-0de3-4309-94ae-597039721f5d","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"9fab57f7-3bce-46fb-a133-ad6645217a7f","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"018ccd5b-e12e-401b-bc06-993092eee7f2","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"f4c0d8ab-3d4c-4ed4-ba3a-4b9fea1b5f2e","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"1e6db17d-1637-4798-8b78-33116b20c2bc","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"2cff3920-551d-4dbf-9dab-051bc2cefd73","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"6619a486-964e-4949-8450-ca24a230a934","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"48cec013-333b-4272-9824-84f2aad48fb8","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"dbd9e468-141f-4fb6-8a2e-e5b645a0beb0","code":"UNAUTHENTICATED"}
+  ok  30 [desktop] › tests\e2e\production-api.spec.ts:12:1 › closure commands require authentication, same-origin JSON and private failures (141ms)
+[WebServer] {"event":"request_failed","requestId":"0f96434a-c75e-4a3a-9abf-2d28b3140790","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"47e3ccdc-2033-4b34-a447-35166d4ce837","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"bc9c4219-ba7b-4071-ad09-c52ee6133e64","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"7abc195c-3ea4-4929-b3f1-0f027814eb14","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"a37184d0-4d56-425c-b1d6-af50d113553f","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"8cbead56-120c-46fd-a085-f5ef53a5e04a","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"5019ee74-d900-4c42-be67-74dbcfcabfaf","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"28aa0857-2902-46b8-8d47-de39c2e85007","code":"UNAUTHENTICATED"}
+  ok  32 [desktop] › tests\e2e\production-api.spec.ts:34:1 › production writes require a session and fail without leaking data (77ms)
+[WebServer] {"event":"request_failed","requestId":"fd70de78-d5c5-42d3-9fdd-1bd2c41b8793","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"23a2ec43-a8dd-4db8-bee4-122f29270d57","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"6f4f6e07-dd18-4e49-a325-c6603eca3903","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"455ba350-17ca-47ce-90c1-5ad92dc8b0a0","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"79a08a85-b7d9-4947-a8bf-6c5140df3072","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"62f63dd7-e8c5-41eb-b335-f85f32e6b81c","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"11f36d67-eb55-4272-b0db-0b6781360ebd","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"c8038b08-e464-45c7-8e4e-f26194cc4e34","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"0f55bf94-d574-43ab-92f9-a35fadc56f58","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"e77d3e07-7abd-4b98-b85a-5f6eecfbc8e9","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"07f01292-8192-48ee-a07e-3de997be44e6","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"d72d97a9-f7dc-4b1b-9d64-bc8d56001bb5","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"e3301dc3-4276-480b-b3fe-80ea059fa94a","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"42dff610-f129-47f5-84fa-d8198bc702a2","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"30fbaed8-e882-4343-a6ca-5c82b2413012","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"31c66242-e963-447b-b4dd-821b65f0fb6f","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"ea3c9b2c-2021-4821-86be-46aa2a366979","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"aa0d73dd-b146-44f1-ac94-f271b376721e","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"a2ce87a2-25fe-457d-9629-dd026fcae423","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"f26d674b-bcf6-440b-a4bd-f524746146b9","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"f8d469d8-b939-4ef5-97dc-140075ce028f","code":"UNAUTHENTICATED"}
+  ok  34 [desktop] › tests\e2e\production-api.spec.ts:54:1 › crop and animal-type catalog reads require farm authorization and remain private (100ms)
+[WebServer] {"event":"request_failed","requestId":"1c17e1c5-2dc9-498f-a13c-d40da12699a3","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"c0a47ce9-d135-40e0-b073-552bf795a4dd","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"47ea3664-831b-44c1-b535-f33ff411d554","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"69dda75b-46c8-4604-a7b2-e06459a229f8","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"53405c7d-d733-4a5b-9f04-cfd9697394bd","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"62470442-7408-4a3e-badd-db05dd23b5d1","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"894775dc-8c3c-4aa6-bb58-e3f1883fb6af","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"43548f27-2a21-44be-ad35-894d471102e2","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"767c5d1f-c5a1-42c7-8366-1379a1a2effa","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"544003c6-b9a1-4d45-b695-77320ef2af63","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"74ff7cda-890f-41fb-b0a9-df32df4a978f","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"2f431291-acf8-40c6-ba6b-e311e30322ee","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"1b1574f0-7557-4967-9df6-e92d8be470ff","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"b0f8f63e-8f41-4850-b7f9-5467a586691e","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"03573030-0669-4d26-8426-d2bd8abaea38","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"71b19322-8d75-44e4-8204-9926d975e291","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"21f4a646-e266-40e3-8181-26d7ae27e867","code":"FORBIDDEN"}
+  ok  33 [desktop] › tests\e2e\production-api.spec.ts:41:1 › production writes reject cross-origin, missing-origin and malformed JSON (232ms)
+[WebServer] {"event":"request_failed","requestId":"db9de356-caa3-4468-a359-bb1d39a21c08","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"526cf5c4-23ed-4f6c-8e88-fa07d46958cb","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"af017726-ab3d-47aa-bbb1-dc62c518be41","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"afdcd66c-69d4-4a65-aece-2168bde7416a","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"3feecd0a-b494-488b-b50c-85afbc294ae3","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"f486168a-95b4-4e75-8662-414a5ad01738","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"4f650553-d75a-4e62-8eec-ed6f86db8a3f","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"ced27293-add3-4f1d-a303-ca6bc64217af","code":"UNAUTHENTICATED"}
+  ok  36 [desktop] › tests\e2e\production-api.spec.ts:78:1 › the offline account route denies anonymous callers without leaking data (31ms)
+[WebServer] {"event":"request_failed","requestId":"edfbd9f8-a5b0-4bcf-bc91-afd99838b528","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"a14f9439-31b3-4318-a1b8-9b5bada13dae","code":"UNAUTHENTICATED"}
+  ok  31 [desktop] › tests\e2e\production-api.spec.ts:24:1 › production reads deny anonymous callers before query or ID validation (349ms)
+[WebServer] {"event":"request_failed","requestId":"6b79af6b-8e00-45b5-bc92-28fc2fa3b310","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"edcbe214-e7e0-4597-b020-91c189fcd7ae","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"e655736b-8847-4444-a4df-bc5e0cd7a10c","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"0a364fae-47cf-4ed8-a461-92e22fdab731","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"ebdb9850-4f7c-4736-bbd6-4c931fc84be6","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"fa97d01e-0b58-425e-908c-c650b40134f6","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"435d66bf-c2cb-44a4-8d62-ad702851d25d","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"fa1706c7-0a76-4724-b06b-a228825242a8","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"60c6ea67-f277-4fba-bb76-e412a45fb797","code":"UNAUTHENTICATED"}
+  ok  37 [desktop] › tests\e2e\production-api.spec.ts:83:1 › the sync push route requires a session and same-origin JSON (44ms)
+[WebServer] {"event":"request_failed","requestId":"92857ced-824c-4e61-b7d3-5166ed9c875d","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"acb2ca5d-bd74-4ede-b00d-a23741aec2b7","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"5f09e9ac-4928-4dd3-810a-eac4f6f5143b","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"0ef204ae-5ae3-410f-8acb-96b2c3366668","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"9fa7cf12-06ff-4764-a544-ef339e0ba8df","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"38559946-a4e0-4b3a-9581-148d44264ed6","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"f4596f31-7633-49c3-abb5-97f5c67c8323","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"8c0e9c1e-d5ac-4b85-af04-d0ed0e231bb3","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"5f2e50ef-2ec5-4a9f-9cca-99fbab4ba3d8","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"85d65862-1413-4253-9ff4-21383ca9266b","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"0c3f5fb5-51fd-491a-9ab9-bd5661f99260","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"732e67f8-5e58-4100-b959-9a36b4a9ec4b","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"7b449187-0cc1-485a-ba30-eec7a03fed1b","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"1d1c4691-267d-49df-829b-0979f0a73c61","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"b181588d-2589-441e-a1a0-2549d3e2070e","code":"FORBIDDEN"}
+  ok  38 [desktop] › tests\e2e\production-api.spec.ts:90:1 › offline pull and photo routes deny anonymous callers without leaking data (105ms)
+[WebServer] {"event":"request_failed","requestId":"005046ab-96ef-48fd-86d5-459e861afbcf","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"5b87dfc4-b338-40ae-a2ca-1a4158a58cd1","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"79b9adc3-f00c-429e-bc8d-b5f91d34ecb8","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"59b5b8f7-6c44-4156-84cb-190e022c14e7","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"eff40b9d-e6ab-41ff-a7ef-eb3c91eaa932","code":"FORBIDDEN"}
+  ok  39 [desktop] › tests\e2e\production-api.spec.ts:104:1 › assistant questions deny anonymous callers and cross-origin writes without leaking data (P11) (104ms)
+  ok  35 [desktop] › tests\e2e\production-api.spec.ts:63:1 › activity reads and writes deny anonymous callers without leaking data (298ms)
+  ok  42 [desktop] › tests\e2e\production-pages.spec.ts:17:1 › production pages return a private, real redirect for anonymous requests (26ms)
+  ok  40 [desktop] › tests\e2e\production-pages.spec.ts:2:1 › weather tests redirect anonymous users before reading farm context (319ms)
+  ok  44 [desktop] › tests\e2e\production-pages.spec.ts:34:1 › activity calendar and repeating pages send anonymous users to sign-in (1.1s)
+  ok  43 [desktop] › tests\e2e\production-pages.spec.ts:25:1 › accounting pages send anonymous users to sign-in before rendering farm money records (P04-T003) (1.5s)
+  ok  46 [desktop] › tests\e2e\production-pages.spec.ts:49:1 › the offline shell is public, static and free of farm data (183ms)
+[WebServer] {"event":"request_failed","requestId":"84f63fe8-b4e6-4f5f-9133-792827b9c058","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"e7bb7dae-6dd7-4670-9bf9-ca7dc0aebf62","code":"UNAUTHENTICATED"}
+  ok  45 [desktop] › tests\e2e\production-pages.spec.ts:42:1 › the Ask page sends anonymous users to sign-in before rendering any question (P11) (371ms)
+  ok  47 [desktop] › tests\e2e\voice-api.spec.ts:3:1 › voice draft reads authenticate before validation and remain private (47ms)
+[WebServer] {"event":"request_failed","requestId":"b0a37f24-b4ac-4573-a9fd-98def2594679","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"e296a81b-0251-486e-a476-5d31f04779d3","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"9feeddd7-26c7-44c1-9b9d-d0a5d6b0f532","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"514708e4-147d-4ba5-9c0b-67efe81b7e32","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"344b48f6-6f3d-4f77-a2de-df2aade05560","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"72f9ab14-8d05-4bac-b3d3-2251215634bf","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"7e806746-d8ca-4fcd-9fcd-2b610a921217","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"13a055ad-3488-45a0-8284-000d0505d738","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"290fe4b9-98ca-4ce1-bf41-4c5a28895a6c","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"6f471d01-d0fd-4025-a067-73ecb747c758","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"91f0d22d-c832-4c56-90c8-09a990ec9124","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"feee4196-80bb-4863-8005-b4c9c8ec7baf","code":"INVALID_INPUT"}
+  ok  48 [desktop] › tests\e2e\voice-api.spec.ts:18:1 › voice draft writes and confirmation enforce origin, JSON and authentication (146ms)
+[WebServer] {"event":"request_failed","requestId":"0c29f5e8-f41c-42c4-b6d9-8ba4e6844bad","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"3d40140a-5a48-4bdd-bde7-f0bc90a8d751","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"02b88c39-96ea-4aae-a4d5-493331c8d208","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"684900b5-5fe4-4a09-b74a-f54adeb6fe78","code":"FORBIDDEN"}
+  ok  50 [desktop] › tests\e2e\voice-api.spec.ts:33:1 › voice input capabilities and suggestions are authenticated and cannot take scope from a body (93ms)
+  ok  41 [desktop] › tests\e2e\production-pages.spec.ts:8:1 › production pages send anonymous users to sign-in before rendering farm records (2.1s)
+  ok  49 [desktop] › tests\e2e\voice-api.spec.ts:11:1 › the expense review page requires sign-in and keeps microphone access disabled (367ms)
+(node:16876) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:16604) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] {"event":"request_failed","requestId":"09838431-8adf-4a3a-b312-f937f1fbf044","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"d5e602de-7f58-4463-8b50-4cbb82b63ced","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"9c961ed6-8b01-4046-a358-90b441140606","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"6afe8c70-7075-4590-9600-fc04630bf075","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"09bd8ee6-82e0-40b9-ac8e-ae0b54845546","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"ab18d255-56f4-454b-9b86-f22241139ed2","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"fe63f1e2-1b90-403a-9260-08f81f2bb05d","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"8de7c286-733d-4745-9460-4e72cce5067b","code":"UNAUTHENTICATED"}
+(node:3024) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] {"event":"request_failed","requestId":"d7176935-c4a8-4fc2-98c6-1d63b6637eac","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"fbccfb75-4daa-42d7-8cae-f45ef3900333","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"0ca4dba2-bcc0-4647-8935-d8721ea83333","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"50df7d6e-2be0-4539-92eb-983bdb153089","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"42cb37e0-acfc-438e-b9d6-14344bc9e4a1","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"5095286c-6862-4caa-9aeb-d9d954a98a4d","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"695393e0-6964-4fa0-9a45-927e2bae1d98","code":"UNAUTHENTICATED"}
+  ok  51 [mobile] › tests\e2e\accounting-api.spec.ts:16:1 › accounting writes require a session and fail without leaking data (P04-T002) (134ms)
+[WebServer] {"event":"request_failed","requestId":"67b23c26-70e6-4659-b7e7-729edd99be5d","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"25e0b2a4-9ff9-40ee-87a6-e1f4a7093724","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"90317647-d466-4594-8700-20316bf640a4","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"03e480bc-c669-45e2-9cd4-ffbfe1c5de63","code":"UNAUTHENTICATED"}
+  ok  53 [mobile] › tests\e2e\accounting-api.spec.ts:35:1 › accounting records are not writable or removable through unsupported methods (P04-T002) (28ms)
+[WebServer] {"event":"request_failed","requestId":"342c489c-bf0d-4a43-a21a-281975f7fae8","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"1a165fa8-a4f3-47bd-b9e6-ea219bfa4ac8","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"b0387c6c-8cfb-4f4e-9459-c63083085bf0","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"2ab04c8c-86df-49a9-bcda-8ff6e25e2004","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"ac8d3034-67a0-4fcc-890f-9926455bd86f","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"acce14d7-68a5-4bc3-8cfd-0bbf020becb0","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"e6ccc449-d761-4755-9a96-e0ab4da80580","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"78a8bffb-1562-4b43-8d91-c9d232edbb5a","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"fb6158fc-748b-4a55-aee4-ef132d599a2d","code":"UNAUTHENTICATED"}
+  ok  54 [mobile] › tests\e2e\cooperatives-access.spec.ts:3:1 › organization reads authenticate before validating guessed scopes and never cache private data (38ms)
+[WebServer] {"event":"request_failed","requestId":"d9d0a927-ce25-4770-ab5d-fd7ff8dcec32","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"2a41de61-1e16-4fae-a39e-a338bba03964","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"e82f4844-1319-49be-b1a4-6761436b85a8","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"bb65fe63-6d75-4a78-bc9c-116f8d5a1a37","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"d197cc47-1b45-44d7-a078-7a2f902a313c","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"218e5c2d-0a0d-444b-b556-9e0183c1f4e1","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"6d72ca3b-5af0-4177-8978-61dddb532cd4","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"51ae375a-07a2-4b70-b27e-48b3a32e3eb4","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"a5db65d2-28f2-432f-aa27-092e8b9d9c58","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"15abe2ef-9dcd-4816-8e80-a3bf214406da","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"50b9829a-20ac-44ce-b524-fc47a3fe3de8","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"b7df8d33-38a5-47c4-bf43-976626b2b465","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"60e5ae70-cfc3-4670-9ab2-e8f33ad336a8","code":"UNAUTHENTICATED"}
+  ok  56 [mobile] › tests\e2e\cooperatives-access.spec.ts:9:1 › organization creation, consent and ledger writes enforce session and same origin (59ms)
+[WebServer] {"event":"request_failed","requestId":"9bc7a9ae-ca12-4439-9914-a3273bf9621a","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"69557b45-75fd-4f16-96ff-8558f6eb238f","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"704ab0d1-cf9c-4655-884c-dd3251bbb246","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"a7172bbc-5b3d-44b5-a84e-c2243258c749","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"4e130656-aa34-4324-b926-77c13db2d753","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"f19fbcf5-9075-400d-aa77-e2f26e039776","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"2a386bcf-d885-43ef-a8a4-5eee3ad00de0","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"35a5a404-c0b5-47ee-b1c2-7cd4c7fefde6","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"3f9b5b80-0dbe-4bbb-b5b8-0e1277ab43a1","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"b600767d-9177-4d91-9c66-886cdf9cb03f","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"9ee6408d-4460-4b39-82e3-68526b5a4302","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"c0d3cb06-f715-499b-ace5-2ea6a742baef","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"6b70c96a-5133-4ce3-a10e-a1f09287fb58","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"1fcc3976-78af-4c0e-8976-0cd1cb626567","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"14777c2a-581b-4b85-9c4b-c1e798b05d68","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"f0381ef7-3c4f-483b-82b9-f016d3343a7f","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"5fb7f1f5-45ae-4d35-a9ea-a9625c9a1b35","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"ad1ed841-cd47-4fbd-8634-8c320457a0e2","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"57549291-36b3-4b06-9288-50e170571c2d","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"f0133600-2ac1-4c8c-86ce-a2e32573948d","code":"FORBIDDEN"}
+  ok  52 [mobile] › tests\e2e\accounting-api.spec.ts:7:1 › accounting reads deny anonymous callers before query or ID validation (P04-T002) (439ms)
+[WebServer] {"event":"request_failed","requestId":"d1699a77-8048-4d53-8872-a259484780b3","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"1f8c78b7-ae58-4509-aaa2-1930f9b17271","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"c45def7b-4900-4e4f-b09c-87e768d6ebcc","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"47ebc562-23c3-4373-b024-7e111dba2eda","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"a5e4e256-6fa7-438e-b9ff-bedff1da175f","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"2b8bb8ae-e389-4781-a5c4-bb020e8e2db0","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"7ef7399e-8078-43b5-9e0b-57bb3cdbf598","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"b93e9515-5c84-4983-9821-5a8b80cf9895","code":"INVALID_INPUT"}
+  ok  58 [mobile] › tests\e2e\farmer-registry.spec.ts:8:1 › anonymous protected pages get a real redirect, not a streamed page (73ms)
+  ok  55 [mobile] › tests\e2e\accounting-api.spec.ts:23:1 › accounting writes reject cross-origin, missing-origin and malformed JSON (P04-T002) (299ms)
+[WebServer] {"event":"request_failed","requestId":"62083703-d6f4-4f5f-9ad3-543c8d9ebf6e","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"f22cac0c-d054-4d66-8c9a-1144795b82b8","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"3aa6ef6d-2b46-4ad7-9c95-a57bbaf307fb","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"02554ff7-790d-4c23-ab3e-2b78bf461486","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"d3e199cf-f0df-4351-a474-669e229163dc","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"6d987233-95d8-4322-ae6c-aadd16bd75fd","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"1bb53497-8037-4b42-8b87-9dba4b76fd4f","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"c865d0cb-3a05-4021-b006-4b89f1325f0b","code":"UNAUTHENTICATED"}
+  ok  60 [mobile] › tests\e2e\farmer-registry.spec.ts:23:1 › anonymous registry APIs fail closed with no caching or detail (84ms)
+[WebServer] {"event":"request_failed","requestId":"605885e4-2dcd-4678-9c1f-aa05c70f94b7","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"dcf5f6f2-47c8-4e80-b8f7-d2347742cdcc","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"4478d5d0-1c10-4cb2-979e-2c4810701b3c","code":"FORBIDDEN"}
+  ok  61 [mobile] › tests\e2e\farmer-registry.spec.ts:34:1 › registry commands reject cross-origin requests (48ms)
+  ok  57 [mobile] › tests\e2e\farmer-registry.spec.ts:3:1 › anonymous users cannot open registry pages (790ms)
+  ok  63 [mobile] › tests\e2e\foundation.spec.ts:11:1 › anonymous users cannot open protected workspace (384ms)
+  ok  59 [mobile] › tests\e2e\farmer-registry.spec.ts:17:1 › header account link leads anonymous visitors to sign-in (939ms)
+[WebServer] {"event":"request_failed","requestId":"b0d9067c-1cbd-4113-ac3d-a90106ce5571","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"a0b8617e-d51f-4c28-991c-c38e90943658","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"754591ab-2ee5-449e-af64-f5b5e6668146","code":"UNAUTHENTICATED"}
+  ok  64 [mobile] › tests\e2e\foundation.spec.ts:16:1 › anonymous APIs fail closed with no caching (25ms)
+  ok  65 [mobile] › tests\e2e\foundation.spec.ts:22:1 › health and manifest expose no secrets (20ms)
+  ok  62 [mobile] › tests\e2e\foundation.spec.ts:2:1 › public shell works on desktop and mobile (1.0s)
+[WebServer] {"event":"request_failed","requestId":"2a89bcfe-76be-4520-8906-397bb68e3216","code":"FORBIDDEN"}
+  ok  68 [mobile] › tests\e2e\foundation.spec.ts:37:1 › private-file grants reject cross-origin requests (12ms)
+[WebServer] {"event":"request_failed","requestId":"8c0e6c77-1cc9-41aa-a565-554fc3e7088a","code":"UNAUTHENTICATED"}
+  ok  69 [mobile] › tests\e2e\market-access.spec.ts:2:1 › market reads require authentication before guessed scope validation (17ms)
+[WebServer] {"event":"request_failed","requestId":"57f8a97c-c86f-4cb7-a26c-e3fb9e4d7765","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"57e0bd07-f4b4-4946-8dfa-e2e0c30227e9","code":"UNAUTHENTICATED"}
+  ok  70 [mobile] › tests\e2e\market-access.spec.ts:5:1 › market mutations require authentication and same origin (55ms)
+  ok  66 [mobile] › tests\e2e\foundation.spec.ts:27:1 › keyboard skip link targets content (299ms)
+[WebServer] {"event":"request_failed","requestId":"9aaeb572-9c0c-42e7-90f5-6cb9c210b114","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"8702d791-980d-40d4-b961-4059828803b5","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"e1cac9f6-b940-4658-b299-e9e000cb5b19","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"612c33be-e0e6-4789-af5d-fec7fda02ee6","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"c17be689-6e4f-43b9-a1cc-1fdecedd3eac","code":"UNAUTHENTICATED"}
+  ok  71 [mobile] › tests\e2e\officer-access.spec.ts:3:1 › officer dashboard and consent reads authenticate before scope validation (38ms)
+[WebServer] {"event":"request_failed","requestId":"9528778f-5b5b-47d5-94d3-86a63eafece9","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"3b90011f-6ab1-42a5-944c-2ce05eb346ff","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"498a8b56-6c4b-4687-ac65-0d1e797bf575","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"b00bc138-a819-449e-b3a6-1b0a40f1bfcf","code":"UNAUTHENTICATED"}
+  ok  67 [mobile] › tests\e2e\foundation.spec.ts:32:1 › invalid sign-in is rejected without auth request (354ms)
+[WebServer] {"event":"request_failed","requestId":"de36d544-74f4-44e0-8bb5-39091fb6f098","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"e8536322-8f8c-49ce-80b5-9ec7ef8e4b69","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"9f1c8979-34f7-448f-8645-85af267ee078","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"52abba1b-7ea3-452c-9ed8-652aaa7fac73","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"a988e218-23f5-43de-bdd8-9201bcab5e04","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"20cb73e4-e4cd-4b2d-bb8d-67c64416de15","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"a12aef2d-2786-4e16-932c-839064a7f9a2","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"df00c12d-95f0-42f3-86d6-cc191b1772cc","code":"UNAUTHENTICATED"}
+  ok  72 [mobile] › tests\e2e\officer-access.spec.ts:12:1 › registration and visit writes authenticate and reject cross-origin requests (81ms)
+  ok  73 [mobile] › tests\e2e\officer-access.spec.ts:18:1 › officer consent writes require a current session and same origin (68ms)
+  ok  74 [mobile] › tests\e2e\payments-access.spec.ts:2:1 › payment reads authenticate before parsing a guessed scope (28ms)
+[WebServer] {"event":"request_failed","requestId":"ffa6bca8-38d1-4fe7-b04c-8d66eff8be76","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"b8122366-abf2-4635-8d7b-5d4109f788e4","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"36c513d7-b23e-4569-b2d0-971754273a98","code":"UNAUTHENTICATED"}
+  ok  75 [mobile] › tests\e2e\payments-access.spec.ts:6:1 › payment writes require same origin and current authentication (18ms)
+[WebServer] {"event":"request_failed","requestId":"01e69e9b-f32e-4d26-a3d2-2095128be5b0","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"42a908af-63e7-4956-9f92-2fb982a08167","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"004c7b39-4fce-4c62-90f9-d11641357e81","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"753966ad-ff02-48ce-b67b-54b9a495fc5c","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"da371acc-13f3-4601-9028-a5789ae80d1e","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"3fd8e2c5-8b87-47f3-8823-94ec047f29d9","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"af937545-2f47-4e12-9c34-0df0209ecfb8","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"afd68eca-5c08-4836-8d7a-16fcd955b17d","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"07502c08-de7d-4d8b-9d5e-87f75ba4204c","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"40e88a14-359b-4d9c-9bf0-b7933efd3b66","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"e4e2f7b5-eec2-4014-b4f5-408b3a916c64","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"d49912d5-df4c-4349-85a2-4b069be5ed6f","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"1114ebe2-ace6-4fc4-aea5-c4cfbd6d6339","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"292601fd-314a-4ff1-8249-0797b6313a21","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"aeeec3c8-6a34-49d9-9bd0-8a83b8deabea","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"ef30ef12-42c1-4082-bcfa-dd6d84ec7cb5","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"b9fb9ece-dac3-4b94-ba0c-261e7ed7eeaa","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"3f460290-b475-4469-b63c-f441975115e6","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"9f5cf825-fc68-4575-872f-4b39a6444fa4","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"4ee59cc4-4a67-4b6c-a4f9-402849f0dfe5","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"58f53093-635a-44ec-b95d-67ba668bc72a","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"83f66b5c-7d85-4ff6-9401-ebac132a46d5","code":"UNAUTHENTICATED"}
+  ok  77 [mobile] › tests\e2e\pilot.spec.ts:14:1 › pilot API routes deny anonymous callers and cross-origin writes without leaking data (164ms)
+[WebServer] {"event":"request_failed","requestId":"3cdc1735-c42b-4e3d-b2ae-4de915995153","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"4bb9ca65-0a23-4ae4-9da6-26554548b733","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"0f3bc52e-e255-4a21-a680-4f7009853c3b","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"b4f903ac-2031-4363-82f9-3dcdbcd692d8","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"ff208a59-ed8e-4745-941f-a8767ccd80bf","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"ce73e384-57e6-4a58-b9c7-ea0285b018a6","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"80c306b8-e6e5-4af9-bdd1-b14d89b8febc","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"e054574f-72b7-40e9-b9a8-9dc036aa8922","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"50756f4d-4136-4043-a324-04dd32ba81df","code":"FORBIDDEN"}
+  ok  79 [mobile] › tests\e2e\production-api.spec.ts:4:1 › weather checks and confirmations require authentication, same-origin JSON and private failures (103ms)
+[WebServer] {"event":"request_failed","requestId":"e27e3fe6-7368-4b91-a348-dadac6ec4514","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"16dabcee-ed3e-464d-b599-c4fc653e3a84","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"1d56ec70-122d-4392-9b24-21b687c85bbc","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"d54652e5-657f-496f-a3f9-77b3aff937e1","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"16e46a4e-74fe-46d2-952e-30139c054dd8","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"12210dfb-335a-4b5b-8185-15bd29a7294f","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"62e468bd-9979-4441-8ec4-be27d5e5363c","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"cbb277af-222c-4d95-98ab-28fe783d1824","code":"INVALID_INPUT"}
+  ok  80 [mobile] › tests\e2e\production-api.spec.ts:12:1 › closure commands require authentication, same-origin JSON and private failures (110ms)
+  ok  78 [mobile] › tests\e2e\pilot.spec.ts:26:1 › pilot evidence routes deny anonymous callers and cross-origin writes (P09-T006) (406ms)
+[WebServer] {"event":"request_failed","requestId":"4a9581e1-6c0e-407b-bd06-d0f942c2e2f3","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"f1155e24-7f6b-4430-bbea-0bf2fde3b966","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"79614f59-58b4-4d64-ab10-a20d2af60724","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"914b26ec-ac50-4710-b632-d845905340f4","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"45222ba3-7536-4e29-8057-f72de2212292","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"d81f9654-f5a8-4bc3-afb9-a45d86a2bdaa","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"522a2965-96f2-4558-aa7f-f5f68f51851d","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"93092dd8-202f-4205-86da-cf620b77d3b0","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"85bbbd6f-fb4c-4c4d-8a66-408adfee1a7e","code":"UNAUTHENTICATED"}
+  ok  76 [mobile] › tests\e2e\pilot.spec.ts:5:1 › pilot pages send anonymous users to sign-in before showing anything (P09-T003) (549ms)
+[WebServer] {"event":"request_failed","requestId":"d78c514e-2c93-4c40-8b48-712a699fe538","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"0c70e7f4-ea6c-475c-afdc-811e073cefe9","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"ae91b5b8-0f38-4491-b460-693b28eaa5cf","code":"UNAUTHENTICATED"}
+  ok  82 [mobile] › tests\e2e\production-api.spec.ts:34:1 › production writes require a session and fail without leaking data (96ms)
+[WebServer] {"event":"request_failed","requestId":"a79c1b08-51dc-4973-a009-a7a91cc1669a","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"69483a63-cd18-4e50-8501-fe1eb8484280","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"74c8b227-b695-4171-bfe9-49dc704d1176","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"d290e9a5-5c68-49e4-af04-f1537c9397be","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"f4f173c1-abad-4ceb-b3e7-8526e01e464d","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"9970479c-6da5-40c8-8227-34d4535b14af","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"8142eb39-7d1c-4927-a6b3-6f6510e41f02","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"4ad63782-1fd4-40ca-bf77-e587ba31339d","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"385d1b09-fe8b-454d-8c95-5210ef4c3c24","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"2353f2ec-12f2-4ec2-9d99-fb9523e7632b","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"9a44cf1b-9904-406b-9093-c91c1073126f","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"92825cab-7e49-4a67-b534-b87f34acb684","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"cb64111d-def6-41b4-91cf-d27664697e2a","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"a4dfe6e9-8110-46cd-b7b7-8efbffe32b0e","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"0c76c9c9-0c0b-493f-a041-01e690a871c0","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"088703f0-d970-4d21-b1ff-155e824fb653","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"51071e88-7194-44bf-8b83-44fc4e55ef43","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"153e27a1-f90c-44bf-8945-375aa8e361b1","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"9496cb9e-800d-4834-b8d8-f223c9bb2fff","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"99416e45-03b6-4868-981d-77d32334c847","code":"UNAUTHENTICATED"}
+  ok  83 [mobile] › tests\e2e\production-api.spec.ts:54:1 › crop and animal-type catalog reads require farm authorization and remain private (69ms)
+[WebServer] {"event":"request_failed","requestId":"2e6e0763-d3bf-450b-8fba-49f6c8c62463","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"b5f74098-9d9b-4fba-b353-c233b015841d","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"7d426b51-7d9d-4e8e-968f-fb8cf777e404","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"0cb95fdd-41a0-4c19-bdfe-1190e23e112d","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"559ffc82-a81d-4921-b0de-2c6db0818c4e","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"02e4eb1f-5422-4db3-a9fe-152578f6d2c6","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"c0bd5560-15ea-4566-9347-39061b690155","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"5c362b69-cb84-4192-8241-f18c5b181dc8","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"c44b5432-6960-4333-a9b0-1fd4422cfbad","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"f689ea8d-52ae-4d52-915b-200c0f9b3182","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"3c416376-3261-4013-ba96-538a1dce0957","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"f21f7a68-54a9-424e-984e-d38036dc1b03","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"b2d47987-391e-4c66-8830-3ac4e99acdca","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"b4a94d38-df55-4091-a7aa-a54c76a718eb","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"99ea6ece-5730-4f30-a2b6-c6ff6293abe6","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"d696e29c-87e6-4418-adca-4324f8595c21","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"b24ddd55-d2a6-4512-9ff9-37023e3d9d97","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"8fb69df0-675e-4b38-a546-4ced4b6cb235","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"990adafb-61f2-4832-a569-6b51f76bf798","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"61c8895b-3a70-4731-9ca8-b4448995a300","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"8c1fdec0-210c-465d-ac5e-e659959356cd","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"43406f15-66e3-48ab-a642-ff7df96dd7f6","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"5dc65cb8-a0a6-494c-a8fa-aa59b161216b","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"7d26bc6c-6aef-4775-a176-42ac5b402dd5","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"859bf02b-a5fd-489d-9b22-3710bdd4aa1b","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"6e9658a1-2b17-4c09-8abc-c0d436bfbc5a","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"cf4ded87-b020-4106-9f01-832888f2f028","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"d877195f-30e6-4c9e-b0b6-a206eb29c00b","code":"UNAUTHENTICATED"}
+  ok  84 [mobile] › tests\e2e\production-api.spec.ts:41:1 › production writes reject cross-origin, missing-origin and malformed JSON (168ms)
+[WebServer] {"event":"request_failed","requestId":"bc81db4f-5c75-4064-9ebd-52f83c32f5cd","code":"FORBIDDEN"}
+  ok  81 [mobile] › tests\e2e\production-api.spec.ts:24:1 › production reads deny anonymous callers before query or ID validation (311ms)
+[WebServer] {"event":"request_failed","requestId":"038e1d7a-7b77-4293-b8dd-2ea5b9f3eeaa","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"de7efbb0-27fa-47a5-8f9c-13612f2efdbc","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"f95a7588-b492-4f72-8805-f94ba6428770","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"976bbe40-77a9-4995-b392-65ef578e4602","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"88f0bfae-1aa2-4246-b525-9cf024466d52","code":"FORBIDDEN"}
+  ok  86 [mobile] › tests\e2e\production-api.spec.ts:78:1 › the offline account route denies anonymous callers without leaking data (15ms)
+[WebServer] {"event":"request_failed","requestId":"5340f633-f1b2-4378-9d9f-6b5336c62829","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"21b0ee36-0485-47b5-8109-7dcdf423d8e1","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"287050e4-9cc9-4a00-a19b-a594abaf9cf1","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"61be2b01-4755-4bb0-8cf6-13358a82f080","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"da961540-1a4e-41dd-84e8-62629de32ccd","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"bbb7c3ad-9290-46aa-a490-c18cebf9c95c","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"06a30399-d73c-4517-a117-14017526d173","code":"UNAUTHENTICATED"}
+  ok  87 [mobile] › tests\e2e\production-api.spec.ts:83:1 › the sync push route requires a session and same-origin JSON (31ms)
+[WebServer] {"event":"request_failed","requestId":"88a2a5e1-235a-48b3-bb7d-d9261b24c8a7","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"f8757281-16e8-448d-97e3-af492a094a56","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"31d1d115-7c48-4a40-a626-e4aab71bbc23","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"4b325929-1499-414c-8ff0-8c94623bb1af","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"7eeb4860-c44c-4d0d-beab-96efe634b22f","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"6f074640-da15-4497-b46d-bfe62a09516b","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"6f6bccea-1da4-42e4-afee-073409b9b1c4","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"f3e5a581-6567-454d-aff9-1d054e1e4ef5","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"823f7abf-a6c1-4955-a044-f2db391c0755","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"f8021e1f-9a83-46b9-845b-80e1f7fc13dd","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"6c84b50a-001f-48d3-a2a5-685b896f4264","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"b4f1415d-4ab0-467b-b3fc-3b3950ad9410","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"3ff11a61-428e-45f4-9baf-4a9ed6735cb3","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"8938aec5-a850-442f-979b-ddf26be941de","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"abe6a39d-3d30-4333-a5ab-7f72079bc350","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"28c2547f-b6da-4eaa-a24b-7ed4817e5fec","code":"FORBIDDEN"}
+  ok  88 [mobile] › tests\e2e\production-api.spec.ts:90:1 › offline pull and photo routes deny anonymous callers without leaking data (66ms)
+[WebServer] {"event":"request_failed","requestId":"d3a1f45c-fe24-4365-8e25-c1bf2ddbc397","code":"FORBIDDEN"}
+  ok  85 [mobile] › tests\e2e\production-api.spec.ts:63:1 › activity reads and writes deny anonymous callers without leaking data (212ms)
+[WebServer] {"event":"request_failed","requestId":"6647f9fc-0709-4c79-aeff-b9bfdb3f22fd","code":"FORBIDDEN"}
+  ok  89 [mobile] › tests\e2e\production-api.spec.ts:104:1 › assistant questions deny anonymous callers and cross-origin writes without leaking data (P11) (60ms)
+  ok  92 [mobile] › tests\e2e\production-pages.spec.ts:17:1 › production pages return a private, real redirect for anonymous requests (56ms)
+  ok  91 [mobile] › tests\e2e\production-pages.spec.ts:2:1 › weather tests redirect anonymous users before reading farm context (382ms)
+  ok  94 [mobile] › tests\e2e\production-pages.spec.ts:34:1 › activity calendar and repeating pages send anonymous users to sign-in (1.1s)
+  ok  93 [mobile] › tests\e2e\production-pages.spec.ts:25:1 › accounting pages send anonymous users to sign-in before rendering farm money records (P04-T003) (1.4s)
+  ok  96 [mobile] › tests\e2e\production-pages.spec.ts:49:1 › the offline shell is public, static and free of farm data (25ms)
+[WebServer] {"event":"request_failed","requestId":"a5c7c2ee-9df7-4d6e-b337-c47b77030200","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"c3299a06-de13-413d-89ba-f4f53fd9a43e","code":"UNAUTHENTICATED"}
+  ok  97 [mobile] › tests\e2e\voice-api.spec.ts:3:1 › voice draft reads authenticate before validation and remain private (24ms)
+  ok  95 [mobile] › tests\e2e\production-pages.spec.ts:42:1 › the Ask page sends anonymous users to sign-in before rendering any question (P11) (405ms)
+[WebServer] {"event":"request_failed","requestId":"a3465161-e452-4e2d-a0af-0fed435c024e","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"aa09dbe8-a685-4bdd-91a4-52fa5ebc887a","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"2ad512ed-6787-4c05-9d7a-1af1d029dd44","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"31fb6eb4-93f8-4582-90cc-150bb150828c","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"0259415b-7182-480f-8b50-4c77bc180fec","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"73f61de4-5a48-435f-b469-8ffef5230224","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"0af94b26-c153-4914-be04-e510f65a2006","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"e0e928fa-f7e8-4e65-ad79-ca3661a742c7","code":"INVALID_INPUT"}
+  ok  90 [mobile] › tests\e2e\production-pages.spec.ts:8:1 › production pages send anonymous users to sign-in before rendering farm records (2.0s)
+[WebServer] {"event":"request_failed","requestId":"bb77c0ea-3314-4d6d-b29e-0e65d6b06763","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"6a7e78a7-d163-4a63-a748-e50c1e354462","code":"FORBIDDEN"}
+  ok  98 [mobile] › tests\e2e\voice-api.spec.ts:11:1 › the expense review page requires sign-in and keeps microphone access disabled (433ms)
+[WebServer] {"event":"request_failed","requestId":"566f8c15-6cce-4fa1-bf4c-59279ddcd137","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"13a8e1c4-ba9f-4684-9cb9-fd6fa02f47b3","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"60b92b0c-a063-4fd6-8689-6242cba95eff","code":"UNAUTHENTICATED"}
+  ok  99 [mobile] › tests\e2e\voice-api.spec.ts:18:1 › voice draft writes and confirmation enforce origin, JSON and authentication (128ms)
+[WebServer] {"event":"request_failed","requestId":"c93407ae-a93d-4f90-8b16-46a995f5b813","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"f719e87d-8105-4890-8812-d5ccafd88f69","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"d7c80ace-7af2-46f0-933a-00538e672710","code":"FORBIDDEN"}
+  ok 100 [mobile] › tests\e2e\voice-api.spec.ts:33:1 › voice input capabilities and suggestions are authenticated and cannot take scope from a body (30ms)
+
+  100 passed (15.1s)

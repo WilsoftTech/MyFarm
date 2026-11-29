@@ -17,6 +17,7 @@ throw new FoundationError("UNAVAILABLE");
 return <section><div className="flex flex-wrap items-start justify-between gap-5"><div><p className="text-sm text-primary">Your workspace</p><h1 className="mt-2 text-3xl font-bold">Welcome to MyFarm</h1></div><SignOutForm /><OfflineSetup /></div>
 <p className="mt-6 leading-7">Your account is verified. Choose an available workspace below.</p>
 <Link href="/market" className="mt-5 inline-block min-h-12 rounded-xl border px-5 py-3 underline">Produce market</Link>
+<Link href="/payments" className="mt-5 inline-block min-h-12 rounded-xl border px-5 py-3 underline">Payment and wallet simulation</Link>
 <Link href="/cooperatives" className="mt-5 inline-block min-h-12 rounded-xl border px-5 py-3 underline">My cooperatives and agribusinesses</Link>
 <details className="mt-6 rounded-xl border p-4"><summary>Share my account ID for assisted registration</summary><p className="mt-3">Share directly with your officer. Review their private link using your own login before accepting any registration.</p><p className="break-all font-mono">{overview.accountId}</p></details><Button asChild className="mt-6"><Link href="/farmer">My farmer profile and farms</Link></Button>
 {overview.scopes.length === 0 ? <div className="mt-8 rounded-2xl border border-border bg-white p-6"><h2 className="font-semibold">No workspace assigned</h2><p className="mt-3 leading-7">Register as a farmer above to start your farm records, or ask the project owner to assign access.</p></div> :

@@ -1,0 +1,33 @@
+
+ RUN  v5.0.3 D:/Myfarm
+
+ ❯ |integration| tests/integration/payments-wallet.test.ts (8 tests | 1 failed) 14183ms
+   ❯ simulation payments against isolated PostgreSQL (8)
+     × settles an organization-owned sale only into that organization's manager-controlled wallet 747ms
+
+ Test Files  1 failed | 2 passed (3)
+      Tests  1 failed | 36 passed (37)
+   Start at  23:58:25
+   Duration  46.90s (tests 96%, import 3%, transform 2%)
+
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  |integration| tests/integration/payments-wallet.test.ts > simulation payments against isolated PostgreSQL > settles an organization-owned sale only into that organization's manager-controlled wallet
+PrismaClientKnownRequestError:
+Invalid `f.owner.cooperativeMember.update()` invocation in
+D:/Myfarm/tests/integration/payments-wallet.test.ts:170:43
+
+  167 await expect(service(g).read({organizationId:sellerOrg})).rejects.toMatchObject({code:"FORBIDDEN"});await expect(service(g).command({...base(),type:"PAYOUT",walletId:view.wallets[0].id,amount:"1"})).rejects.toMatchObject({code:"FORBIDDEN"});
+  168 const membership=await f.owner.cooperativeMember.findFirstOrThrow({where:{organizationId:sellerOrg,userId:f.scope.actorId}});await f.owner.cooperativeMember.update({where:{id:membership.id},data:{status:"REVOKED",version:{increment:1}}});
+  169 try{await expect(service(f).command({...base(),type:"PAYOUT",walletId:view.wallets[0].id,amount:"1"})).rejects.toMatchObject({code:"FORBIDDEN"});}
+→ 170 finally{await f.owner.cooperativeMember.update(
+Database error. Code: `23514`. Message: `Invalid membership transition`
+ ❯ vn.handleRequestError node_modules/@prisma/client/src/runtime/RequestHandler.ts:238:13
+ ❯ vn.handleAndLogRequestError node_modules/@prisma/client/src/runtime/RequestHandler.ts:184:12
+ ❯ vn.request node_modules/@prisma/client/src/runtime/RequestHandler.ts:153:12
+ ❯ a node_modules/@prisma/client/src/runtime/getPrismaClient.ts:1014:24
+ ❯ tests/integration/payments-wallet.test.ts:170:11
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯

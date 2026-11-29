@@ -1,0 +1,116 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Africa/Nairobi",
+  "scope": "approved synthetic local simulation only",
+  "baseCommit": "356fd362d99a471cc4c862b56739c631e63ab6bc",
+  "checks": [
+    {
+      "command": "npm.cmd run lint",
+      "exitCode": 0
+    },
+    {
+      "command": "npm.cmd run typecheck",
+      "exitCode": 0
+    },
+    {
+      "command": "npm.cmd run check:boundaries",
+      "exitCode": 0
+    },
+    {
+      "command": "npm.cmd test",
+      "exitCode": 0,
+      "tests": 1599,
+      "files": 99
+    },
+    {
+      "command": "npm.cmd run test:integration",
+      "exitCode": 0,
+      "tests": 515,
+      "files": 46,
+      "timezone": "Africa/Nairobi",
+      "log": "integration-isolated.log"
+    },
+    {
+      "command": "npm.cmd run test:integration -- tests/integration/payments-wallet.test.ts tests/integration/market-linkages.test.ts tests/integration/farm-export.test.ts",
+      "exitCode": 0,
+      "tests": 37,
+      "timezone": "Africa/Nairobi",
+      "log": "final-targeted-pass.log"
+    },
+    {
+      "command": "npm.cmd run build",
+      "exitCode": 0,
+      "log": "build-normal.log"
+    },
+    {
+      "command": "npm.cmd run build (local signed-in fixture configuration)",
+      "exitCode": 0,
+      "log": "build-fixture.log"
+    },
+    {
+      "command": "npm.cmd run test:e2e",
+      "exitCode": 0,
+      "tests": 100,
+      "log": "anonymous.log"
+    },
+    {
+      "command": "npm.cmd run test:e2e -- --config playwright.production.config.ts",
+      "exitCode": 0,
+      "tests": 280,
+      "log": "browser-isolated.log"
+    },
+    {
+      "command": "node tests/support/phase17-recovery.mjs (active reservation fixture)",
+      "exitCode": 0,
+      "log": "recovery.log"
+    },
+    {
+      "command": "prisma migrate diff --from-config-datasource --to-schema prisma/schema.prisma --exit-code",
+      "exitCode": 0,
+      "log": "drift.log"
+    },
+    {
+      "command": "source-byte SHA256 against applied migration history",
+      "exitCode": 0,
+      "migrations": 34,
+      "log": "migration-integrity.json"
+    },
+    {
+      "command": "npm.cmd audit --omit=dev --json",
+      "exitCode": 0,
+      "vulnerabilities": 0
+    },
+    {
+      "command": ".cache/actionlint/actionlint.exe .github/workflows/quality.yml",
+      "exitCode": 0
+    }
+  ],
+  "notRun": [
+    "hosted CI",
+    "hosted SQL/rollout",
+    "real-provider verification/sandbox/legal/KYC",
+    "real device/field acceptance"
+  ],
+  "correctedRuns": [
+    {
+      "log": "browser-seed-failed.log",
+      "result": "STOPPED: payment browser seed retained crop inventory; own-source dependency-ordered teardown fixed and payment plus eight following poultry checks pass"
+    },
+    {
+      "log": "integration-final.log",
+      "result": "FAIL: pre-fix module snapshot receipt race and overlapping browser whole-database count; fixed and rerun in isolation"
+    },
+    {
+      "log": "browser-full.log",
+      "result": "STOPPED after contaminated market-supply assertion; only synthetic fixture graph removed before clean isolated rerun"
+    },
+    {
+      "log": "final-targeted.log",
+      "result": "FAIL: cooperative test fixture omitted required version increment"
+    },
+    {
+      "log": "final-targeted-fixed.log",
+      "result": "FAIL: fixture attempted forbidden reactivation after terminal cooperative revocation; final test retains revocation"
+    }
+  ]
+}

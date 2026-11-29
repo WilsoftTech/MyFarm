@@ -1,13 +1,13 @@
 # Decision log
 
 <!-- MYFARM-STATUS-START -->
-- Documentation review: REVIEWED - approved Q25 scope, final Phase 16 implementation and evidence-backed closeout.
-- Implementation status: REFERENCE ONLY - Phase 16 COMPLETED - 100% (7/7 software tasks), PASS WITH CONDITIONS - LOCAL VERIFICATION.
-- Last reviewed: 2026-11-25 (Africa/Nairobi).
-- Related phase/task IDs: MYF-P16-T001 through T007; D-P16-003 and D-P16-004.
-- Verified completed work: Exact supply/demand, source-protected holds, bilateral collection/disputes/immutable receipts, scoped export and cumulative local checks.
-- Remaining work/blockers: P16-C1 through C4; owner/hosted/operational and inherited release gates remain separate; no Phase 17 start.
-- Evidence/report links: [Phase 16 closeout](reports/phase-16-closeout-2026-11-25.md).
+- Documentation review: REVIEWED - approved Phase 17 simulation, source boundaries, implementation, audit and final observed evidence.
+- Implementation status: REFERENCE ONLY - Phase 17 software tasks locally verified; historical implementation statuses retained below.
+- Last reviewed: 2026-11-30 (Africa/Nairobi).
+- Related phase/task IDs: MYF-P17-T001 through T007; MYF-P17-AC001/AC002; D-P17-002/D-P17-003.
+- Verified completed work: Approved simulation and immutable source journals; 1599 unit/component, 515 integration, 100 anonymous and 280 signed-in desktop/mobile checks pass; builds, recovery and drift pass.
+- Remaining work/blockers: P17-C1 through C4; owner acceptance, hosted CI/rollout, real-provider/legal and inherited release gates remain separate.
+- Evidence/report links: [Phase 17 closeout](reports/phase-17-closeout-2026-11-29.md); [document review](reports/phase-17-document-review-2026-11-29.md).
 <!-- MYFARM-STATUS-END -->
 
 Date: 2026-10-08, Africa/Nairobi. Human owner roles below are **unassigned**, not invented personnel. No field research has been verified. Phase1 local engineering/test evidence is in the current closeout. [ADRs](architecture/architecture-decisions.md) explain tradeoffs.
@@ -23,7 +23,7 @@ MyFarm naming; Uganda first/global extensibility; initial poultry/crops; source 
 | A01 | Resolved for the approved Phase 2/15 scope | Personal and institutional workspaces share Organization identity; institutional roles and farm sharing remain separate | Q05/Q24, ADR-02, D-P15-002 |
 | A02 | Interpretation, needs confirmation | Financial record always owned by farm; source optional Farm attribution means analytical selection optional, never unowned money | Q05/Q09, security requirement |
 | A03 | Proposal | Exact decimal schema precision 20,4 and quantity18,6; configurable currency/unit rounding | Q08/Q09/Q12 |
-| A04 | Proposal | Immutable posted accounting corrections and balanced wallet journals | Q09/Q27; source immutable wallet minimum preserved |
+| A04 | Approved Phase 17 wallet simulation subset; earlier accounting decisions retained | Immutable posted accounting corrections and balanced wallet journals | Q09/Q27; source immutable wallet minimum preserved |
 | A05 | Proposal | Command receipts, hashes, server sequence/cursor/tombstones, staged media | Q16; lost-ack/concurrency proof |
 | A06 | Sequencing interpretation | Offline extension points in 1–6; full sync in7; complete farmer offline mandatory by8 | Source says core requirement, not optional later optimization |
 | A07 | Sequencing interpretation | Cooperative payment records/origin links in15; provider execution17/full custody21 | Source lists forward capabilities; no phase reorder |
@@ -64,8 +64,8 @@ Q01 is **PARTIALLY RESOLVED**: user selected Rukungiri. Remaining components and
 | Q23 | Officer assignment/on-behalf onboarding/consent and offline revocation | Product/security owner | 14 | Current scoped grant model and denial/recovery tests |
 | Q24 | Organization vs private farmer ownership/sharing, procurement and forecasts | Product/domain/security owner | 15 | Approved D-P15-002: scoped consent, institutional bookkeeping and farmer-declared estimates; later custody/payment execution remain phased |
 | Q25 | RESOLVED for the scoped business market under D-P16-003: 24-hour holds, joint pickup/disputes, published fields and institutional buyers | Owner approved 2026-11-25 | 16 | State machine, source-lock reservation and bilateral receipt contract; independent KYC/provider execution remain separate |
-| Q26 | Payment provider, custody/legal role, KYC responsibility, fees/refunds/settlement/region | Product/legal/accounting owner | 17 | Current official/qualified review and sandbox evidence before activation |
-| Q27 | Wallet chart/counteraccounts, pending/available/settled balances and reconciliation | Accounting owner | 17 | Balanced journal/state machine proposal reviewed |
+| Q26 | Payment provider, custody/legal role, KYC responsibility, fees/refunds/settlement/region | Product/legal/accounting owner | 17 | D-P17-003 approves local synthetic simulation only; real provider/legal/KYC/fees and sandbox evidence remain required before activation |
+| Q27 | Wallet chart/counteraccounts, pending/available/settled balances and reconciliation | Accounting owner | 17 | D-P17-003 approves synthetic pending/available/reserved/clearing journal and state machine; live-provider fees/custody remain pending |
 | Q28 | Economic profile windows/coverage, verified years/repayment history, sharing expiry | Product/accounting/privacy owner | 18 | Reproducible profile and field-scoped consent |
 | Q29 | Licensed finance/insurance/savings partners, contracts/disclosures/disputes | Product/legal owner | 19 | Reviewed partner responsibilities/terms before advertising products |
 | Q30 | Regional image model/calibration, reviewer capacity, escalation SLA and treatment safety | Agronomic/AI/product owner | 20 | Approved field evaluation and escalation process |
@@ -814,3 +814,21 @@ APPROVED, owner 2026-11-25: "approved" in response to the concrete Q25 defaults.
 ## D-P16-004 - Local software verification and conditional closeout
 
 Engineering record, 2026-11-25: T001-T007, AC001/AC002 and the local RFQ-to-order-to-collection/receipt software gate pass within D-P16-003's approved scope. Verdict **PASS WITH CONDITIONS - LOCAL VERIFICATION**, 7/7 software tasks. 1,532 unit/component tests, 507 full integration tests in Africa/Nairobi, 96 anonymous and 278 full signed-in desktop/mobile checks pass; final focused market acceptance, both builds, zero drift, canonical SQL checksums and actual active-hold/receipt recovery also pass. The final clock/calendar fixes and presentation cleanup are covered by current-code integration, build and focused browser checks; the earlier complete browser checkpoint is distinguished in the evidence. [Closeout](reports/phase-16-closeout-2026-11-25.md) records corrected failures, known limits and P16-C1 through C4. Commit is explicitly authorized under D-P16-003; no push, shared/hosted SQL, real business/KYC acceptance, deployment or Phase 17 start is claimed.
+
+## D-P17-001 - Phase 17 start; provider and journal decisions remain pending
+
+AUTHORIZED, owner 2026-11-29: "proceed with next phase". Current repository inspection identifies Phase 16's 7/7 local conditional closeout at 356fd362d99a471cc4c862b56739c631e63ab6bc, following already completed Phase 15. The instruction accepts the local conditional checkpoint for sequencing and authorizes Phase 17 preparatory implementation. It does not approve Q26 provider/custody/legal/KYC/fee decisions or Q27 balanced-journal/settlement/available-funds rules. Concrete simulation-first and journal proposals are requested separately in the [transition](reports/phase-16-17-transition-2026-11-29.md); neither is inferred from elapsed time.
+
+Only provider-independent contracts and pure observation assessment are implemented in this increment. T001 remains partial and 0/7 tasks complete; no financial execution, ledger posting, persistence, route or UI is enabled. Phase 16 hosted CI is not verified: origin/main was observed at 9bcb50835221a257112021ed34b4ba19c300da26, while Phase 16 remains local. P16-C1's publication/CI and P16-C2 through C4 persist. No new commit/push, shared SQL, deployment or later-phase authorization is inferred.
+
+## D-P17-002 - Complete T001-T007 and commit after verification
+
+AUTHORIZED, owner 2026-11-29: "complete T001 - T007, commit after". Complete and verify all seven Phase 17 tasks, then create the implementation commit. This supersedes D-P17-001's restriction on creating the completed Phase 17 commit; no push or hosted SQL/deployment is requested. The two concrete Q26/Q27 proposals are still recorded as unapproved. A single combined decision request asks whether to approve local simulation only and the proposed balanced immutable journal, settlement, reservation, failure/unknown and refund rules. The instruction to complete tasks is not recorded as selecting a real provider, assuming custody, or approving an unresolved accounting model. Dependent implementation and the final commit remain pending that decision and actual verification.
+
+## D-P17-003 - Simulation and immutable-journal proposals approved
+
+APPROVED, owner 2026-11-29: "approved" in direct response to the combined Q26/Q27 request. Both proposals in the Phase 16-17 transition are approved: explicitly labeled local simulation with synthetic money only; balanced immutable journals per currency; verified settlement before availability; reserved payouts/refunds, compensating verified failures, unknown outcomes retaining reservations; no fees, overdraft or duplicate accounting. Refunds target the original settled payment and payer, with current seller confirmation and remaining-refundable/available limits. Real provider/custody/legal/KYC/fee/region and provider sandbox acceptance remain gates before live activation. This authorizes the dependent T001-T007 implementation under D-P17-002 and a verified final commit, not a push, hosted rollout, real funds or later phase.
+
+## D-P17-004 - Local software verification and conditional closeout
+
+Engineering record, 2026-11-30: all seven Phase 17 tasks and both scoped acceptance criteria pass in D-P17-003's approved simulation. Final isolated checks: 1599 unit/component, 515 integration, 100 anonymous, 280 signed-in desktop/mobile, normal/fixture builds, zero drift, all 34 applied migration checksums, and actual active-reservation dump/restore. Verdict **PASS WITH CONDITIONS - LOCAL VERIFICATION**; P17-C1 through C4 retain owner/hosted/real-provider/legal and inherited release gates. Corrected fixture/concurrency failures and isolated reruns are distinguished in the [closeout](reports/phase-17-closeout-2026-11-29.md). D-P17-002 authorizes the completed commit; no push, hosted SQL, real funds or later-phase advancement is inferred.

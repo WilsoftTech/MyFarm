@@ -1,13 +1,13 @@
 COMPLETED, hosted CI verified, owner accepted 2026-11-09; AC004 PASS locally; Phase 0 gate rests on owner acceptance, not farmer evidence ([audit](reports/phase-08-closeout-2026-11-08.md)) |COMPLETED, hosted CI verified, owner accepted 2026-11-09; AC003 PASS locally ([audit](reports/phase-08-closeout-2026-11-08.md)) |COMPLETED, hosted CI verified, owner accepted 2026-11-09; AC002 PASS locally ([audit](reports/phase-08-closeout-2026-11-08.md)) |COMPLETED, hosted CI verified, owner accepted 2026-11-09; AC001 PASS locally ([audit](reports/phase-08-closeout-2026-11-08.md)) |# Requirements traceability
 
 <!-- MYFARM-STATUS-START -->
-- Documentation review: REVIEWED - approved Q25 scope, final Phase 16 implementation and evidence-backed closeout.
-- Implementation status: REFERENCE ONLY - Phase 16 COMPLETED - 100% (7/7 software tasks), PASS WITH CONDITIONS - LOCAL VERIFICATION.
-- Last reviewed: 2026-11-25 (Africa/Nairobi).
-- Related phase/task IDs: MYF-P16-T001 through T007; D-P16-003 and D-P16-004.
-- Verified completed work: Exact supply/demand, source-protected holds, bilateral collection/disputes/immutable receipts, scoped export and cumulative local checks.
-- Remaining work/blockers: P16-C1 through C4; owner/hosted/operational and inherited release gates remain separate; no Phase 17 start.
-- Evidence/report links: [Phase 16 closeout](reports/phase-16-closeout-2026-11-25.md).
+- Documentation review: REVIEWED - approved Phase 17 simulation, source boundaries, implementation, audit and final observed evidence.
+- Implementation status: REFERENCE ONLY - Phase 17 software tasks locally verified; historical implementation statuses retained below.
+- Last reviewed: 2026-11-30 (Africa/Nairobi).
+- Related phase/task IDs: MYF-P17-T001 through T007; MYF-P17-AC001/AC002; D-P17-002/D-P17-003.
+- Verified completed work: Approved simulation and immutable source journals; 1599 unit/component, 515 integration, 100 anonymous and 280 signed-in desktop/mobile checks pass; builds, recovery and drift pass.
+- Remaining work/blockers: P17-C1 through C4; owner acceptance, hosted CI/rollout, real-provider/legal and inherited release gates remain separate.
+- Evidence/report links: [Phase 17 closeout](reports/phase-17-closeout-2026-11-29.md); [document review](reports/phase-17-document-review-2026-11-29.md).
 <!-- MYFARM-STATUS-END -->
 
 Status date: 2026-10-08. Grouped explicit capabilities map to unique requirements/tasks/acceptance tests below. Phase0 is COMPLETED100% by owner acceptance, without empirical research verification. Phase1 is BLOCKED30.77% (4/13 verified tasks); Phases2–24 remain NOT STARTED0%. Proposed safeguards/schema are identified in phase F and [decisions](DECISION-LOG.md). Paragraph locators refer to [complete normalized source](reports/source-extract.md), not guessed page numbers.
@@ -158,8 +158,8 @@ Status date: 2026-10-08. Grouped explicit capabilities map to unique requirement
 
 | ID | Source | Requirement | Phase/task | Acceptance | Test expectation | Status |
 |---|---|---|---|---|---|---|
-| MYF-P17-R001 | P0814–P0823 | After commerce integrate Payment, PaymentAttempt, Payout, Settlement, Refund, Wallet, LedgerEntry with provider adapter. | [Phase 17](phases/phase-17-payments-wallet.md) / MYF-P17-T001, MYF-P17-T002, MYF-P17-T003 | MYF-P17-AC001: Sandbox order transitions use verified provider status; unknown remains pending. | Timeout, declined payment, missing webhook, payout/refund failure. | NOT STARTED |
-| MYF-P17-R002 | P0824–P0832 | Never use mutable balance as authority; derive from immutable entries. | [Phase 17](phases/phase-17-payments-wallet.md) / MYF-P17-T004, MYF-P17-T005, MYF-P17-T006 | MYF-P17-AC002: +100,000 sale −20,000 withdrawal=80,000; corrections append compensating entries. | Webhook replay/reorder, changed-key payload, journal balance, reversal/reconciliation. | NOT STARTED |
+| MYF-P17-R001 | P0814–P0823 | After commerce integrate Payment, PaymentAttempt, Payout, Settlement, Refund, Wallet, LedgerEntry with provider adapter. | [Phase 17](phases/phase-17-payments-wallet.md) / MYF-P17-T001, MYF-P17-T002, MYF-P17-T003 | MYF-P17-AC001: Sandbox order transitions use verified provider status; unknown remains pending. | Timeout, declined payment, missing webhook, payout/refund failure. | T001-T003 locally verified (3/3); AC001 passes in the approved simulation. Real-provider activation remains P17-C2. [Evidence](reports/phase-17-closeout-2026-11-29.md). |
+| MYF-P17-R002 | P0824–P0832 | Never use mutable balance as authority; derive from immutable entries. | [Phase 17](phases/phase-17-payments-wallet.md) / MYF-P17-T004, MYF-P17-T005, MYF-P17-T006 | MYF-P17-AC002: +100,000 sale −20,000 withdrawal=80,000; corrections append compensating entries. | Webhook replay/reorder, changed-key payload, journal balance, reversal/reconciliation. | T004-T006 locally verified (3/3); AC002 passes in the approved simulation. Real-provider activation remains P17-C2. [Evidence](reports/phase-17-closeout-2026-11-29.md). |
 
 ## Phase 18 Farmer Economic Profile
 

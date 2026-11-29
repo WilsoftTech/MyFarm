@@ -9,7 +9,7 @@ export interface ExportColumn { header: string; sql: string; kind?: ExportColumn
 export interface ExportFile {
   file: string; table: string;
   /** How rows are found: by farm, by the farm's own id, or by farm and the person exporting (rows private to them). */
-  scope: "farm" | "self" | "mine" | "market-order" | "market-collection";
+  scope: "farm" | "self" | "mine" | "market-order" | "market-collection" | "wallet" | "wallet-event" | "wallet-command";
   /** A fixed extra condition written in code, never from a request. */
   only?: string;
   description: string; columns: readonly ExportColumn[];
@@ -20,6 +20,13 @@ const time = (header: string, sql = header) => col(header, sql, "time");
 const created = time("createdAt");
 
 export const EXPORT_FILES: readonly ExportFile[] = Object.freeze([
+  {file:"simulated-wallets.csv",table:"PaymentWallet",scope:"farm",description:"Synthetic seller wallets, no real funds",columns:[col("walletId","id"),col("currency"),created]},
+  {file:"simulated-payments.csv",table:"PaymentOperation",scope:"wallet",description:"Synthetic financial intents and current workflow status",columns:[col("operationId","id"),col("kind"),col("paymentId"),col("orderId"),col("collectionId"),col("amount"),col("currency"),col("status"),created]},
+  {file:"simulated-payment-attempts.csv",table:"PaymentAttempt",scope:"wallet",description:"Stable synthetic payment attempts",columns:[col("attemptId","id"),col("operationId"),col("sequence"),col("status"),created]},
+  {file:"simulated-wallet-journals.csv",table:"WalletJournal",scope:"wallet",description:"Immutable balanced simulation journals",columns:[col("journalId","id"),col("operationId"),col("attemptId"),col("stage"),col("currency"),col("reversalOfId"),created]},
+  {file:"simulated-wallet-entries.csv",table:"WalletEntry",scope:"wallet",description:"Immutable synthetic balance source entries",columns:[col("entryId","id"),col("journalId"),col("account"),col("delta"),col("currency"),created]},
+  {file:"simulated-provider-events.csv",table:"PaymentProviderEvent",scope:"wallet-event",description:"Synthetic provider observation references, without raw evidence or actor identifiers",columns:[col("eventId","id"),col("attemptId"),created]},
+  {file:"simulated-payment-receipts.csv",table:"PaymentCommand",scope:"wallet-command",description:"Synthetic command receipt references, without request payloads or other people's identifiers",columns:[col("commandId","id"),col("operationId"),col("attemptId"),col("applied"),created]},
   { file: "market-offers.csv",table:"MarketOffer",scope:"farm",description:"Commercial produce publications and withdrawals",columns:[col("offerId","id"),col("sellerName"),col("product"),col("grade"),col("district"),col("quantity"),col("unitPrice"),col("currency"),col("availableOn"),time("expiresAt"),col("closed"),created]},
   { file: "market-orders.csv",table:"MarketOrder",scope:"market-order",description:"Bilateral market orders; bookkeeping remains separate",columns:[col("orderId","id"),col("offerId"),col("buyerRequestId","requestId"),col("quantity"),col("unitPrice"),col("currency"),col("grade"),col("status"),col("reason"),time("holdUntil"),created]},
   { file: "market-collections.csv",table:"MarketCollection",scope:"market-collection",description:"All joint collection proposals, disputes and immutable receipt revisions",columns:[col("collectionId","id"),col("orderId"),col("sequence"),col("quantity"),col("unitPrice"),col("grade"),col("collectedOn"),col("reason"),col("cancel"),col("sellerApproved"),col("buyerApproved"),col("disputed"),col("receiptHash"),time("issuedAt"),created]},

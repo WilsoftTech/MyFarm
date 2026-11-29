@@ -1,0 +1,50 @@
+
+ RUN  v5.0.3 D:/Myfarm
+
+ ❯ |integration| tests/integration/payments-wallet.test.ts (7 tests | 1 failed) 14276ms
+   ❯ simulation payments against isolated PostgreSQL (7)
+     × serializes receipt correction against the first payment intent 393ms
+ ❯ |integration| tests/integration/voice-drafts.test.ts (23 tests | 1 failed) 4329ms
+   ❯ voice expense drafts with the real restricted runtime role (P12 T002) (23)
+     × saves the source total without any money/stock write or transcript/audio, and retries draft creation once 98ms
+
+ Test Files  2 failed | 44 passed (46)
+      Tests  2 failed | 512 passed (514)
+   Start at  23:51:39
+   Duration  249.25s (tests 91%, import 8%, transform 1%)
+
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  |integration| tests/integration/payments-wallet.test.ts > simulation payments against isolated PostgreSQL > serializes receipt correction against the first payment intent
+AssertionError: expected [ { status: 'fulfilled', …(1) }, …(1) ] to have a length of 1 but got 2
+
+- Expected
++ Received
+
+- 1
++ 2
+
+ ❯ tests/integration/payments-wallet.test.ts:145:53
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  |integration| tests/integration/voice-drafts.test.ts > voice expense drafts with the real restricted runtime role (P12 T002) > saves the source total without any money/stock write or transcript/audio, and retries draft creation once
+AssertionError: expected 1 to be +0 // Object.is equality
+
+- Expected
++ Received
+
+- 0
++ 1
+
+ ❯ tests/integration/voice-drafts.test.ts:45:55
+     43|     expect(saved.accountingRecordId).toBeNull();
+     44|     expect(JSON.stringify(saved)).not.toMatch(/transcript|audio/);
+     45|     expect(await mine.owner.accountingRecord.count()).toBe(before);
+       |                                                       ^
+     46|     expect(await mine.owner.stockMovement.count()).toBe(stocks);
+     47|     expect(await service.read(mine.scope.farmId, a.draftId)).toEqual(a…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯

@@ -1,13 +1,13 @@
 # Financial and inventory integrity
 
 <!-- MYFARM-STATUS-START -->
-- Documentation review: REVIEWED - final Phase 16 ownership, source locks, exact arithmetic/receipts, farm calendar and online recovery.
-- Implementation status: REFERENCE ONLY - Phase 16 software locally verified at 7/7, conditional release gates retained.
-- Last reviewed: 2026-11-25 (Africa/Nairobi).
-- Related phase/task IDs: MYF-P16-T001 through T007; D-P16-003 and D-P16-004.
-- Verified completed work: Current scope and cumulative local evidence are in the Phase 16 closeout; historical bodies retained below.
-- Remaining work/blockers: P16-C1 through C4; owner/hosted/operational/inherited release acceptance remains separate.
-- Evidence/report links: [Phase 16 closeout](../reports/phase-16-closeout-2026-11-25.md).
+- Documentation review: REVIEWED - approved Phase 17 simulation, source boundaries, implementation, audit and final observed evidence.
+- Implementation status: REFERENCE ONLY - Phase 17 software tasks locally verified; historical implementation statuses retained below.
+- Last reviewed: 2026-11-30 (Africa/Nairobi).
+- Related phase/task IDs: MYF-P17-T001 through T007; MYF-P17-AC001/AC002; D-P17-002/D-P17-003.
+- Verified completed work: Approved simulation and immutable source journals; 1599 unit/component, 515 integration, 100 anonymous and 280 signed-in desktop/mobile checks pass; builds, recovery and drift pass.
+- Remaining work/blockers: P17-C1 through C4; owner acceptance, hosted CI/rollout, real-provider/legal and inherited release gates remain separate.
+- Evidence/report links: [Phase 17 closeout](../reports/phase-17-closeout-2026-11-29.md); [document review](../reports/phase-17-document-review-2026-11-29.md).
 <!-- MYFARM-STATUS-END -->
 
 All authoritative money/quantity calculations are deterministic application/domain services. AI may explain returned values; it cannot invent balances, recognize revenue or post financial entries. Money uses exact decimals plus currency, explicit rounding and approved basis (Q09). Do not aggregate currencies or confuse household consumption, transfers and income.
@@ -59,3 +59,23 @@ Organization procurement uses the existing exact four-place money and six-place 
 ## Phase 16 market implementation - 2026-11-25
 
 Acceptance reserves exact KG quantities for 24 hours, respecting both confirmed source stock and unfilled demand. The market coordinator acquires sorted institutional locks, then the existing farm item lock; old stock mutations never acquire the market coordinator and inspect holds while holding their own source lock. Existing losses, sales, transfers, adjustments and reversals cannot deplete held stock. Current and future closing balances must support a present hold. Proposed/disputed collection retains its hold past the deadline. Two current, distinct parties confirm one exact measurement before a linked append-only stock movement and immutable receipt are issued atomically. Existing unilateral stock reversal cannot undo that trade. Corrections append receipt revisions, retain originals and keep the collected stock quantity unchanged; a changed quantity needs a newly agreed order. Trade value reuses exact quantity/money arithmetic and one half-up rounding. Market stock release does not automatically post duplicate financial entries or move funds. [Verified scope and release conditions](../reports/phase-16-closeout-2026-11-25.md).
+
+## Phase 17 preparatory evidence contracts - 2026-11-29
+
+T001 starts with pure provider-evidence assessment using the existing exact four-place money/currency schemas. Unknown, missing, timed-out or unverified observations remain pending; terminal observations must match the expected operation, attempt, command, adapter, amount and currency. This function is not authentication or provider verification and performs no financial posting. Q26 and Q27, including ADR-08's proposed balanced wallet journal, remain unapproved before dependent persistence or executable transitions. [Transition, proposals and observed checks](../reports/phase-16-17-transition-2026-11-29.md).
+
+## Approved Phase 17 simulation journal - 2026-11-29
+
+D-P17-003 subsequently approves the simulation subset of Q26/Q27 and ADR-08's balanced journal proposal. `PaymentOperation` represents PAYMENT, SETTLEMENT, PAYOUT and REFUND, with immutable attempt/command identities and appended provider observations. Attempts move once from pending to a terminal result; retries create new attempts, while commands mark completion without changing their payload. The seven-table implementation has no mutable wallet balance. Exact numeric(20,4) signed entries are balanced within one currency and one wallet; pending, available and reserved buckets cannot be negative. This is synthetic money only.
+
+| Operation | Source bucket | Destination bucket | When |
+|---|---|---|---|
+| Payment | Clearing | Pending | Matching trusted synthetic success |
+| Settlement | Pending | Available | Matching successful settlement |
+| Withdrawal/refund reserve | Available | Reserved | Durable intent, before adapter dispatch |
+| Withdrawal/refund success | Reserved | Clearing | Matching trusted success |
+| Withdrawal/refund failure | Reserved | Available | Matching trusted failure, linked compensation |
+
+An uncertain result keeps its intent and reservation; it is reconciled against the same latest attempt, rather than retried as a new payment. Explicit retry requires verified failure and creates a new attempt. Per-wallet locks serialize spend and refund-cap checks; deferred SQL constraints verify complete balanced postings at commit. The first payment and market receipt corrections share an order row lock, freezing the exact jointly issued receipt against races. Refunds retain their original payment and payer, require seller ownership/management and successful settlement, and cannot exceed available funds or the original amount less pending/successful refunds. No automatic earlier-phase bookkeeping entry or stock movement is generated.
+
+Browser SQL roles have no grants. The established shared backend role has narrowly granted workflow updates and append-only financial history; current end-user authorization remains mandatory in the application, including replay and post-dispatch checks. Owner-only wallet export excludes other actors, raw provider evidence and command bodies. Reads refuse reconstruction above 10,000 entries rather than returning a partial balance. Online confirmation and tab-scoped exact review recovery reuse the cooperative form; no offline provider verification or durable background worker is claimed. [Verification, recovery and remaining release gates](../reports/phase-17-closeout-2026-11-29.md).

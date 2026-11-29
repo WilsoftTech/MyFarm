@@ -24,6 +24,7 @@
     "supabase/policies/officer-work-runtime.sql",
     "supabase/policies/cooperatives-runtime.sql",
     "supabase/policies/market-runtime.sql",
+    "supabase/policies/payments-wallet-runtime.sql",
     "supabase/policies/browser-role-lockdown.sql"
   ]
 }

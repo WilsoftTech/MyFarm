@@ -1,16 +1,16 @@
 # Phase 17 Payments and Farmer Wallet Ledger
 
 <!-- MYFARM-STATUS-START -->
-- Documentation review: REVIEWED — T013 metadata/status scope and evidence-link relevance; historical and future-phase facts unchanged.
-- Implementation status: NOT STARTED — 0% (0/7 verified tasks).
-- Last reviewed: 2026-10-25 (Africa/Nairobi), T013 audit.
-- Related phase/task IDs: Phase 17; MYF-P17-T001 through MYF-P17-T007; review session Phase01; Phase02 review session (MYF-P02-T001–T013).
-- Verified completed work: No tasks implemented or verified in this phase; status/provider applicability reviewed only.
-- Remaining work/blockers: All 7 tasks and their acceptance/exit gates pending; Phase01 completion and future phase authorization required.
-- Evidence/report links: [Phase02 closeout](../reports/phase-02-closeout-2026-10-09.md); [Phase02 every-document review](../reports/phase-02-document-review-2026-10-09.md); [Phase01 closeout](../reports/phase-01-closeout-2026-10-08.md); [every-document review](../reports/phase-01-document-review-2026-10-08.md); [latest provider/security report](../reports/phase-01-provider-verification-2026-10-08.md). [T013 audit](../reports/phase-03-closeout-2026-10-25.md).
+- Documentation review: REVIEWED - approved Phase 17 simulation, source boundaries, implementation, audit and final observed evidence.
+- Implementation status: COMPLETED - 100% (7/7 software tasks), PASS WITH CONDITIONS - LOCAL VERIFICATION.
+- Last reviewed: 2026-11-30 (Africa/Nairobi).
+- Related phase/task IDs: MYF-P17-T001 through T007; MYF-P17-AC001/AC002; D-P17-002/D-P17-003.
+- Verified completed work: Approved simulation and immutable source journals; 1599 unit/component, 515 integration, 100 anonymous and 280 signed-in desktop/mobile checks pass; builds, recovery and drift pass.
+- Remaining work/blockers: P17-C1 through C4; owner acceptance, hosted CI/rollout, real-provider/legal and inherited release gates remain separate.
+- Evidence/report links: [Phase 17 closeout](../reports/phase-17-closeout-2026-11-29.md); [document review](../reports/phase-17-document-review-2026-11-29.md).
 <!-- MYFARM-STATUS-END -->
 
-Status: **NOT STARTED**. Date: 2026-10-08. This is a specification, not implementation approval. Related: [architecture](../architecture/system-architecture.md), [security](../architecture/security-architecture.md), [testing](../architecture/testing-strategy.md), [decisions](../DECISION-LOG.md), [traceability](../REQUIREMENTS-TRACEABILITY.md).
+Status: **SOFTWARE COMPLETED - 7/7 tasks, PASS WITH CONDITIONS - LOCAL VERIFICATION**, 2026-11-30. D-P17-003 approves only synthetic simulation and its balanced journal rules. Both scoped ACs and final cumulative checks pass; real provider/legal/hosted activation and owner acceptance remain separate. [Closeout](../reports/phase-17-closeout-2026-11-29.md).
 
 ## A. Phase Overview
 
@@ -20,9 +20,9 @@ Target users: Farmers/buyers/settlement operators. Expected outcomes: K's observ
 
 ## B. Source Requirements
 
-Source: P0813–P0833 in [complete extract](../reports/source-extract.md). Examples are illustrative. Exclusions: later phase features and any application implementation during this assignment. Balanced double-entry journals are a proposal beyond source immutable-ledger minimum. Provider calls outside DB transaction; durable outbox/reconciliation bridge failures.
+Source: P0813–P0833 in [complete extract](../reports/source-extract.md). Examples are illustrative. Exclusions: later phase features and real-provider/funds activation beyond the explicitly approved simulation. Balanced double-entry journals are approved for the simulation under D-P17-003; real-provider custody/legal/fees remain activation gates. Provider calls outside DB transaction; durable outbox/reconciliation bridge failures.
 
-Ambiguities: Q26 provider/custody/legal/KYC/fees/settlement; Q27 journal chart/pending vs available. Resolve affected policy before dependent tasks; do not invent rules.
+Q26/Q27: D-P17-003 approves local simulation, no fees, settlement before availability and reserve/compensate/unknown/refund rules. Actual provider/custody/legal/KYC/fees/regions require review and sandbox evidence before live activation.
 
 | Requirement | Source | Capability |
 |---|---|---|
@@ -59,7 +59,7 @@ Offline: see [sync](../architecture/offline-sync-architecture.md); Phases 1–6 
 
 ## F. Database Design
 
-**Proposal until implementation approval. No migrations created now.**
+**Historical schema proposal; the actual approved additive implementation is recorded below and in the closeout.** Seven tables use PaymentOperation.kind for payment/settlement/payout/refund, plus stable attempts, commands, evidence, wallet journals and entries. Both additive migrations were applied only to disposable synthetic local PostgreSQL. No mutable balance is stored.
 
 Payment(id UUID,tenantId UUID,orderId UUID,amount numeric(20,4),currency char(3),state enum); PaymentAttempt(id UUID,paymentId UUID,provider text,idempotencyKey text,providerReference text?,state enum); Payout/Settlement/Refund(id UUID,tenantId UUID,paymentId UUID?,amount numeric,currency char(3),state enum); Wallet(id UUID,tenantId UUID,ownerId UUID,currency char(3),kind enum); LedgerJournal(id UUID,tenantId UUID,eventKey text unique,currency char(3),postedAt timestamp); LedgerEntry(id UUID,journalId UUID,walletId UUID,debit numeric,credit numeric); ProviderEvent(provider text,eventId text,payloadHash text,verifiedAt timestamp,unique pair).
 
@@ -79,7 +79,7 @@ Loading announced; recoverable errors retain input and safe retry. Empty states 
 
 ## H. Implementation Tasks
 
-Execute these small stages sequentially after authorization. Field/model/provider policies remain proposals until affected decisions are resolved. Each capability separates contract/domain work, authorized service/evidence work, and user-visible acceptance. All task IDs remain pending.
+Execute these small stages sequentially after authorization. D-P17-003 resolves the executable simulation/journal subset; live-provider policies remain deferred. Each capability separates contract/domain work, authorized service/evidence work, and user-visible acceptance. All seven tasks are locally verified within D-P17-003's approved simulation, with task/AC/check evidence in the closeout.
 
 ### MYF-P17-T001 — Specify and implement domain contract for MYF-P17-R001
 
@@ -148,7 +148,7 @@ Execute these small stages sequentially after authorization. Field/model/provide
 
 Current authentication required online; expired/revoked session cannot commit. Authorize every operation, relation, export/file grant server-side. Derive tenant from verified membership/grant, never client actor/role/ownership claim. Validate schema/units/money/dates/parents server-side.
 
-Minimize contacts/GPS/finance/media, use private short-lived scoped file grants, redact secrets/content from logs. Audit sensitive writes, grants, corrections/exports with actor/time/scope/request/command. Balanced double-entry journals are a proposal beyond source immutable-ledger minimum. Provider calls outside DB transaction; durable outbox/reconciliation bridge failures.
+Minimize contacts/GPS/finance/media, use private short-lived scoped file grants, redact secrets/content from logs. Audit sensitive writes, grants, corrections/exports with actor/time/scope/request/command. Balanced double-entry journals are approved for the simulation under D-P17-003; real-provider custody/legal/fees remain activation gates. Provider calls outside DB transaction; durable outbox/reconciliation bridge failures.
 
 ## J. Testing Strategy
 
@@ -163,11 +163,11 @@ Run npm run lint, npm run typecheck, npm test, npm run build plus applicable int
 
 ## L. Phase Exit Gate
 
-Proposed gate: reviewed provider/legal model; immutable ledger reconciles; replay/reorder has one effect; sandbox evidence before activation. All K criteria have evidence, cumulative prerequisites hold, blocking security/integrity defects absent, required command results logged. PASS WITH CONDITIONS cannot waive failing mandatory tests; every nonblocking condition has owner/deadline. Later source-silent gates are proposed and need approval before execution.
+Approved simulation gate: synthetic observation/settlement transitions, immutable ledger reconciliation and replay/reorder exactly once pass. Reviewed real provider/legal model and actual provider sandbox evidence remain mandatory before live activation (P17-C2). All K criteria have evidence, cumulative prerequisites hold, blocking security/integrity defects absent, required command results logged. PASS WITH CONDITIONS cannot waive failing mandatory tests; every nonblocking condition has owner/deadline. Later source-silent gates are proposed and need approval before execution.
 
 ## M. Risks and Limitations
 
-Technical: concurrency, browser/provider compatibility and unbounded queries. Operational: support/training, shared-device privacy and recovery ownership. Integrity: wrong scope/unit/currency, missing history, duplicated retries, misunderstood metrics. Specific unknowns: Q26 provider/custody/legal/KYC/fees/settlement; Q27 journal chart/pending vs available. Deferred: later phases and unapproved provider capabilities; schemas/policies remain proposals.
+Technical: concurrency, browser/provider compatibility and unbounded queries. Operational: support/training, shared-device privacy and recovery ownership. Integrity: wrong scope/unit/currency, missing history, duplicated retries, misunderstood metrics. Remaining unknowns: real-provider/custody/legal/KYC/fees/regions and operational activation. D-P17-003 resolves Q27 and settlement semantics for the simulation only. Deferred: later phases, live providers/legal activation and hosted rollout. Approved local simulation schemas/policies are implemented and tested; P17-C1 through C4 retain release conditions.
 
 ## N. Deliverables
 
@@ -175,14 +175,14 @@ Reviewed phase module/mobile UI, approved/rehearsed migrations where needed, API
 
 ## O. Completion Checklist
 
-- [ ] MYF-P17-T001 complete with evidence.
-- [ ] MYF-P17-T002 complete with evidence.
-- [ ] MYF-P17-T003 complete with evidence.
-- [ ] MYF-P17-T004 complete with evidence.
-- [ ] MYF-P17-T005 complete with evidence.
-- [ ] MYF-P17-T006 complete with evidence.
-- [ ] MYF-P17-T007 complete with evidence.
-- [ ] Every K criterion verified.
-- [ ] Security/integrity audit, remediation and retest complete.
-- [ ] Applicable quality/E2E/integration/migration evidence recorded.
-- [ ] L gate approved; closeout/status updated from evidence.
+- [x] MYF-P17-T001 complete with evidence.
+- [x] MYF-P17-T002 complete with evidence.
+- [x] MYF-P17-T003 complete with evidence.
+- [x] MYF-P17-T004 complete with evidence.
+- [x] MYF-P17-T005 complete with evidence.
+- [x] MYF-P17-T006 complete with evidence.
+- [x] MYF-P17-T007 complete with evidence.
+- [x] Every K criterion verified.
+- [x] Security/integrity audit, remediation and retest complete.
+- [x] Applicable quality/E2E/integration/migration evidence recorded.
+- [x] L gate approved; closeout/status updated from evidence.

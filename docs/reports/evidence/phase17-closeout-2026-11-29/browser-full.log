@@ -1,0 +1,272 @@
+
+Running 280 tests using 1 worker
+
+  ok   1 [desktop] › tests\browser\activity-calendar-ui.spec.ts:7:1 › MYF-P06-AC002 Plot B fertilizer due tomorrow is upcoming, and completion records the worker and time (11.2s)
+  ok   2 [desktop] › tests\browser\activity-series-ui.spec.ts:7:1 › MYF-P06-AC003 repeating feeding creates one activity per date and stopping ends future entries (10.2s)
+  ok   3 [desktop] › tests\browser\activity-ui.spec.ts:5:1 › MYF-P06-AC001 schedules allowed activities, keeps input offline and states limits clearly (5.3s)
+  ok   4 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:57:1 › MYF-P08-AC001 the farm opens on its season and shows the source dashboard (4.7s)
+  ok   5 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:76:1 › filters: all records counts the shared cost, dates narrow it, and a bad choice explains itself (5.9s)
+  ok   6 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:106:1 › an empty farm and an unlinked season each say so instead of showing zeros (2.0s)
+  ok   7 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:120:1 › a reversed record leaves the figures (2.2s)
+  ok   8 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:132:1 › another farmer, a guessed season, and an ended session cannot see the figures (3.8s)
+  ok   9 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:163:1 › D-P08-008 with no connection it points to offline work, and unsent entries count only once sent (27.6s)
+  ok  10 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:204:1 › MYF-P08-AC002 the approved crop and bird examples show on screen, with stock as an estimate (2.4s)
+  ok  11 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:240:1 › MYF-P08-AC003 trends show +18% against the earlier season and the previous batch, and say when there is nothing to compare (2.9s)
+  ok  12 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:272:1 › D-P08-010 a second crop and a date range each say why there is no per-acre figure (2.7s)
+  ok  13 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:289:1 › D-P08-003 a purchase names its batch on the form, and unlinked costs are called out (2.5s)
+  ok  14 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:308:1 › an expense with no batch keeps working, and income has no batch field (2.4s)
+  ok  15 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:322:1 › D-P08-003 an expense saved offline with a batch sends once and counts for that batch (13.8s)
+  ok  16 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:347:1 › MYF-P08-AC004 the source farmer journey: entries made offline send once, and the farm screen adds up (15.6s)
+  ok  17 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:403:47 › the metrics endpoint denies another farmer, a guessed season and an ended session (589ms)
+  ok  18 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:403:47 › the trends endpoint denies another farmer, a guessed season and an ended session (599ms)
+  ok  19 [desktop] › tests\browser\assistant-labels-ui.spec.ts:40:1 › MYF-P11-AC003 each statement carries its label, the figures match the farm screen, and the labels are explained (2.3s)
+  ok  20 [desktop] › tests\browser\assistant-labels-ui.spec.ts:65:1 › agronomic questions are labeled not certain and point to an extension officer, never advice (1.7s)
+  ok  21 [desktop] › tests\browser\assistant-questions-ui.spec.ts:73:1 › MYF-P11-AC002 every question type answers from this farm's records, says where from, and links to the full page (7.5s)
+  ok  22 [desktop] › tests\browser\assistant-questions-ui.spec.ts:105:1 › comparing needs one season; the question box still works offline-safe and a new question keeps the season chosen (4.5s)
+  ok  23 [desktop] › tests\browser\assistant-ui.spec.ts:48:1 › MYF-P11-AC001 the highest-profit answer cites the period, the farm's records and the exact result (1.7s)
+  ok  24 [desktop] › tests\browser\assistant-ui.spec.ts:66:1 › advice gets the extension-officer referral and other questions say what can be asked (1.4s)
+  ok  25 [desktop] › tests\browser\assistant-ui.spec.ts:73:1 › an injected question only ever gets this farm's figures; another farmer cannot see, ask or delete here (2.2s)
+  ok  26 [desktop] › tests\browser\assistant-ui.spec.ts:97:1 › a farm with no money records gets no conclusion; the farmer can delete a question (2.2s)
+  ok  27 [desktop] › tests\browser\cooperatives-ui.spec.ts:31:1 › member accepts, farmer shares/forecasts, manager procures/pays and buyer sees only publication; withdrawal preserves history (6.6s)
+  ok  28 [desktop] › tests\browser\cooperatives-ui.spec.ts:83:1 › anonymous/foreign access, same-origin writes and offline feedback are enforced (1.0s)
+  ok  29 [desktop] › tests\browser\cooperatives-ui.spec.ts:94:1 › an accepted member without a farmer profile gets a setup path and no private farm access (896ms)
+  ok  30 [desktop] › tests\browser\crop-cycle-api.spec.ts:34:1 › authenticated crop API creates, lists, reads and replays a committed normalized command (544ms)
+  ok  31 [desktop] › tests\browser\crop-cycle-api.spec.ts:51:1 › released catalog data can be selected and planted through the authorized API (533ms)
+  ok  32 [desktop] › tests\browser\crop-cycle-api.spec.ts:69:1 › enterprise API derives capabilities on create, detail and list within authorized farm scope (1.1s)
+  ok  33 [desktop] › tests\browser\crop-cycle-api.spec.ts:86:1 › crop API rejects IDOR, forged scope, CSRF and changed replay payloads (776ms)
+  ok  34 [desktop] › tests\browser\crop-cycle-api.spec.ts:99:1 › crop API preserves atomic failure and checks a revoked server session (351ms)
+  ok  35 [desktop] › tests\browser\crop-cycle-ui.spec.ts:44:1 › empty/setup states → planting with dates/units → perennial → separate farm histories (8.7s)
+  ok  36 [desktop] › tests\browser\crop-cycle-ui.spec.ts:78:1 › all released catalog crops can be planted through the same form without crop-specific behavior (28.0s)
+  ok  37 [desktop] › tests\browser\crop-cycle-ui.spec.ts:101:1 › unsupported capabilities stay unavailable on detail, list and both production selectors (9.9s)
+  ok  38 [desktop] › tests\browser\crop-cycle-ui.spec.ts:151:1 › excess area fails without an effect, retains draft, then records the explicit reason (3.6s)
+  ok  39 [desktop] › tests\browser\crop-cycle-ui.spec.ts:162:1 › offline open form reconnects without losing details or creating duplicate cycles (2.1s)
+  ok  40 [desktop] › tests\browser\crop-cycle-ui.spec.ts:170:1 › lost response after committing a crop retries exactly once with its original request identity (2.2s)
+  ok  41 [desktop] › tests\browser\crop-cycle-ui.spec.ts:184:1 › nested farm links, foreign presets and other users deny access; revocation retains an unsaved draft (4.5s)
+  ok  42 [desktop] › tests\browser\crop-cycle-ui.spec.ts:199:1 › provider failures remain errors, recover with retry, and never imply a saved record (2.6s)
+  ok  43 [desktop] › tests\browser\crop-cycle-ui.spec.ts:212:1 › later parent choices preserve the draft and crop list pagination stays scoped (5.5s)
+  ok  44 [desktop] › tests\browser\crop-cycle-ui.spec.ts:229:1 › unknown plot area and inactive parents block setup; expired sessions cannot open it (1.4s)
+  ok  45 [desktop] › tests\browser\farm-accounting-api.spec.ts:29:1 › authenticated accounting API records a sale, a partial payment and replays exactly once (AC001 via HTTP) (566ms)
+  ok  46 [desktop] › tests\browser\farm-accounting-api.spec.ts:51:1 › accounting API rejects floats, forged scope, CSRF, IDOR, other users and changed replays (799ms)
+  ok  47 [desktop] › tests\browser\farm-accounting-api.spec.ts:70:1 › accounting API checks a revoked server session (226ms)
+  ok  48 [desktop] › tests\browser\farm-accounting-api.spec.ts:77:1 › archived category: history keeps its name over HTTP while new records and the picker exclude it (P04-T005) (413ms)
+  ok  49 [desktop] › tests\browser\farm-accounting-reports-ui.spec.ts:43:1 › AC003: link UGX 150,000 fertilizer to maize 2027A; a link matching no crop cycle keeps the draft (2.3s)
+  ok  50 [desktop] › tests\browser\farm-accounting-reports-ui.spec.ts:68:1 › AC004 and AC005: gross margin 350,000, summary answers, ties, filters and an audited CSV (5.7s)
+  ok  51 [desktop] › tests\browser\farm-accounting-reports-ui.spec.ts:107:1 › AC002: an archived category stays readable on past records and leaves the picker (1.7s)
+  ok  52 [desktop] › tests\browser\farm-accounting-reports-ui.spec.ts:121:1 › reports and exports are denied to other users and admins (1.5s)
+  ok  53 [desktop] › tests\browser\farm-accounting-ui.spec.ts:45:1 › AC001: one sale, a partial payment, UGX 120,000 still to receive and one revenue record (4.3s)
+  ok  54 [desktop] › tests\browser\farm-accounting-ui.spec.ts:77:1 › an expense records how it was paid; a purchase is paid in full; farms stay separate (3.9s)
+  ok  55 [desktop] › tests\browser\farm-accounting-ui.spec.ts:102:1 › overpayment and a lost response keep the draft and never duplicate a payment (2.7s)
+  ok  56 [desktop] › tests\browser\farm-accounting-ui.spec.ts:128:1 › payments are reversed before the sale; reversals keep history and restore what is due (3.8s)
+  ok  57 [desktop] › tests\browser\farm-accounting-ui.spec.ts:152:1 › offline forms keep details and save once after reconnecting (1.8s)
+  ok  58 [desktop] › tests\browser\farm-accounting-ui.spec.ts:161:1 › other farms, users and kinds are denied; revocation keeps the draft; expired sessions sign in again (4.6s)
+  ok  59 [desktop] › tests\browser\farm-export-ui.spec.ts:29:1 › D-P09-013 a farmer downloads everything on the farm as one ZIP of spreadsheet files, audited (1.3s)
+  ok  60 [desktop] › tests\browser\farm-export-ui.spec.ts:50:1 › D-P09-014 the export is limited to 3 a day; another farmer and anonymous visitors get nothing (909ms)
+  ok  61 [desktop] › tests\browser\harvest-ui.spec.ts:7:1 › harvest entry preserves offline input, posts once and denies foreign farm access (6.1s)
+  ok  62 [desktop] › tests\browser\insights-ui.spec.ts:59:1 › MYF-P10-AC001 an alert shows its values, both periods, the rule version and the coverage, and can be marked as seen (4.8s)
+  ok  63 [desktop] › tests\browser\insights-ui.spec.ts:87:1 › thin records are listed with the reason, and a farm without batches says so (2.4s)
+  ok  64 [desktop] › tests\browser\insights-ui.spec.ts:99:1 › another farmer cannot see or acknowledge this farm's alerts; a stale acknowledgement is refused (3.1s)
+  ok  65 [desktop] › tests\browser\insights-ui.spec.ts:115:1 › D-P10-009 past 30 checks a minute, the Alerts page says to wait and the API answers 429; other farmers are not affected (1.3s)
+  ok  66 [desktop] › tests\browser\insights-ui.spec.ts:143:1 › MYF-P10-AC002 thresholds and the feed in stock are stated, and units must match before feed is judged (4.5s)
+  ok  67 [desktop] › tests\browser\insights-ui.spec.ts:184:1 › offline, the alert stays readable and marking it as seen waits for a connection (3.0s)
+  x   68 [desktop] › tests\browser\market-ui.spec.ts:38:1 › RFQ to published supply, exact reservation, joint pickup and immutable receipt (7.9s)
+  ok  69 [desktop] › tests\browser\market-ui.spec.ts:66:1 › market review survives response loss/reload; other accounts and offline writes are refused (2.7s)
+  ok  70 [desktop] › tests\browser\officer-dashboard-ui.spec.ts:25:1 › owner consent grants one farm, dashboard shows actual counts, revocation removes it (2.6s)
+  ok  71 [desktop] › tests\browser\officer-dashboard-ui.spec.ts:51:1 › unassigned dashboard exposes no farmer directory and guessed owner pages deny (944ms)
+  ok  72 [desktop] › tests\browser\officer-dashboard-ui.spec.ts:59:1 › offline consent is disabled and typed details survive reconnect (484ms)
+  ok  73 [desktop] › tests\browser\officer-work-ui.spec.ts:29:1 › officer prepares a draft; only the named farmer reviews and accepts the exact details (4.5s)
+  ok  74 [desktop] › tests\browser\officer-work-ui.spec.ts:53:1 › offline visit and photo survive reload, sync once, and revoked work stays recoverable (6.1s)
+  ok  75 [desktop] › tests\browser\offline-actions-ui.spec.ts:53:1 › MYF-P07-AC002 all eight actions work with the server stopped and survive a reload (11.7s)
+  ok  76 [desktop] › tests\browser\offline-actions-ui.spec.ts:143:1 › MYF-P07-AC001 a full phone says nothing was saved and keeps the farmer's input (10.4s)
+  ok  77 [desktop] › tests\browser\offline-replay-ui.spec.ts:14:1 › MYF-P07-AC004 the source's critical test: offline expense, lost acknowledgement, reconnect, one transaction (12.1s)
+  ok  78 [desktop] › tests\browser\offline-replay-ui.spec.ts:42:1 › MYF-P07-AC004 two tabs sending at once create one transaction (10.8s)
+  ok  79 [desktop] › tests\browser\offline-replay-ui.spec.ts:60:1 › MYF-P07-AC004 two phones finishing one task: one is accepted and the other asks for review (16.5s)
+  ok  80 [desktop] › tests\browser\offline-replay-ui.spec.ts:86:1 › MYF-P07-AC004 a revoked member keeps their entry but cannot commit it, and an ended session asks to sign in (11.3s)
+  ok  81 [desktop] › tests\browser\offline-replay-ui.spec.ts:114:1 › MYF-P07-AC004 an interrupted or expired pull keeps saved copies and unsent entries (8.2s)
+  ok  82 [desktop] › tests\browser\offline-replay-ui.spec.ts:141:1 › D-P07-002 entries older than the support window warn clearly and still send once, and a full queue refuses new ones (13.4s)
+  ok  83 [desktop] › tests\browser\offline-replay-ui.spec.ts:191:1 › D-P07-003 a shared phone keeps accounts apart, and unsent entries wait for their own account (14.5s)
+  ok  84 [desktop] › tests\browser\offline-replay-ui.spec.ts:229:1 › a service worker replaced while entries wait leaves them intact and they still send (16.2s)
+  ok  85 [desktop] › tests\browser\offline-replay-ui.spec.ts:254:1 › an exclusive browser sender recovers a reload's unexpired lease and records the expense once (19.8s)
+  ok  86 [desktop] › tests\browser\offline-shell-ui.spec.ts:21:1 › MYF-P07-AC001 the shell reopens with no network and signed-in pages are never stored (11.2s)
+  ok  87 [desktop] › tests\browser\offline-shell-ui.spec.ts:57:1 › MYF-P07-AC001 storage warnings are visible and a phone with no prepared account says so (1.5s)
+  ok  88 [desktop] › tests\browser\offline-shell-ui.spec.ts:75:1 › MYF-P07-AC001 eviction leaves a working empty shell, and sign-out clears cached data but keeps unsent entries (2.5s)
+  ok  89 [desktop] › tests\browser\offline-sync-ui.spec.ts:7:1 › MYF-P07-AC003 entries saved offline send on reconnecting, with a photo after its parent (25.6s)
+  ok  90 [desktop] › tests\browser\offline-sync-ui.spec.ts:53:1 › MYF-P07-AC003 a send abandoned by a crash goes again, once (29.5s)
+  ok  91 [desktop] › tests\browser\offline-sync-ui.spec.ts:71:1 › MYF-P07-AC003 a refused entry stays for repair, holds its child, and sends after fixing (33.2s)
+  ok  92 [desktop] › tests\browser\offline-sync-ui.spec.ts:109:1 › MYF-P07-AC003 a stale edit asks for review and never overwrites the newer change (22.5s)
+  ok  93 [desktop] › tests\browser\offline-sync-ui.spec.ts:140:1 › MYF-P07-AC003 a passing server failure retries, and a copy of unsent entries can be downloaded (11.9s)
+  ok  94 [desktop] › tests\browser\payments-ui.spec.ts:49:1 › simulated trade payment, uncertain result, settlement and exact withdrawal on mobile and desktop (5.2s)
+  ok  95 [desktop] › tests\browser\pilot-ui.spec.ts:43:1 › MYF-P09-AC001 staff open a cohort, a farmer joins and is counted once, and leaving removes them (5.2s)
+  ok  96 [desktop] › tests\browser\pilot-ui.spec.ts:131:1 › a wrong code is refused plainly and joins nothing (849ms)
+  ok  97 [desktop] › tests\browser\pilot-ui.spec.ts:141:1 › MYF-P09-AC002 staff record what they see, write findings on it, and decide only what the evidence allows (3.1s)
+  ok  98 [desktop] › tests\browser\poultry-batch-api.spec.ts:29:1 › authenticated poultry API creates, lists, reads and replays a committed normalized command (356ms)
+  ok  99 [desktop] › tests\browser\poultry-batch-api.spec.ts:45:1 › poultry API rejects fractional birds, duplicate labels, IDOR, forged scope, CSRF and changed replays (683ms)
+  ok 100 [desktop] › tests\browser\poultry-batch-api.spec.ts:63:1 › poultry API checks a revoked server session (210ms)
+  x  101 [desktop] › tests\browser\poultry-batch-ui.spec.ts:42:1 › empty/setup states → batch with whole count and provenance → separate farm histories (89ms)
+  x  102 [desktop] › tests\browser\poultry-batch-ui.spec.ts:79:1 › a duplicate batch name on the farm fails without an effect, keeps the draft, then saves when renamed (133ms)
+  x  103 [desktop] › tests\browser\poultry-batch-ui.spec.ts:92:1 › offline open form reconnects without losing details or creating duplicate batches (171ms)
+  x  104 [desktop] › tests\browser\poultry-batch-ui.spec.ts:100:1 › lost response after committing a batch retries exactly once with its original request identity (132ms)
+  x  105 [desktop] › tests\browser\poultry-batch-ui.spec.ts:114:1 › nested farm links, foreign presets and other users deny access; revocation retains an unsaved draft (120ms)
+  x  106 [desktop] › tests\browser\poultry-batch-ui.spec.ts:129:1 › provider failures remain errors, recover with retry, and never imply a saved record (161ms)
+  x  107 [desktop] › tests\browser\poultry-batch-ui.spec.ts:142:1 › later enterprise choices preserve the draft and batch list pagination stays scoped (115ms)
+  x  108 [desktop] › tests\browser\poultry-batch-ui.spec.ts:155:1 › closed or crop-only enterprises block setup; expired sessions cannot open it (171ms)
+  ok 109 [desktop] › tests\browser\poultry-production-ui.spec.ts:4:1 › source flock reconstructs 105 birds after purchase, mortality and an atomic sale (2.8s)
+[WebServer] (node:4692) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:15436) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+(node:17340) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] {"event":"request_failed","requestId":"fe35a989-c04c-46d6-8ca4-69f3256c6ca1","code":"CONFLICT"}
+[WebServer] {"event":"request_failed","requestId":"60ae19fd-5056-47a4-85eb-4e5e7fd3137d","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"60ab757c-7127-496e-a7f7-5e412d0adb19","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"0cce5734-cb80-484c-b3da-62bd06ceb03a","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"6809320c-463d-4b01-bf6d-16a5932be51e","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"dde757ff-378c-4779-a95a-624371a78f53","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"d931f75e-dc27-4c03-80a1-6c4f2d827bcf","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"14664907-1ae8-4c24-b662-aee3fa59c81c","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"f10acc4b-5747-4313-8129-872d15f7ef68","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"61d30a10-9528-469c-b7d2-a9fd10f25047","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"59269eb8-2805-4133-8da5-4341d4653bf3","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"366cbf2a-e13a-4660-8ec3-84fef866eb85","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"e0759bea-1832-48b0-bc7d-bece115f1bf8","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"91eb0d73-d18e-4383-8dea-46e9f4a3bcd9","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"dd9d9291-1b2a-4021-a41a-fefa101440a7","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"253c0398-31d2-4c3e-932e-1c30f67b76cb","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"a25140aa-2994-4981-9d83-7c270d54fc6b","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"e2917360-dff1-4e53-a657-35c8f9004de8","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"b6117a0f-5864-4fcd-b3a3-82b40c4e96a0","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"f9dab65b-847d-4291-8480-513e4431d410","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"981f1a78-f41d-41af-835c-6306ea05c0e4","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"922935f6-b81d-48d6-837a-1409836b18b1","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"5e099749-7aac-4fe2-9a59-875fcb51ab3d","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"c3a0a464-abea-450e-b699-df6f86e3bf18","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"99f494ea-66fc-437a-bfd4-82b826d5d015","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"0706b89f-498a-4206-8059-c4fa0144774c","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"215371f5-6a37-4445-b11a-a69e9d609c66","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"499ca349-6a8e-40aa-85aa-a88ed879b317","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"ff1b0c2c-6c7a-4648-a1b1-55ef99cb5fe9","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"530a4cc1-e778-4407-8905-f5ed7e3b50d6","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"dda627b2-a93f-4f90-8d8f-07b4cca90ca7","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"e147dcb8-0e79-4122-95b2-a80834839981","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"b9d5049d-77dc-48a5-93e8-c945e94b1e6e","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"e6f97c81-b9a5-4750-8a7d-b82348611f2e","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"cf3158ac-0e5d-44a5-8c94-b3d92fcfce24","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"933af53d-153e-41a4-a862-723b205f2c25","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"21db0f4d-cf3f-438d-b929-8ac84653ec17","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"76f2a600-51f2-47e1-9db9-4b805f55c14d","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"11a385cb-e5df-49d5-bb6a-c73ec67a354f","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"09d0712d-cf3e-495a-94cc-7c747a49055c","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"98d01b8d-1db0-4392-a714-9b1b156cef66","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"83391668-7e12-4947-9411-fbb7dd804be2","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"b750758b-61be-4a6c-891f-b5cade279e15","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"f57d50f1-f011-420e-866f-d55a4ccf9c2e","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"ded64853-a1d4-46ac-b6b4-81e064677e63","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"214209a4-7394-4fb7-8f85-6a1dd8a162c4","code":"CONFLICT"}
+[WebServer] {"event":"request_failed","requestId":"6ca44b97-8fff-49b3-8a91-4c32abcc8dbb","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"52766c66-e526-4e06-a434-08b49f97a8f1","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"3fe1af19-f6a3-415b-9e3c-c88714ba58b3","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"36cf44d8-22f9-4ef2-8056-722dcc0e4559","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"e4ac46e9-a044-46e9-bfa7-7e0a76f23b5c","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"ec56896b-d56c-4eea-b59a-d3c6cc76d239","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"664a74d0-aa18-4a11-ba7f-30fe0be48bc5","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"066dd554-8920-4fc8-ac83-48fda3cff15b","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"17700a86-39d6-4f34-ad74-55292da6ecdf","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"67232664-c778-4006-b378-2add7286c0a6","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"0c028852-42c1-4b33-9595-3ef6d7b1ab48","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"170ea3ec-decb-4a33-ab07-d506976fc7ed","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"9c7f2874-0a2f-4eae-ae66-ea3ef1fdedaa","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"5d014114-241e-41c1-90a9-25c638958fda","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"0ac7c1cf-1b3d-4e2b-9665-e6723c85ceae","code":"FORBIDDEN"}
+[WebServer] ⨯ Error [FoundationError]: UNAVAILABLE
+[WebServer]     at d (D:\Myfarm\.next\server\chunks\ssr\[root-of-the-server]__1f0pufoym0267._.js:1:2357)
+[WebServer]     at async m (D:\Myfarm\.next\server\chunks\ssr\src_0humf6br7abfv._.js:1:766) {
+[WebServer]   code: 'UNAVAILABLE',
+[WebServer]   digest: '3398718053'
+[WebServer] }
+[WebServer] {"event":"request_failed","requestId":"5e489e37-71e1-4772-89ab-de1bf2bae72b","code":"UNAVAILABLE"}
+[WebServer] {"event":"request_failed","requestId":"9713f7db-353b-48f5-9f28-d6e9f3824b1e","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"3a159fb4-7ac7-4956-8395-1d1b01cc3326","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"be9f52d8-8031-4572-8553-9c039fc9f420","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"fd9c27ac-7cd3-4635-a8fb-117ab86d8029","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"32ef4498-b4e0-44ef-9dd9-af34a8fc113b","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"ee5e898e-5e50-420f-baf9-30f6f837470d","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"45572d65-6b8f-4b81-91ec-e7480aced956","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"8ae0ee86-ad40-4509-b72d-f29a6bfcd578","code":"CONFLICT"}
+[WebServer] {"event":"request_failed","requestId":"6cec2ba7-e438-465a-88a6-6d3ccd4395df","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"5fc269a8-8fce-4214-ba1d-c0bc97660dff","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"346474b0-c961-45a6-a3b0-29f50dd13fc2","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"a42751ef-8c9f-42f1-a001-f916219d337b","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"38d302f6-308d-483f-bb07-0d66b8209317","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"ddd40c28-1824-4cab-a699-185a9f1a3d33","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"7f3a1297-b38d-47e9-b2a6-9bd62f828831","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"bf9fbab2-5b3c-4709-b81f-ba2ef254586e","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"147235f5-4769-4796-b8ea-d30ccdc4c1a5","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"5e17814e-1025-41c7-b9ac-76a1e181fe6b","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"235345c0-1c67-42e3-b12b-7aad228d8813","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"2eeec8d0-dc14-4534-8ee0-8d108ac27574","code":"CONFLICT"}
+[WebServer] {"event":"request_failed","requestId":"a04f8335-33d8-4ca6-8ca2-8d31b94842a7","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"c9ba5a27-348c-41ab-89ae-79063d5d4d88","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"1f583437-c634-4144-a21a-df434649b7b7","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"ad52f319-e54c-4176-a8d6-60fefc53e05f","code":"CONFLICT"}
+[WebServer] {"event":"request_failed","requestId":"de10e2fc-9664-493a-93d4-47cb3f66eed6","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"c7c1ff91-ecb6-4ebb-bd29-5114581a934e","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"5643a7e8-215b-46de-9104-3b1f3790e4e5","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"668de001-b0f5-4b05-89ae-6fd00c97b679","code":"RATE_LIMITED"}
+[WebServer] {"event":"request_failed","requestId":"64c8bc6c-8d5f-4db4-ae7b-3f4635d36916","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"1e9da1dc-3f18-4eb4-b9ec-f9e35978a3e2","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"efd22ac7-9261-4d4c-80b9-0a043b2214a7","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"6f7c72c7-950d-4373-a8af-450f1d22c88d","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"135c5139-6519-4c06-881e-cd50cac7c8bd","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"cf7021b2-7e1b-44fa-8a94-6a759146b59f","code":"CONFLICT"}
+[WebServer] {"event":"request_failed","requestId":"541de32f-8487-4a07-978a-9dcc68c31a82","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"4e5244c2-d19c-4df2-94c2-ae4a58d92f1d","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"dcf549f1-db0a-484f-a107-468769f9aada","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"71cb305c-915d-401a-957a-598fd903759b","code":"RATE_LIMITED"}
+(node:13544) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] {"event":"request_failed","requestId":"bdecdbcf-d452-496c-a794-395877432e64","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"4c15e0cd-f9ec-4427-a9f8-3f7d72d08ecb","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"9e5b4ae6-8d1d-4260-b8d9-369a8f0f1cb7","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"4348b2a2-099c-4654-9cfe-786933ed4baf","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"41b5045d-d57d-4d2d-a234-fc325e598314","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"f9a72076-6ab5-4758-8d92-75aba2976f92","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"d7500033-fae3-433e-8bb0-9e76564ea819","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"6265a62f-77f3-4279-a9fb-847aeb09fdd3","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"47b84075-b56d-45c6-bd83-0e8084627052","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"a6acb59d-5de9-490e-8eee-14f25285bb73","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"d6176ee4-0eef-4292-9ab0-c4676192480f","code":"CONFLICT"}
+[WebServer] {"event":"request_failed","requestId":"af64b095-2c45-48ff-88fe-7a07a8a49464","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"09ab55a3-0d2c-4993-8873-8b9eb913f3c4","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"1f505143-68bd-4750-a2cc-92c6c454452c","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"7a23c170-50e0-48bc-861a-83c1381932c0","code":"CONFLICT"}
+[WebServer] {"event":"request_failed","requestId":"5c133fe3-bc41-4e95-a8e0-f04527d9cc89","code":"CONFLICT"}
+[WebServer] {"event":"request_failed","requestId":"717917ed-92b9-45a9-b7e9-aa005bb4d079","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"363d2356-b2f6-419e-875b-ed23656a4e2d","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"8466ca8b-7547-446a-b742-df362598a77c","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"aef0c60c-6051-44ce-91b9-544e165f7aaf","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"e8d6e20f-a3da-495c-864e-ba7751232552","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"35197be8-e32a-4439-ab2b-d18e874005d1","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"42b8ef5b-1dfa-4c01-9a48-078da60a5060","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"2ca91b12-ccec-401b-bc90-c07e1ea67c0c","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"93361b11-637c-418c-b9e9-905c819813d3","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"35a0a789-c58b-4f41-aafd-54d3a5e63683","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"5d151d2d-1c73-432d-b137-e77e10787752","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"8d3e7fa3-1fc5-46b9-9294-7305883bcde3","code":"UNAUTHENTICATED"}
+(node:12216) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:5212) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:4508) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:11592) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:12152) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:18032) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:18292) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:16000) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] {"event":"request_failed","requestId":"2cb0cc5e-1ddd-4bb1-931f-c5f32906379a","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"f9285011-2311-4c78-88a3-9db7032176b8","code":"FORBIDDEN"}

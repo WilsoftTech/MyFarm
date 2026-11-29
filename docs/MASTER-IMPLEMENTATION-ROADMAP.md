@@ -1,6 +1,10 @@
 # Master implementation roadmap
 
-**Current execution checkpoint - 2026-11-25:** Phase 16 T001-T007 software tasks COMPLETED (7/7, 100%), PASS WITH CONDITIONS - LOCAL VERIFICATION under approved Q25 (D-P16-003). 1,532 unit/component, 507 full integration in Africa/Nairobi, 56 targeted non-UTC, 96 anonymous and 278 full signed-in desktop/mobile checks pass; final focused market acceptance, normal/fixture builds, zero drift, exact migration checksums and actual active-hold/receipt dump/restore pass. Three additive migrations/policies are synthetic local only. P16-C1 through C4 retain owner/hosted/operational/inherited release gates. Commit is authorized; no push, hosted SQL, deployment or Phase 17 start. [Closeout and evidence](reports/phase-16-closeout-2026-11-25.md).
+**Current execution checkpoint - 2026-11-30:** Phase 17 T001-T007 software tasks COMPLETED (7/7, 100%), PASS WITH CONDITIONS - LOCAL VERIFICATION in the explicitly approved simulation-only scope (D-P17-003). 1599 unit/component, 515 integration in Africa/Nairobi, 37 focused financial/market/export, 100 anonymous and 280 signed-in desktop/mobile checks pass; normal/fixture builds, zero drift, all 34 migration byte checksums and actual active-reservation dump/restore pass. Two additive migrations/policy are local synthetic only. P17-C1 through C4 retain owner, hosted CI/rollout, real-provider/legal and inherited release gates. Commit is authorized; no push, hosted SQL, real funds or Phase 18 start. [Closeout and evidence](reports/phase-17-closeout-2026-11-29.md).
+
+**Previous execution checkpoint - 2026-11-29:** Phase 17 STARTED - T001 preparatory contracts/domain, 0/7 tasks complete. Provider-independent evidence assessment passes 34 new unit cases; 1566 cumulative unit/component cases, lint, typecheck, boundaries and normal build pass. Q26/Q27 proposals remain unapproved before dependent payment/ledger work. Phase 16's local conditional closeout is accepted for sequencing; hosted CI/publication and P16 release conditions remain. No schema/provider/hosted/Git publication change. [Transition and pending proposals](reports/phase-16-17-transition-2026-11-29.md).
+
+**Previous execution checkpoint - 2026-11-25:** Phase 16 T001-T007 software tasks COMPLETED (7/7, 100%), PASS WITH CONDITIONS - LOCAL VERIFICATION under approved Q25 (D-P16-003). 1,532 unit/component, 507 full integration in Africa/Nairobi, 56 targeted non-UTC, 96 anonymous and 278 full signed-in desktop/mobile checks pass; final focused market acceptance, normal/fixture builds, zero drift, exact migration checksums and actual active-hold/receipt dump/restore pass. Three additive migrations/policies are synthetic local only. P16-C1 through C4 retain owner/hosted/operational/inherited release gates. Commit is authorized; no push, hosted SQL, deployment or Phase 17 start. [Closeout and evidence](reports/phase-16-closeout-2026-11-25.md).
 
 **Previous execution checkpoint - 2026-11-24:** Phase 15 owner-accepted CLOSED at 7/7, PASS WITH CONDITIONS - LOCAL AND HOSTED CI VERIFICATION; final-commit CI passed and P15-C1 is resolved. P15-C2 through C4 persist. Phase 16 implementation is authorized and started: T001 partial, 0/7 complete tasks; exact quantity/availability/demand-comparison primitives pass 22 targeted tests. Q25 buyer/reservation/collection decisions remain pending before dependent work. No hosted SQL, deployment or Phase 16 publication. [Transition, scope and evidence](reports/phase-15-16-transition-2026-11-24.md).
 
@@ -11,13 +15,13 @@
 **Hosted CI follow-up - 2026-11-23:** Final Phase 14 implementation `73dddd0` passed [MyFarm quality run 44995078487](https://github.com/WilsoftTech/MyFarm/actions/runs/44995078487). P14-C1's CI requirement is verified; owner acceptance and P14-C2 through C4 remain pending. No Phase 15 authorization, hosted-development SQL or deployment is inferred. [Evidence](reports/phase-14-closeout-2026-11-22.md#hosted-ci-follow-up---2026-11-23).
 
 <!-- MYFARM-STATUS-START -->
-- Documentation review: REVIEWED - approved Q25 scope, final Phase 16 implementation and evidence-backed closeout.
-- Implementation status: REFERENCE ONLY - Phase 16 COMPLETED - 100% (7/7 software tasks), PASS WITH CONDITIONS - LOCAL VERIFICATION.
-- Last reviewed: 2026-11-25 (Africa/Nairobi).
-- Related phase/task IDs: MYF-P16-T001 through T007; D-P16-003 and D-P16-004.
-- Verified completed work: Exact supply/demand, source-protected holds, bilateral collection/disputes/immutable receipts, scoped export and cumulative local checks.
-- Remaining work/blockers: P16-C1 through C4; owner/hosted/operational and inherited release gates remain separate; no Phase 17 start.
-- Evidence/report links: [Phase 16 closeout](reports/phase-16-closeout-2026-11-25.md).
+- Documentation review: REVIEWED - approved Phase 17 simulation, source boundaries, implementation, audit and final observed evidence.
+- Implementation status: REFERENCE ONLY - Phase 17 software tasks locally verified; historical implementation statuses retained below.
+- Last reviewed: 2026-11-30 (Africa/Nairobi).
+- Related phase/task IDs: MYF-P17-T001 through T007; MYF-P17-AC001/AC002; D-P17-002/D-P17-003.
+- Verified completed work: Approved simulation and immutable source journals; 1599 unit/component, 515 integration, 100 anonymous and 280 signed-in desktop/mobile checks pass; builds, recovery and drift pass.
+- Remaining work/blockers: P17-C1 through C4; owner acceptance, hosted CI/rollout, real-provider/legal and inherited release gates remain separate.
+- Evidence/report links: [Phase 17 closeout](reports/phase-17-closeout-2026-11-29.md); [document review](reports/phase-17-document-review-2026-11-29.md).
 <!-- MYFARM-STATUS-END -->
 
 **Previous execution checkpoint - 2026-11-22:** Phase 14 T001-T007 software tasks locally verified (7/7); PASS WITH CONDITIONS - LOCAL VERIFICATION. Owner acceptance and hosted rollout remain pending. 1469 unit/component, 460 integration, 21 non-UTC officer, 88 anonymous and 268 signed-in desktop/mobile tests pass; normal/fixture builds, zero drift and actual officer dump/restore pass. Migrations/policies are local synthetic only. Phase 13 remains owner-accepted closed with its carried conditions. [Closeout](reports/phase-14-closeout-2026-11-22.md).

@@ -1,0 +1,641 @@
+[WebServer] (node:7048) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:2612) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 280 tests using 1 worker
+
+(node:12304) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] {"event":"request_failed","requestId":"1be6f140-0e23-44e0-872d-a5424b432882","code":"CONFLICT"}
+[WebServer] {"event":"request_failed","requestId":"adf8aa4c-bc07-49ee-b35c-29397c3f8bbb","code":"FORBIDDEN"}
+  ok   1 [desktop] › tests\browser\activity-calendar-ui.spec.ts:7:1 › MYF-P06-AC002 Plot B fertilizer due tomorrow is upcoming, and completion records the worker and time (6.9s)
+[WebServer] {"event":"request_failed","requestId":"ed8f29ef-8940-40d5-bfbb-6901abe82107","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"cb80818c-9763-4a56-be0f-97b0f8e00f3e","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"e9cf58f0-869d-4171-bd9c-5cc9b871e1d3","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"52922647-2f45-43cb-a5c2-414451aeb683","code":"FORBIDDEN"}
+  ok   2 [desktop] › tests\browser\activity-series-ui.spec.ts:7:1 › MYF-P06-AC003 repeating feeding creates one activity per date and stopping ends future entries (5.7s)
+[WebServer] {"event":"request_failed","requestId":"4ae89a6d-ed60-4c1a-9899-90e729092c9e","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"60bcb19d-b506-47e4-b2fb-68c0768cb9f4","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"2354c12e-8ea3-4f22-b162-2830730041d8","code":"FORBIDDEN"}
+  ok   3 [desktop] › tests\browser\activity-ui.spec.ts:5:1 › MYF-P06-AC001 schedules allowed activities, keeps input offline and states limits clearly (3.1s)
+  ok   4 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:57:1 › MYF-P08-AC001 the farm opens on its season and shows the source dashboard (2.6s)
+  ok   5 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:76:1 › filters: all records counts the shared cost, dates narrow it, and a bad choice explains itself (3.4s)
+  ok   6 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:106:1 › an empty farm and an unlinked season each say so instead of showing zeros (1.4s)
+  ok   7 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:120:1 › a reversed record leaves the figures (885ms)
+[WebServer] {"event":"request_failed","requestId":"deba4241-a69e-4664-9314-b47fa590b3ab","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"6bfb3d52-7c5b-48c7-ada9-68a2f27ad94e","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"322c60f2-b335-47fb-97f0-064bbe31e682","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"a838c1c6-6244-4313-8449-b612410e295c","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"2e139ecc-1e4f-406a-8b28-aeabb6fc9c18","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"5f19f40f-8c06-47fc-8ff3-cb29e21a6b57","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"89d0c142-0bdd-4898-9fd6-d0c15eb88184","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"a3343f67-336c-42a4-aa64-2e9a9f99764f","code":"UNAUTHENTICATED"}
+  ok   8 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:132:1 › another farmer, a guessed season, and an ended session cannot see the figures (1.9s)
+  ok   9 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:163:1 › D-P08-008 with no connection it points to offline work, and unsent entries count only once sent (11.2s)
+  ok  10 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:204:1 › MYF-P08-AC002 the approved crop and bird examples show on screen, with stock as an estimate (2.2s)
+  ok  11 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:240:1 › MYF-P08-AC003 trends show +18% against the earlier season and the previous batch, and say when there is nothing to compare (2.6s)
+  ok  12 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:272:1 › D-P08-010 a second crop and a date range each say why there is no per-acre figure (2.1s)
+  ok  13 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:289:1 › D-P08-003 a purchase names its batch on the form, and unlinked costs are called out (2.5s)
+  ok  14 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:308:1 › an expense with no batch keeps working, and income has no batch field (2.2s)
+  ok  15 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:322:1 › D-P08-003 an expense saved offline with a batch sends once and counts for that batch (12.1s)
+  ok  16 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:347:1 › MYF-P08-AC004 the source farmer journey: entries made offline send once, and the farm screen adds up (12.6s)
+[WebServer] {"event":"request_failed","requestId":"a4f1c413-8778-4a48-af09-d0e0aced0f30","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"20e78fdc-374d-4a1a-8251-46f4764212a2","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"9d9854a6-e295-4ba6-9eaf-a5c4de77904b","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"a4162c5a-b7a1-41a6-9459-d09738a3114b","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"034111a7-52f6-4461-93a7-b8ce6a64c099","code":"UNAUTHENTICATED"}
+  ok  17 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:403:47 › the metrics endpoint denies another farmer, a guessed season and an ended session (436ms)
+[WebServer] {"event":"request_failed","requestId":"0a16346a-cf93-488b-9e77-6bd00d4b08e2","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"af322bb1-82a9-4ab0-9d8a-855b0fe26b8f","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"f15c28ea-fcfa-41a5-9c9b-43c213f783b1","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"44b08a99-ff5a-4154-a19a-1b5b5a8d103a","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"e182743b-d607-4c8e-a437-d735b313d166","code":"UNAUTHENTICATED"}
+  ok  18 [desktop] › tests\browser\analytics-dashboard-ui.spec.ts:403:47 › the trends endpoint denies another farmer, a guessed season and an ended session (373ms)
+  ok  19 [desktop] › tests\browser\assistant-labels-ui.spec.ts:40:1 › MYF-P11-AC003 each statement carries its label, the figures match the farm screen, and the labels are explained (1.4s)
+  ok  20 [desktop] › tests\browser\assistant-labels-ui.spec.ts:65:1 › agronomic questions are labeled not certain and point to an extension officer, never advice (1.5s)
+  ok  21 [desktop] › tests\browser\assistant-questions-ui.spec.ts:73:1 › MYF-P11-AC002 every question type answers from this farm's records, says where from, and links to the full page (6.2s)
+  ok  22 [desktop] › tests\browser\assistant-questions-ui.spec.ts:105:1 › comparing needs one season; the question box still works offline-safe and a new question keeps the season chosen (4.0s)
+  ok  23 [desktop] › tests\browser\assistant-ui.spec.ts:48:1 › MYF-P11-AC001 the highest-profit answer cites the period, the farm's records and the exact result (1.6s)
+  ok  24 [desktop] › tests\browser\assistant-ui.spec.ts:66:1 › advice gets the extension-officer referral and other questions say what can be asked (1.2s)
+[WebServer] {"event":"request_failed","requestId":"80f37644-b38b-4486-85c2-c26e1acda623","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"5657c65e-129b-4c97-87a7-f19346dd6725","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"e98a8ae4-6734-433f-823e-77321a7fa9a7","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"9963b434-833b-4711-8994-c9cbd106fb9e","code":"INVALID_INPUT"}
+  ok  25 [desktop] › tests\browser\assistant-ui.spec.ts:73:1 › an injected question only ever gets this farm's figures; another farmer cannot see, ask or delete here (1.7s)
+  ok  26 [desktop] › tests\browser\assistant-ui.spec.ts:97:1 › a farm with no money records gets no conclusion; the farmer can delete a question (1.3s)
+[WebServer] {"event":"request_failed","requestId":"566abf93-cb18-4c2f-9f30-d050bd668db3","code":"FORBIDDEN"}
+  ok  27 [desktop] › tests\browser\cooperatives-ui.spec.ts:31:1 › member accepts, farmer shares/forecasts, manager procures/pays and buyer sees only publication; withdrawal preserves history (5.9s)
+[WebServer] {"event":"request_failed","requestId":"d79f4447-b486-4d98-aa86-1393636064e8","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"bdafabfc-831e-42a7-9d69-24b2a6cbb7fc","code":"FORBIDDEN"}
+  ok  28 [desktop] › tests\browser\cooperatives-ui.spec.ts:83:1 › anonymous/foreign access, same-origin writes and offline feedback are enforced (1.0s)
+[WebServer] {"event":"request_failed","requestId":"fdc6e4bf-2bf0-4ff5-8f9b-ba77a3d280ed","code":"FORBIDDEN"}
+  ok  29 [desktop] › tests\browser\cooperatives-ui.spec.ts:94:1 › an accepted member without a farmer profile gets a setup path and no private farm access (921ms)
+  ok  30 [desktop] › tests\browser\crop-cycle-api.spec.ts:34:1 › authenticated crop API creates, lists, reads and replays a committed normalized command (397ms)
+[WebServer] {"event":"request_failed","requestId":"bcbf9039-9203-4cf2-8aa6-9fe74f22be66","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"8739a10b-286e-4ba2-9c34-6888e69548bd","code":"FORBIDDEN"}
+  ok  31 [desktop] › tests\browser\crop-cycle-api.spec.ts:51:1 › released catalog data can be selected and planted through the authorized API (330ms)
+[WebServer] {"event":"request_failed","requestId":"4b15413b-cd8e-4db7-b653-3dc7c1890d6e","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"ae5cf5cf-0e4e-4969-8eb9-906362695a2b","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"5577c97d-d8d2-4bec-b0ff-6161b0c7e8af","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"3aae71b1-91e1-453e-9f72-17a911ad6b4c","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"e418aacc-f181-4980-86ab-a1140e1e150f","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"6551e52d-c127-49a7-8552-001508c2e0c4","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"1d7c3a59-7e84-4f01-8a4e-0a797dbb7bf8","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"5cee6596-cd61-42e4-8507-07ca98fa9c42","code":"FORBIDDEN"}
+  ok  32 [desktop] › tests\browser\crop-cycle-api.spec.ts:69:1 › enterprise API derives capabilities on create, detail and list within authorized farm scope (1.0s)
+[WebServer] {"event":"request_failed","requestId":"5ab4a23b-8319-49b2-84d5-beb89257778b","code":"CONFLICT"}
+[WebServer] {"event":"request_failed","requestId":"ec847ca6-01d4-4363-b8e8-b28903997b8b","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"50e89726-cd84-4a85-960b-d83020d41e14","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"2928adbc-36a5-422e-9eb3-1ddacc2d4371","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"dfe8ed9b-4355-4ac9-8ddd-58d1ceeff20c","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"21f01678-de4b-4905-80a8-0cc26b33d32e","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"2150cc98-6e1c-42c3-b8db-5c731ed6ceca","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"3bd61fef-d1f4-4f9e-a3e9-05a030736396","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"5bab876b-987e-42db-bf59-b84367c988de","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"4d093725-4d26-48be-b3d0-ab6f3865ce14","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"491f174a-f46f-4696-8975-8baf60622d51","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"cc2694e1-d967-414c-9ab1-7e80bd0cb503","code":"FORBIDDEN"}
+  ok  33 [desktop] › tests\browser\crop-cycle-api.spec.ts:86:1 › crop API rejects IDOR, forged scope, CSRF and changed replay payloads (525ms)
+[WebServer] {"event":"request_failed","requestId":"da9c5db3-9e40-416b-aeba-5dacf2e50df5","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"1c537ef8-658e-4521-9252-4548c6fc8a4b","code":"UNAUTHENTICATED"}
+  ok  34 [desktop] › tests\browser\crop-cycle-api.spec.ts:99:1 › crop API preserves atomic failure and checks a revoked server session (365ms)
+  ok  35 [desktop] › tests\browser\crop-cycle-ui.spec.ts:44:1 › empty/setup states → planting with dates/units → perennial → separate farm histories (8.1s)
+  ok  36 [desktop] › tests\browser\crop-cycle-ui.spec.ts:78:1 › all released catalog crops can be planted through the same form without crop-specific behavior (25.1s)
+  ok  37 [desktop] › tests\browser\crop-cycle-ui.spec.ts:101:1 › unsupported capabilities stay unavailable on detail, list and both production selectors (7.8s)
+[WebServer] {"event":"request_failed","requestId":"1872d25c-5629-483c-9545-4b2978710641","code":"INVALID_INPUT"}
+  ok  38 [desktop] › tests\browser\crop-cycle-ui.spec.ts:151:1 › excess area fails without an effect, retains draft, then records the explicit reason (3.3s)
+  ok  39 [desktop] › tests\browser\crop-cycle-ui.spec.ts:162:1 › offline open form reconnects without losing details or creating duplicate cycles (1.9s)
+  ok  40 [desktop] › tests\browser\crop-cycle-ui.spec.ts:170:1 › lost response after committing a crop retries exactly once with its original request identity (1.9s)
+[WebServer] {"event":"request_failed","requestId":"564e3adc-a519-4807-9a18-687ce82e388b","code":"FORBIDDEN"}
+  ok  41 [desktop] › tests\browser\crop-cycle-ui.spec.ts:184:1 › nested farm links, foreign presets and other users deny access; revocation retains an unsaved draft (3.8s)
+[WebServer] ⨯ Error [FoundationError]: UNAVAILABLE
+[WebServer]     at d (D:\Myfarm\.next\server\chunks\ssr\[root-of-the-server]__1f0pufoym0267._.js:1:2357)
+[WebServer]     at async m (D:\Myfarm\.next\server\chunks\ssr\src_0humf6br7abfv._.js:1:766) {
+[WebServer]   code: 'UNAVAILABLE',
+[WebServer]   digest: '3398718053'
+[WebServer] }
+[WebServer] {"event":"request_failed","requestId":"8fc75c70-824a-43f8-b57c-b0e9af88cbe4","code":"UNAVAILABLE"}
+  ok  42 [desktop] › tests\browser\crop-cycle-ui.spec.ts:199:1 › provider failures remain errors, recover with retry, and never imply a saved record (2.7s)
+  ok  43 [desktop] › tests\browser\crop-cycle-ui.spec.ts:212:1 › later parent choices preserve the draft and crop list pagination stays scoped (4.8s)
+[WebServer] {"event":"request_failed","requestId":"642283d1-a16f-473e-9ccd-528eaf68caf5","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"95443983-549d-4865-b42e-47c4dfa48042","code":"UNAUTHENTICATED"}
+  ok  44 [desktop] › tests\browser\crop-cycle-ui.spec.ts:229:1 › unknown plot area and inactive parents block setup; expired sessions cannot open it (1.0s)
+  ok  45 [desktop] › tests\browser\farm-accounting-api.spec.ts:29:1 › authenticated accounting API records a sale, a partial payment and replays exactly once (AC001 via HTTP) (469ms)
+[WebServer] {"event":"request_failed","requestId":"9d3276b0-a43a-4367-83c6-c57bcd8ba190","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"12062326-ab67-46b6-91c2-80a8dd4bafae","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"b3919c5b-7c8e-44f1-918d-849ab5fc2f0a","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"f44fc449-ed6f-4d87-8ce1-b677c0e32d71","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"eebf4665-60af-4c38-96d0-3742251a3b3d","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"af46577b-61e7-4dc3-89f0-18eaf9683e09","code":"CONFLICT"}
+[WebServer] {"event":"request_failed","requestId":"317f5d5a-a91a-4dab-b651-5dca416a3527","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"c777b072-c992-4abf-9079-0d3f23898e95","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"23ee85d3-0f1a-4a3e-a22c-4200121a8e87","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"778e7aba-ff60-4d80-809a-7ec6fffbe677","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"a7abe9ce-edaa-4c7e-80ff-5cc430e187eb","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"8c36f86f-9a96-4c0e-a800-7c1ffb539010","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"dfea25fd-ae17-4d3d-85a0-1a80025f9a07","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"6654e27b-1eb1-4fcc-9d21-0001510a2ac4","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"6e0f5e87-e09d-4b18-aeb1-22c8a506d602","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"fc3e853d-756c-46c1-94c1-f0cf45a984d6","code":"FORBIDDEN"}
+  ok  46 [desktop] › tests\browser\farm-accounting-api.spec.ts:51:1 › accounting API rejects floats, forged scope, CSRF, IDOR, other users and changed replays (616ms)
+[WebServer] {"event":"request_failed","requestId":"0584afc4-9b32-4140-a554-7daddea84941","code":"UNAUTHENTICATED"}
+  ok  47 [desktop] › tests\browser\farm-accounting-api.spec.ts:70:1 › accounting API checks a revoked server session (209ms)
+[WebServer] {"event":"request_failed","requestId":"0610b355-e1da-4e04-8faf-eec5607130a0","code":"CONFLICT"}
+  ok  48 [desktop] › tests\browser\farm-accounting-api.spec.ts:77:1 › archived category: history keeps its name over HTTP while new records and the picker exclude it (P04-T005) (311ms)
+[WebServer] {"event":"request_failed","requestId":"e3c78f81-a357-4bb4-b8c1-6831caf9b74c","code":"INVALID_INPUT"}
+  ok  49 [desktop] › tests\browser\farm-accounting-reports-ui.spec.ts:43:1 › AC003: link UGX 150,000 fertilizer to maize 2027A; a link matching no crop cycle keeps the draft (2.0s)
+  ok  50 [desktop] › tests\browser\farm-accounting-reports-ui.spec.ts:68:1 › AC004 and AC005: gross margin 350,000, summary answers, ties, filters and an audited CSV (4.6s)
+  ok  51 [desktop] › tests\browser\farm-accounting-reports-ui.spec.ts:107:1 › AC002: an archived category stays readable on past records and leaves the picker (1.6s)
+[WebServer] {"event":"request_failed","requestId":"3910ae95-331f-4287-9534-ded57608fa64","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"fb7f18ab-a3b2-4594-b1fa-14d0866bf074","code":"FORBIDDEN"}
+  ok  52 [desktop] › tests\browser\farm-accounting-reports-ui.spec.ts:121:1 › reports and exports are denied to other users and admins (1.2s)
+  ok  53 [desktop] › tests\browser\farm-accounting-ui.spec.ts:45:1 › AC001: one sale, a partial payment, UGX 120,000 still to receive and one revenue record (4.0s)
+  ok  54 [desktop] › tests\browser\farm-accounting-ui.spec.ts:77:1 › an expense records how it was paid; a purchase is paid in full; farms stay separate (3.9s)
+[WebServer] {"event":"request_failed","requestId":"2c60843a-6b2c-40e0-9e7f-a16b994b461f","code":"CONFLICT"}
+  ok  55 [desktop] › tests\browser\farm-accounting-ui.spec.ts:102:1 › overpayment and a lost response keep the draft and never duplicate a payment (2.4s)
+  ok  56 [desktop] › tests\browser\farm-accounting-ui.spec.ts:128:1 › payments are reversed before the sale; reversals keep history and restore what is due (3.4s)
+  ok  57 [desktop] › tests\browser\farm-accounting-ui.spec.ts:152:1 › offline forms keep details and save once after reconnecting (1.6s)
+[WebServer] {"event":"request_failed","requestId":"361974a4-d9a6-4f38-92cf-16e2fa493844","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"baced8b3-3d25-4f3a-95a8-09f001dc4c51","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"bb780e5e-8506-4aa3-9d1e-0afc5c96b72f","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"d77b7c2e-07df-4820-8c47-ca5cbee5024c","code":"UNAUTHENTICATED"}
+  ok  58 [desktop] › tests\browser\farm-accounting-ui.spec.ts:161:1 › other farms, users and kinds are denied; revocation keeps the draft; expired sessions sign in again (3.8s)
+  ok  59 [desktop] › tests\browser\farm-export-ui.spec.ts:29:1 › D-P09-013 a farmer downloads everything on the farm as one ZIP of spreadsheet files, audited (1.4s)
+[WebServer] {"event":"request_failed","requestId":"a95b667a-5dc6-45f2-874e-8b335e00e281","code":"RATE_LIMITED"}
+[WebServer] {"event":"request_failed","requestId":"4873ea7d-21f6-4c8f-b159-aa785330f46e","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"5d0e0b01-466f-4acd-8e71-6e9dc18d3e6c","code":"UNAUTHENTICATED"}
+  ok  60 [desktop] › tests\browser\farm-export-ui.spec.ts:50:1 › D-P09-014 the export is limited to 3 a day; another farmer and anonymous visitors get nothing (663ms)
+[WebServer] {"event":"request_failed","requestId":"2c9e1416-1d28-4ec4-b8a1-481fccb1f64d","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"d3446efd-b55f-4219-be95-006111801ab0","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"9bea12ad-28d5-4b46-a7c1-d535de8e66c5","code":"FORBIDDEN"}
+  ok  61 [desktop] › tests\browser\harvest-ui.spec.ts:7:1 › harvest entry preserves offline input, posts once and denies foreign farm access (4.3s)
+  ok  62 [desktop] › tests\browser\insights-ui.spec.ts:59:1 › MYF-P10-AC001 an alert shows its values, both periods, the rule version and the coverage, and can be marked as seen (4.4s)
+  ok  63 [desktop] › tests\browser\insights-ui.spec.ts:87:1 › thin records are listed with the reason, and a farm without batches says so (2.0s)
+[WebServer] {"event":"request_failed","requestId":"9229e6f0-1e82-447a-a3ab-be4a20729607","code":"CONFLICT"}
+[WebServer] {"event":"request_failed","requestId":"69dbebd0-c2a1-47dd-955e-aef97d7d5d47","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"7cc70733-eca3-42b3-9e74-ddced92f8055","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"41345896-8a92-4e04-a5f4-279f73ef2c9a","code":"FORBIDDEN"}
+  ok  64 [desktop] › tests\browser\insights-ui.spec.ts:99:1 › another farmer cannot see or acknowledge this farm's alerts; a stale acknowledgement is refused (2.6s)
+[WebServer] {"event":"request_failed","requestId":"998c9e88-ac2d-498b-9ab1-4445444cd722","code":"RATE_LIMITED"}
+  ok  65 [desktop] › tests\browser\insights-ui.spec.ts:115:1 › D-P10-009 past 30 checks a minute, the Alerts page says to wait and the API answers 429; other farmers are not affected (974ms)
+  ok  66 [desktop] › tests\browser\insights-ui.spec.ts:143:1 › MYF-P10-AC002 thresholds and the feed in stock are stated, and units must match before feed is judged (3.7s)
+  ok  67 [desktop] › tests\browser\insights-ui.spec.ts:184:1 › offline, the alert stays readable and marking it as seen waits for a connection (2.5s)
+  ok  68 [desktop] › tests\browser\market-ui.spec.ts:38:1 › RFQ to published supply, exact reservation, joint pickup and immutable receipt (5.2s)
+[WebServer] {"event":"request_failed","requestId":"360ddf75-fa90-43f7-9ff4-ca0def5a3bfe","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"d7386071-2288-458e-88ae-81c4387ff3e0","code":"UNAUTHENTICATED"}
+  ok  69 [desktop] › tests\browser\market-ui.spec.ts:66:1 › market review survives response loss/reload; other accounts and offline writes are refused (1.7s)
+[WebServer] {"event":"request_failed","requestId":"303cbdc5-4d07-4b42-a642-d933fb570111","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"d972c76a-0c52-44cd-b74f-1529cb3b93a2","code":"FORBIDDEN"}
+  ok  70 [desktop] › tests\browser\officer-dashboard-ui.spec.ts:25:1 › owner consent grants one farm, dashboard shows actual counts, revocation removes it (2.3s)
+[WebServer] {"event":"request_failed","requestId":"03a3b97b-617a-4079-97ee-186fd7acedf4","code":"FORBIDDEN"}
+  ok  71 [desktop] › tests\browser\officer-dashboard-ui.spec.ts:51:1 › unassigned dashboard exposes no farmer directory and guessed owner pages deny (939ms)
+  ok  72 [desktop] › tests\browser\officer-dashboard-ui.spec.ts:59:1 › offline consent is disabled and typed details survive reconnect (427ms)
+  ok  73 [desktop] › tests\browser\officer-work-ui.spec.ts:29:1 › officer prepares a draft; only the named farmer reviews and accepts the exact details (4.1s)
+[WebServer] {"event":"request_failed","requestId":"1a1a2fae-7872-488c-9cda-fcea4d4d20f1","code":"FORBIDDEN"}
+  ok  74 [desktop] › tests\browser\officer-work-ui.spec.ts:53:1 › offline visit and photo survive reload, sync once, and revoked work stays recoverable (5.0s)
+  ok  75 [desktop] › tests\browser\offline-actions-ui.spec.ts:53:1 › MYF-P07-AC002 all eight actions work with the server stopped and survive a reload (8.1s)
+  ok  76 [desktop] › tests\browser\offline-actions-ui.spec.ts:143:1 › MYF-P07-AC001 a full phone says nothing was saved and keeps the farmer's input (6.5s)
+  ok  77 [desktop] › tests\browser\offline-replay-ui.spec.ts:14:1 › MYF-P07-AC004 the source's critical test: offline expense, lost acknowledgement, reconnect, one transaction (11.0s)
+  ok  78 [desktop] › tests\browser\offline-replay-ui.spec.ts:42:1 › MYF-P07-AC004 two tabs sending at once create one transaction (9.5s)
+  ok  79 [desktop] › tests\browser\offline-replay-ui.spec.ts:60:1 › MYF-P07-AC004 two phones finishing one task: one is accepted and the other asks for review (16.2s)
+  ok  80 [desktop] › tests\browser\offline-replay-ui.spec.ts:86:1 › MYF-P07-AC004 a revoked member keeps their entry but cannot commit it, and an ended session asks to sign in (9.6s)
+  ok  81 [desktop] › tests\browser\offline-replay-ui.spec.ts:114:1 › MYF-P07-AC004 an interrupted or expired pull keeps saved copies and unsent entries (7.9s)
+  ok  82 [desktop] › tests\browser\offline-replay-ui.spec.ts:141:1 › D-P07-002 entries older than the support window warn clearly and still send once, and a full queue refuses new ones (12.7s)
+  ok  83 [desktop] › tests\browser\offline-replay-ui.spec.ts:191:1 › D-P07-003 a shared phone keeps accounts apart, and unsent entries wait for their own account (13.1s)
+  ok  84 [desktop] › tests\browser\offline-replay-ui.spec.ts:229:1 › a service worker replaced while entries wait leaves them intact and they still send (11.2s)
+  ok  85 [desktop] › tests\browser\offline-replay-ui.spec.ts:254:1 › an exclusive browser sender recovers a reload's unexpired lease and records the expense once (10.7s)
+  ok  86 [desktop] › tests\browser\offline-shell-ui.spec.ts:21:1 › MYF-P07-AC001 the shell reopens with no network and signed-in pages are never stored (6.1s)
+  ok  87 [desktop] › tests\browser\offline-shell-ui.spec.ts:57:1 › MYF-P07-AC001 storage warnings are visible and a phone with no prepared account says so (985ms)
+[WebServer] {"event":"request_failed","requestId":"9b259a1d-e07f-4c70-9a25-009f625417f5","code":"UNAUTHENTICATED"}
+  ok  88 [desktop] › tests\browser\offline-shell-ui.spec.ts:75:1 › MYF-P07-AC001 eviction leaves a working empty shell, and sign-out clears cached data but keeps unsent entries (2.1s)
+  ok  89 [desktop] › tests\browser\offline-sync-ui.spec.ts:7:1 › MYF-P07-AC003 entries saved offline send on reconnecting, with a photo after its parent (12.3s)
+  ok  90 [desktop] › tests\browser\offline-sync-ui.spec.ts:53:1 › MYF-P07-AC003 a send abandoned by a crash goes again, once (11.4s)
+  ok  91 [desktop] › tests\browser\offline-sync-ui.spec.ts:71:1 › MYF-P07-AC003 a refused entry stays for repair, holds its child, and sends after fixing (13.1s)
+  ok  92 [desktop] › tests\browser\offline-sync-ui.spec.ts:109:1 › MYF-P07-AC003 a stale edit asks for review and never overwrites the newer change (12.0s)
+  ok  93 [desktop] › tests\browser\offline-sync-ui.spec.ts:140:1 › MYF-P07-AC003 a passing server failure retries, and a copy of unsent entries can be downloaded (10.8s)
+[WebServer] {"event":"request_failed","requestId":"eae850ab-630b-43fb-baa0-6010768cf29c","code":"FORBIDDEN"}
+  ok  94 [desktop] › tests\browser\payments-ui.spec.ts:57:1 › simulated trade payment, uncertain result, settlement and exact withdrawal on mobile and desktop (5.2s)
+[WebServer] {"event":"request_failed","requestId":"365f8250-f411-40a5-86c3-0c0bcbad3372","code":"FORBIDDEN"}
+  ok  95 [desktop] › tests\browser\pilot-ui.spec.ts:43:1 › MYF-P09-AC001 staff open a cohort, a farmer joins and is counted once, and leaving removes them (4.3s)
+[WebServer] {"event":"request_failed","requestId":"85b0c73c-e338-486f-88d0-1875d8cdb422","code":"INVALID_INPUT"}
+  ok  96 [desktop] › tests\browser\pilot-ui.spec.ts:131:1 › a wrong code is refused plainly and joins nothing (894ms)
+[WebServer] {"event":"request_failed","requestId":"ee05673e-a24f-4cb8-a812-df275a40dae0","code":"CONFLICT"}
+  ok  97 [desktop] › tests\browser\pilot-ui.spec.ts:141:1 › MYF-P09-AC002 staff record what they see, write findings on it, and decide only what the evidence allows (2.9s)
+  ok  98 [desktop] › tests\browser\poultry-batch-api.spec.ts:29:1 › authenticated poultry API creates, lists, reads and replays a committed normalized command (322ms)
+[WebServer] {"event":"request_failed","requestId":"258e7102-6b05-478e-bb50-73c66658e43f","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"e5f53a7f-6230-4f2c-bfd8-1f6ebd1c8d47","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"7d177f20-b227-412b-9fca-994f5058e061","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"f20e2b52-0f5a-4f24-8eda-f65a33e31c43","code":"CONFLICT"}
+[WebServer] {"event":"request_failed","requestId":"97a9d9ee-a409-4324-9ed5-468a862c61a7","code":"CONFLICT"}
+[WebServer] {"event":"request_failed","requestId":"bde12437-cf0f-4335-b305-eaa9864face5","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"2f92b883-c0ed-46f1-bace-a5bcc4c77264","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"896f1897-eeb7-4e8c-a83f-296ecd8ba45f","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"1ee26e60-64bb-4c4c-bf83-6385a2a38222","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"88749981-e459-4d73-8208-9d40b25cdfa6","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"b64672c5-8068-4ba6-a2c2-bcda99735971","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"34e389ff-bd0f-4ec5-87f9-7cd0cabcf5df","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"1d9127e8-790d-46ca-abef-c42c18d01bdf","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"a16efe00-fed7-4aa7-ba9e-0d7bb55a07e7","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"d5c72d29-c02b-4a07-a192-5cc4f1612973","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"43fd3570-dbf1-4201-aef0-bf90a2b5c5f7","code":"FORBIDDEN"}
+  ok  99 [desktop] › tests\browser\poultry-batch-api.spec.ts:45:1 › poultry API rejects fractional birds, duplicate labels, IDOR, forged scope, CSRF and changed replays (972ms)
+[WebServer] {"event":"request_failed","requestId":"debb9cbf-733c-4892-b24b-0b68def775fb","code":"UNAUTHENTICATED"}
+  ok 100 [desktop] › tests\browser\poultry-batch-api.spec.ts:63:1 › poultry API checks a revoked server session (180ms)
+  ok 101 [desktop] › tests\browser\poultry-batch-ui.spec.ts:42:1 › empty/setup states → batch with whole count and provenance → separate farm histories (8.4s)
+[WebServer] {"event":"request_failed","requestId":"2053a338-8322-46b4-bbcb-0fa9fcb0371f","code":"CONFLICT"}
+  ok 102 [desktop] › tests\browser\poultry-batch-ui.spec.ts:79:1 › a duplicate batch name on the farm fails without an effect, keeps the draft, then saves when renamed (3.3s)
+  ok 103 [desktop] › tests\browser\poultry-batch-ui.spec.ts:92:1 › offline open form reconnects without losing details or creating duplicate batches (1.7s)
+  ok 104 [desktop] › tests\browser\poultry-batch-ui.spec.ts:100:1 › lost response after committing a batch retries exactly once with its original request identity (1.9s)
+[WebServer] {"event":"request_failed","requestId":"790728d5-2136-4969-89c4-cd8433d5e033","code":"FORBIDDEN"}
+  ok 105 [desktop] › tests\browser\poultry-batch-ui.spec.ts:114:1 › nested farm links, foreign presets and other users deny access; revocation retains an unsaved draft (3.7s)
+[WebServer] ⨯ Error [FoundationError]: UNAVAILABLE
+[WebServer]     at d (D:\Myfarm\.next\server\chunks\ssr\[root-of-the-server]__1f0pufoym0267._.js:1:2357)
+[WebServer]     at async m (D:\Myfarm\.next\server\chunks\ssr\src_1pb-72qb3-2tq._.js:1:762) {
+[WebServer]   code: 'UNAVAILABLE',
+[WebServer]   digest: '1524788020'
+[WebServer] }
+[WebServer] {"event":"request_failed","requestId":"afc214bb-b986-4ddd-b38e-545fc1befec8","code":"UNAVAILABLE"}
+  ok 106 [desktop] › tests\browser\poultry-batch-ui.spec.ts:129:1 › provider failures remain errors, recover with retry, and never imply a saved record (2.6s)
+  ok 107 [desktop] › tests\browser\poultry-batch-ui.spec.ts:142:1 › later enterprise choices preserve the draft and batch list pagination stays scoped (3.5s)
+[WebServer] {"event":"request_failed","requestId":"2ede0bf4-7e47-46d2-a988-5f3fe55c52b4","code":"UNAUTHENTICATED"}
+  ok 108 [desktop] › tests\browser\poultry-batch-ui.spec.ts:155:1 › closed or crop-only enterprises block setup; expired sessions cannot open it (1.0s)
+  ok 109 [desktop] › tests\browser\poultry-production-ui.spec.ts:4:1 › source flock reconstructs 105 birds after purchase, mortality and an atomic sale (2.4s)
+[WebServer] {"event":"request_failed","requestId":"741a3bc0-26db-458c-8931-4289d4fb89e8","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"fa781ff5-e990-4006-b152-e1d8c26ba257","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"2f0eb447-4807-46b3-9148-554625b91264","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"61cd22ca-575e-4e83-a8b3-ea110f5e04f8","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"0b1a2a83-a615-4c79-8532-7f1232fc050c","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"3ae2910c-b289-4272-abe3-cc90ae0adc78","code":"CONFLICT"}
+  ok 110 [desktop] › tests\browser\production-acceptance.spec.ts:7:1 › AC001: two farms retain multi-enterprise, multi-season histories and separate quantities after retries (7.1s)
+  ok 111 [desktop] › tests\browser\production-ui.spec.ts:33:1 › farm → empty production lists → enterprise and overlapping seasons → correct farm histories (11.5s)
+  ok 112 [desktop] › tests\browser\production-ui.spec.ts:73:1 › offline save remains on the open form and succeeds exactly once after reconnecting (1.8s)
+  ok 113 [desktop] › tests\browser\production-ui.spec.ts:92:1 › a lost response after commit retries the same intent without duplicating the record (1.9s)
+  ok 114 [desktop] › tests\browser\production-ui.spec.ts:111:1 › another user and ADMIN cannot view farm production, even with guessed nested URLs (3.1s)
+[WebServer] {"event":"request_failed","requestId":"c86ca4f4-9544-48c4-b7c0-4000d44f03d2","code":"FORBIDDEN"}
+  ok 115 [desktop] › tests\browser\production-ui.spec.ts:122:1 › membership revoked after the form opens denies the action and retains the farmer's input (906ms)
+[WebServer] {"event":"request_failed","requestId":"b132ea96-f606-4b3b-82ad-3073eece8df0","code":"UNAUTHENTICATED"}
+  ok 116 [desktop] › tests\browser\production-ui.spec.ts:132:1 › expired server sessions cannot open the production forms (747ms)
+  ok 117 [desktop] › tests\browser\production-ui.spec.ts:139:1 › an unsupported enterprise type is saved with clear limits and no dead workflow controls (1.5s)
+  ok 118 [desktop] › tests\browser\production-ui.spec.ts:146:1 › list pagination works on both production lists without crossing farms (2.7s)
+[WebServer] ⨯ Error [FoundationError]: UNAVAILABLE
+[WebServer]     at d (D:\Myfarm\.next\server\chunks\ssr\[root-of-the-server]__1f0pufoym0267._.js:1:2357)
+[WebServer]     at async m (D:\Myfarm\.next\server\chunks\ssr\src_app_farms_[farmId]_seasons_page_tsx_0cbqtvjg07dhq._.js:1:325) {
+[WebServer]   code: 'UNAVAILABLE',
+[WebServer]   digest: '180865460'
+[WebServer] }
+  ok 119 [desktop] › tests\browser\production-ui.spec.ts:162:1 › provider failure is recoverable and is never shown as an empty season list (1.4s)
+[WebServer] {"event":"request_failed","requestId":"ced29332-68ba-493c-8c6a-f2ea18740431","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"242a38ef-a788-4bc9-b1fc-b9730846f423","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"360448d7-f0dd-44b7-93a9-8cd59aea404a","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"2aba273d-b648-410c-b4de-dd20816a3552","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"9fa6a814-0ec8-49a2-9c32-e256703c1da4","code":"FORBIDDEN"}
+  ok 120 [desktop] › tests\browser\voice-api.spec.ts:17:1 › a reviewed source expense needs explicit confirmation and replays one real financial record through the API (587ms)
+  ok 121 [desktop] › tests\browser\voice-ui.spec.ts:25:1 › AC001 reviews the source total, creates nothing until confirmed, and opens the one saved expense (1.5s)
+  ok 122 [desktop] › tests\browser\voice-ui.spec.ts:34:1 › AC001 a mistaken amount must be reviewed again and discarding posts no expense (1.1s)
+  ok 123 [desktop] › tests\browser\voice-ui.spec.ts:41:1 › AC002 a lost response is retried as the same confirmation, with one financial effect (1.4s)
+  ok 124 [desktop] › tests\browser\voice-ui.spec.ts:50:1 › AC002 a pending review resumes after refresh but never carries confirmation consent (1.6s)
+  ok 125 [desktop] › tests\browser\voice-ui.spec.ts:54:1 › AC002 retrying the same confirmation response remains available (1.7s)
+[WebServer] {"event":"request_failed","requestId":"4e6a7b26-89bc-44b2-a042-10f231b905b1","code":"FORBIDDEN"}
+  ok 126 [desktop] › tests\browser\voice-ui.spec.ts:62:1 › AC002 access revoked after review prevents confirmation (992ms)
+[WebServer] {"event":"request_failed","requestId":"4888c2f5-bfbd-459c-9156-ea5dd2dea81a","code":"CONFLICT"}
+  ok 127 [desktop] › tests\browser\voice-ui.spec.ts:68:1 › AC002 editing invalidates a copied confirmation and expiry requires fresh review (1.1s)
+[WebServer] {"event":"request_failed","requestId":"62bc5a03-787e-4b95-bde6-d4b557a6753f","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"d20bd605-c473-4094-b993-2c5c9f46357f","code":"UNAUTHENTICATED"}
+  ok 128 [desktop] › tests\browser\voice-ui.spec.ts:82:1 › AC002 an expired session cannot commit, and offline review keeps input for reconnect (927ms)
+  ok 129 [desktop] › tests\browser\voice-ui.spec.ts:91:1 › AC003 language choices promise no speech and fall back to text; the source example reviews two bags as one total (1.6s)
+[WebServer] {"event":"request_failed","requestId":"f66bedc1-1603-444c-ae56-046453ad3fb3","code":"CONFLICT"}
+  ok 130 [desktop] › tests\browser\voice-ui.spec.ts:111:1 › AC002 editing a review already confirmed in another window recovers its receipt instead of posting a duplicate (2.6s)
+  ok 131 [desktop] › tests\browser\weather-ui.spec.ts:38:1 › AC001/AC002 names the task/time and changes one date only after exact separate confirmation (2.4s)
+  ok 132 [desktop] › tests\browser\weather-ui.spec.ts:51:1 › all six capabilities use synthetic fixtures and provider failure makes no weather claim (1.9s)
+  ok 133 [desktop] › tests\browser\weather-ui.spec.ts:60:1 › editing a reviewed date clears consent and discarding makes no change (1.2s)
+  ok 134 [desktop] › tests\browser\weather-ui.spec.ts:68:1 › a lost response retries the same confirmation without a second date move (1.3s)
+[WebServer] {"event":"request_failed","requestId":"bc7126f7-d1c6-4b94-8f5b-a3e482f0c3f8","code":"FORBIDDEN"}
+  ok 135 [desktop] › tests\browser\weather-ui.spec.ts:75:1 › revocation after review refuses the move (1.0s)
+  ok 136 [desktop] › tests\browser\weather-ui.spec.ts:80:1 › expired review disables confirmation (1.1s)
+[WebServer] {"event":"request_failed","requestId":"6fa7e290-bcc1-4bc6-ba34-50677d226734","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"6b533109-1c24-4516-b272-23d3093630ee","code":"UNAUTHENTICATED"}
+  ok 137 [desktop] › tests\browser\weather-ui.spec.ts:84:1 › a revoked session after review cannot confirm (969ms)
+  ok 138 [desktop] › tests\browser\weather-ui.spec.ts:89:1 › offline check is explicit and never queues a date move (764ms)
+[WebServer] {"event":"request_failed","requestId":"288b2560-a79e-4e2a-b09d-b1feb9803573","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"ff2886cd-72ac-48de-9c5a-4014c417863a","code":"FORBIDDEN"}
+  ok 139 [desktop] › tests\browser\weather-ui.spec.ts:93:1 › another farm and nested activity cannot be read through the weather endpoint (783ms)
+  ok 140 [desktop] › tests\browser\weather-ui.spec.ts:100:1 › an older selected activity remains available through paged choices (1.2s)
+(node:5212) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] {"event":"request_failed","requestId":"8e8f15a7-0ec4-421d-9d1d-452e0b9409e0","code":"CONFLICT"}
+[WebServer] {"event":"request_failed","requestId":"146b28e0-73a8-4029-be09-e9d9ff2f0302","code":"FORBIDDEN"}
+  ok 141 [mobile] › tests\browser\activity-calendar-ui.spec.ts:7:1 › MYF-P06-AC002 Plot B fertilizer due tomorrow is upcoming, and completion records the worker and time (6.5s)
+[WebServer] {"event":"request_failed","requestId":"56c4ec74-158b-4c3a-b566-bf3888c37882","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"c3db95aa-5966-4e6c-959d-b2ec31c28ccb","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"577bedc1-3ba2-4889-b7a0-7e52dabe42f3","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"afa70dd8-ac9c-4c43-bf23-ee16836af508","code":"FORBIDDEN"}
+  ok 142 [mobile] › tests\browser\activity-series-ui.spec.ts:7:1 › MYF-P06-AC003 repeating feeding creates one activity per date and stopping ends future entries (6.2s)
+[WebServer] {"event":"request_failed","requestId":"5320d10a-4a6a-42df-add5-e69bf1901d93","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"31688212-311a-4e75-aa60-8b4418151d6e","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"dbc5d79c-95de-4bf9-945b-e16d3c5ace1e","code":"FORBIDDEN"}
+  ok 143 [mobile] › tests\browser\activity-ui.spec.ts:5:1 › MYF-P06-AC001 schedules allowed activities, keeps input offline and states limits clearly (3.2s)
+  ok 144 [mobile] › tests\browser\analytics-dashboard-ui.spec.ts:57:1 › MYF-P08-AC001 the farm opens on its season and shows the source dashboard (2.3s)
+  ok 145 [mobile] › tests\browser\analytics-dashboard-ui.spec.ts:76:1 › filters: all records counts the shared cost, dates narrow it, and a bad choice explains itself (3.7s)
+  ok 146 [mobile] › tests\browser\analytics-dashboard-ui.spec.ts:106:1 › an empty farm and an unlinked season each say so instead of showing zeros (1.3s)
+  ok 147 [mobile] › tests\browser\analytics-dashboard-ui.spec.ts:120:1 › a reversed record leaves the figures (919ms)
+[WebServer] {"event":"request_failed","requestId":"4b81c65f-cd30-4e43-8a70-e4be3b29555a","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"87ee12ae-5d98-4214-9b80-0af0182d000e","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"15c827c7-26c9-4b30-8d86-6679590707bf","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"638400f8-02bd-4747-85b2-eb0c7d5b9e51","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"c37372a7-0e20-4e58-bd02-f92af775bb04","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"1127bac0-a427-44b9-92d9-bf002510dfa6","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"12cd6288-8af9-4180-bd6c-b5dfb8ce9d45","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"aee0cd56-c872-49a2-87d2-420bddd7ee30","code":"UNAUTHENTICATED"}
+  ok 148 [mobile] › tests\browser\analytics-dashboard-ui.spec.ts:132:1 › another farmer, a guessed season, and an ended session cannot see the figures (1.8s)
+  ok 149 [mobile] › tests\browser\analytics-dashboard-ui.spec.ts:163:1 › D-P08-008 with no connection it points to offline work, and unsent entries count only once sent (11.6s)
+  ok 150 [mobile] › tests\browser\analytics-dashboard-ui.spec.ts:204:1 › MYF-P08-AC002 the approved crop and bird examples show on screen, with stock as an estimate (1.9s)
+  ok 151 [mobile] › tests\browser\analytics-dashboard-ui.spec.ts:240:1 › MYF-P08-AC003 trends show +18% against the earlier season and the previous batch, and say when there is nothing to compare (2.7s)
+  ok 152 [mobile] › tests\browser\analytics-dashboard-ui.spec.ts:272:1 › D-P08-010 a second crop and a date range each say why there is no per-acre figure (2.0s)
+  ok 153 [mobile] › tests\browser\analytics-dashboard-ui.spec.ts:289:1 › D-P08-003 a purchase names its batch on the form, and unlinked costs are called out (2.4s)
+  ok 154 [mobile] › tests\browser\analytics-dashboard-ui.spec.ts:308:1 › an expense with no batch keeps working, and income has no batch field (2.2s)
+  ok 155 [mobile] › tests\browser\analytics-dashboard-ui.spec.ts:322:1 › D-P08-003 an expense saved offline with a batch sends once and counts for that batch (12.9s)
+  ok 156 [mobile] › tests\browser\analytics-dashboard-ui.spec.ts:347:1 › MYF-P08-AC004 the source farmer journey: entries made offline send once, and the farm screen adds up (12.8s)
+[WebServer] {"event":"request_failed","requestId":"57532510-f0a5-4f39-8002-2b5410cd0f94","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"1892550d-5de4-4036-baac-6b37e76ff895","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"c2413aa9-41f9-408d-8ec3-eb38ea2cf21a","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"576337f3-7eeb-4f91-a2c5-71ff9ab1d6c7","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"00862b3f-798c-4fef-933b-a175366de012","code":"UNAUTHENTICATED"}
+  ok 157 [mobile] › tests\browser\analytics-dashboard-ui.spec.ts:403:47 › the metrics endpoint denies another farmer, a guessed season and an ended session (436ms)
+[WebServer] {"event":"request_failed","requestId":"dd806901-a02a-4555-92d9-aa8c5a0b0810","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"c909cc44-dcfe-4d41-91bf-d23ebf3fd722","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"eea936c7-0ce9-470e-b867-373a58c92b49","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"7cfe9e2a-347e-4439-86d2-679c8fbab338","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"4288b824-625a-4249-b420-2a688ec33e45","code":"UNAUTHENTICATED"}
+  ok 158 [mobile] › tests\browser\analytics-dashboard-ui.spec.ts:403:47 › the trends endpoint denies another farmer, a guessed season and an ended session (363ms)
+  ok 159 [mobile] › tests\browser\assistant-labels-ui.spec.ts:40:1 › MYF-P11-AC003 each statement carries its label, the figures match the farm screen, and the labels are explained (1.4s)
+  ok 160 [mobile] › tests\browser\assistant-labels-ui.spec.ts:65:1 › agronomic questions are labeled not certain and point to an extension officer, never advice (1.2s)
+  ok 161 [mobile] › tests\browser\assistant-questions-ui.spec.ts:73:1 › MYF-P11-AC002 every question type answers from this farm's records, says where from, and links to the full page (5.8s)
+  ok 162 [mobile] › tests\browser\assistant-questions-ui.spec.ts:105:1 › comparing needs one season; the question box still works offline-safe and a new question keeps the season chosen (3.7s)
+  ok 163 [mobile] › tests\browser\assistant-ui.spec.ts:48:1 › MYF-P11-AC001 the highest-profit answer cites the period, the farm's records and the exact result (1.6s)
+  ok 164 [mobile] › tests\browser\assistant-ui.spec.ts:66:1 › advice gets the extension-officer referral and other questions say what can be asked (1.3s)
+[WebServer] {"event":"request_failed","requestId":"6d4015b3-ce42-4283-a298-ac3d38fffb70","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"4edae229-5e21-478e-8226-a3f6651c865e","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"00de2571-33ee-4559-8cd1-d9720288f6ae","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"17038203-9e5e-4aba-96b0-5673e5758aa2","code":"INVALID_INPUT"}
+  ok 165 [mobile] › tests\browser\assistant-ui.spec.ts:73:1 › an injected question only ever gets this farm's figures; another farmer cannot see, ask or delete here (1.7s)
+  ok 166 [mobile] › tests\browser\assistant-ui.spec.ts:97:1 › a farm with no money records gets no conclusion; the farmer can delete a question (1.3s)
+[WebServer] {"event":"request_failed","requestId":"23405452-856a-43d1-b300-38e54c785e26","code":"FORBIDDEN"}
+  ok 167 [mobile] › tests\browser\cooperatives-ui.spec.ts:31:1 › member accepts, farmer shares/forecasts, manager procures/pays and buyer sees only publication; withdrawal preserves history (5.9s)
+[WebServer] {"event":"request_failed","requestId":"ccb5aa0c-9b80-4d04-b43c-6a33578809d1","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"bd40684b-be17-42fa-99ed-a0437bd2d709","code":"FORBIDDEN"}
+  ok 168 [mobile] › tests\browser\cooperatives-ui.spec.ts:83:1 › anonymous/foreign access, same-origin writes and offline feedback are enforced (1.5s)
+[WebServer] {"event":"request_failed","requestId":"ee87bf23-e87d-41d8-b3b6-869381b33dd0","code":"FORBIDDEN"}
+  ok 169 [mobile] › tests\browser\cooperatives-ui.spec.ts:94:1 › an accepted member without a farmer profile gets a setup path and no private farm access (819ms)
+  ok 170 [mobile] › tests\browser\crop-cycle-api.spec.ts:34:1 › authenticated crop API creates, lists, reads and replays a committed normalized command (341ms)
+[WebServer] {"event":"request_failed","requestId":"b4f7b8ad-efe3-4b5f-9b20-cdb6ffd2e459","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"615d5a8e-05eb-4ded-86de-60815f936321","code":"FORBIDDEN"}
+  ok 171 [mobile] › tests\browser\crop-cycle-api.spec.ts:51:1 › released catalog data can be selected and planted through the authorized API (358ms)
+[WebServer] {"event":"request_failed","requestId":"6d3b42e4-dd77-49bf-97e6-bdf1bb5d5661","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"4dd14346-370a-4838-a2f2-4a2cc90b7132","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"912af676-9983-43b0-94e0-e93c8935e75e","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"a71b9f97-d9ea-4b15-8357-9f2536cec8e6","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"344bafcf-ff7e-43d8-a0ee-bdb2e6314328","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"c2607788-2a3d-4841-83f1-082e57e0b321","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"9ea48e5f-28b7-45ad-a574-f0e0b483d9a2","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"bdfda08e-585f-4711-a151-c34cb6402e9f","code":"FORBIDDEN"}
+  ok 172 [mobile] › tests\browser\crop-cycle-api.spec.ts:69:1 › enterprise API derives capabilities on create, detail and list within authorized farm scope (831ms)
+[WebServer] {"event":"request_failed","requestId":"daa8a4c8-ab29-4fe6-b062-89d92cc53dc9","code":"CONFLICT"}
+[WebServer] {"event":"request_failed","requestId":"9f0bcd58-7430-49fd-81ba-0571ca28e40e","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"86ec71c4-dc72-4d74-9745-b1e0325b6a22","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"a7e63d8c-64b6-479f-a7ff-3b322d197f9c","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"d2ffb0d6-bd9b-4435-aa69-4503152a8ee5","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"294ccf41-76b9-4e0f-9464-529c28dbb46e","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"813bfdf5-9802-4dcb-921d-fec9e2005445","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"686ea501-6eb0-4a0f-967f-7e2e2755e339","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"268549c5-f93b-455b-8d88-0b6179fac781","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"bc84c68a-9528-45ab-86ea-612f3fc027fd","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"39d66053-725d-4126-a79c-548d6dc54908","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"916dee37-ce8b-4983-a083-8824d8ffc95c","code":"FORBIDDEN"}
+  ok 173 [mobile] › tests\browser\crop-cycle-api.spec.ts:86:1 › crop API rejects IDOR, forged scope, CSRF and changed replay payloads (516ms)
+[WebServer] {"event":"request_failed","requestId":"b0f161db-2225-4637-aabc-2e0655900041","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"6924577f-13f3-41cc-8143-2d28768731c7","code":"UNAUTHENTICATED"}
+  ok 174 [mobile] › tests\browser\crop-cycle-api.spec.ts:99:1 › crop API preserves atomic failure and checks a revoked server session (346ms)
+  ok 175 [mobile] › tests\browser\crop-cycle-ui.spec.ts:44:1 › empty/setup states → planting with dates/units → perennial → separate farm histories (8.9s)
+  ok 176 [mobile] › tests\browser\crop-cycle-ui.spec.ts:78:1 › all released catalog crops can be planted through the same form without crop-specific behavior (27.1s)
+  ok 177 [mobile] › tests\browser\crop-cycle-ui.spec.ts:101:1 › unsupported capabilities stay unavailable on detail, list and both production selectors (8.4s)
+[WebServer] {"event":"request_failed","requestId":"f921042a-191c-46c6-8c18-b16044f4c01a","code":"INVALID_INPUT"}
+  ok 178 [mobile] › tests\browser\crop-cycle-ui.spec.ts:151:1 › excess area fails without an effect, retains draft, then records the explicit reason (3.2s)
+  ok 179 [mobile] › tests\browser\crop-cycle-ui.spec.ts:162:1 › offline open form reconnects without losing details or creating duplicate cycles (1.8s)
+  ok 180 [mobile] › tests\browser\crop-cycle-ui.spec.ts:170:1 › lost response after committing a crop retries exactly once with its original request identity (1.9s)
+[WebServer] {"event":"request_failed","requestId":"2712569e-6bb5-4d83-8e8e-19784c4f36be","code":"FORBIDDEN"}
+  ok 181 [mobile] › tests\browser\crop-cycle-ui.spec.ts:184:1 › nested farm links, foreign presets and other users deny access; revocation retains an unsaved draft (3.7s)
+[WebServer] ⨯ Error [FoundationError]: UNAVAILABLE
+[WebServer]     at d (D:\Myfarm\.next\server\chunks\ssr\[root-of-the-server]__1f0pufoym0267._.js:1:2357)
+[WebServer]     at async m (D:\Myfarm\.next\server\chunks\ssr\src_0humf6br7abfv._.js:1:766) {
+[WebServer]   code: 'UNAVAILABLE',
+[WebServer]   digest: '3398718053'
+[WebServer] }
+[WebServer] {"event":"request_failed","requestId":"ae48bee6-c1ee-4cd5-8f57-536f090c73f6","code":"UNAVAILABLE"}
+  ok 182 [mobile] › tests\browser\crop-cycle-ui.spec.ts:199:1 › provider failures remain errors, recover with retry, and never imply a saved record (2.7s)
+  ok 183 [mobile] › tests\browser\crop-cycle-ui.spec.ts:212:1 › later parent choices preserve the draft and crop list pagination stays scoped (4.6s)
+[WebServer] {"event":"request_failed","requestId":"3839c279-bc33-4ade-8231-f550d8cec520","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"1d13ac48-b111-4deb-85b0-0c8f5d3224e1","code":"UNAUTHENTICATED"}
+  ok 184 [mobile] › tests\browser\crop-cycle-ui.spec.ts:229:1 › unknown plot area and inactive parents block setup; expired sessions cannot open it (1.1s)
+  ok 185 [mobile] › tests\browser\farm-accounting-api.spec.ts:29:1 › authenticated accounting API records a sale, a partial payment and replays exactly once (AC001 via HTTP) (412ms)
+[WebServer] {"event":"request_failed","requestId":"a1469828-e1a3-4c26-985f-6da00d066257","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"2430393e-0c20-41e3-9506-dc953de21ac4","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"34cfe19e-6934-4ef3-85d9-fa2ff8cdd782","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"91e03db2-262d-48ec-82e0-8b86a9ed8775","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"e69a27fe-4cdb-4722-8f86-a99a64af75c8","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"e5ca6a5b-1785-4891-a9aa-5629b5693299","code":"CONFLICT"}
+[WebServer] {"event":"request_failed","requestId":"0490fa2e-348c-45f4-ae22-1d9b03d090af","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"f7033e18-29a1-43ff-a389-f229c179fb30","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"a7530c9d-861a-421c-8c24-67a6336b1b95","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"e3f26477-1507-4ac0-bdc3-285eca90d308","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"82643ad3-e2fc-4455-b241-5b8b76c81e99","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"f310c1df-5d18-46f9-b801-55fd2e07df52","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"a7a6be4a-c6ed-434e-8188-95103c7097ec","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"7a9659b5-ef41-4ae8-8235-8e24a5be87ec","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"9d520b60-851a-4a14-ba5e-436b421ab3e8","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"1e31156a-829a-402e-bb7a-392e70a4b388","code":"FORBIDDEN"}
+  ok 186 [mobile] › tests\browser\farm-accounting-api.spec.ts:51:1 › accounting API rejects floats, forged scope, CSRF, IDOR, other users and changed replays (654ms)
+[WebServer] {"event":"request_failed","requestId":"f47d6b3b-8012-4df4-b03a-8a2e79ac6b64","code":"UNAUTHENTICATED"}
+  ok 187 [mobile] › tests\browser\farm-accounting-api.spec.ts:70:1 › accounting API checks a revoked server session (207ms)
+[WebServer] {"event":"request_failed","requestId":"fdf77a99-7913-4643-bc03-49a8af594d17","code":"CONFLICT"}
+  ok 188 [mobile] › tests\browser\farm-accounting-api.spec.ts:77:1 › archived category: history keeps its name over HTTP while new records and the picker exclude it (P04-T005) (312ms)
+[WebServer] {"event":"request_failed","requestId":"a2affa8e-f904-4eac-94a6-e844ec94b25a","code":"INVALID_INPUT"}
+  ok 189 [mobile] › tests\browser\farm-accounting-reports-ui.spec.ts:43:1 › AC003: link UGX 150,000 fertilizer to maize 2027A; a link matching no crop cycle keeps the draft (2.0s)
+  ok 190 [mobile] › tests\browser\farm-accounting-reports-ui.spec.ts:68:1 › AC004 and AC005: gross margin 350,000, summary answers, ties, filters and an audited CSV (5.1s)
+  ok 191 [mobile] › tests\browser\farm-accounting-reports-ui.spec.ts:107:1 › AC002: an archived category stays readable on past records and leaves the picker (1.6s)
+[WebServer] {"event":"request_failed","requestId":"0ff3ec56-82fa-4b86-a217-698813adfa5a","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"cb332e8a-ee76-43fd-b820-d5955e7290a5","code":"FORBIDDEN"}
+  ok 192 [mobile] › tests\browser\farm-accounting-reports-ui.spec.ts:121:1 › reports and exports are denied to other users and admins (1.1s)
+  ok 193 [mobile] › tests\browser\farm-accounting-ui.spec.ts:45:1 › AC001: one sale, a partial payment, UGX 120,000 still to receive and one revenue record (5.1s)
+  ok 194 [mobile] › tests\browser\farm-accounting-ui.spec.ts:77:1 › an expense records how it was paid; a purchase is paid in full; farms stay separate (3.8s)
+[WebServer] {"event":"request_failed","requestId":"f5b27d95-c0cb-440e-b4e4-5be9c05d9f8c","code":"CONFLICT"}
+  ok 195 [mobile] › tests\browser\farm-accounting-ui.spec.ts:102:1 › overpayment and a lost response keep the draft and never duplicate a payment (2.6s)
+  ok 196 [mobile] › tests\browser\farm-accounting-ui.spec.ts:128:1 › payments are reversed before the sale; reversals keep history and restore what is due (3.3s)
+  ok 197 [mobile] › tests\browser\farm-accounting-ui.spec.ts:152:1 › offline forms keep details and save once after reconnecting (1.6s)
+[WebServer] {"event":"request_failed","requestId":"6d603254-7da6-46e4-97cf-582b7ae4cf55","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"707e18ee-0e9c-47b1-ac28-f6b03904bbab","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"9d2ebfe2-530c-4ec0-a3ed-d750b3d569c9","code":"UNAUTHENTICATED"}
+  ok 198 [mobile] › tests\browser\farm-accounting-ui.spec.ts:161:1 › other farms, users and kinds are denied; revocation keeps the draft; expired sessions sign in again (3.8s)
+  ok 199 [mobile] › tests\browser\farm-export-ui.spec.ts:29:1 › D-P09-013 a farmer downloads everything on the farm as one ZIP of spreadsheet files, audited (937ms)
+[WebServer] {"event":"request_failed","requestId":"0a5c8b71-bfc1-4d02-a4e9-e8af9a450e28","code":"RATE_LIMITED"}
+[WebServer] {"event":"request_failed","requestId":"ee6a8f83-a942-4980-81eb-1f1966ec0ba7","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"98f31ac1-1d60-4453-842c-fdc14257eed7","code":"UNAUTHENTICATED"}
+  ok 200 [mobile] › tests\browser\farm-export-ui.spec.ts:50:1 › D-P09-014 the export is limited to 3 a day; another farmer and anonymous visitors get nothing (687ms)
+[WebServer] {"event":"request_failed","requestId":"e104987e-e9d7-4bd8-b357-d5c031c5819f","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"8946316c-98ab-4066-8489-4351a71ddc77","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"081a9d32-5c95-41fd-8b57-9badd71bb215","code":"FORBIDDEN"}
+  ok 201 [mobile] › tests\browser\harvest-ui.spec.ts:7:1 › harvest entry preserves offline input, posts once and denies foreign farm access (4.5s)
+  ok 202 [mobile] › tests\browser\insights-ui.spec.ts:59:1 › MYF-P10-AC001 an alert shows its values, both periods, the rule version and the coverage, and can be marked as seen (3.8s)
+  ok 203 [mobile] › tests\browser\insights-ui.spec.ts:87:1 › thin records are listed with the reason, and a farm without batches says so (1.9s)
+[WebServer] {"event":"request_failed","requestId":"d730bed4-4bd0-49db-9569-af425b5fb8fc","code":"CONFLICT"}
+[WebServer] {"event":"request_failed","requestId":"f98b9b7d-c940-49fa-b1e8-a318ac56f71f","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"7ad02b0e-7bdf-4bdb-9404-02f19c68bca2","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"f5c9c9ed-dc0c-4104-9a4a-5e07c3748527","code":"FORBIDDEN"}
+  ok 204 [mobile] › tests\browser\insights-ui.spec.ts:99:1 › another farmer cannot see or acknowledge this farm's alerts; a stale acknowledgement is refused (2.6s)
+[WebServer] {"event":"request_failed","requestId":"d173e9de-0442-41dd-aa2d-5052fd5e8123","code":"RATE_LIMITED"}
+  ok 205 [mobile] › tests\browser\insights-ui.spec.ts:115:1 › D-P10-009 past 30 checks a minute, the Alerts page says to wait and the API answers 429; other farmers are not affected (1.0s)
+  ok 206 [mobile] › tests\browser\insights-ui.spec.ts:143:1 › MYF-P10-AC002 thresholds and the feed in stock are stated, and units must match before feed is judged (3.7s)
+  ok 207 [mobile] › tests\browser\insights-ui.spec.ts:184:1 › offline, the alert stays readable and marking it as seen waits for a connection (2.6s)
+  ok 208 [mobile] › tests\browser\market-ui.spec.ts:38:1 › RFQ to published supply, exact reservation, joint pickup and immutable receipt (5.7s)
+[WebServer] {"event":"request_failed","requestId":"31164444-7a68-48d2-955c-d1630b4cc60e","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"72008fa8-f2c1-4bb0-b2ea-35bc35120bf7","code":"UNAUTHENTICATED"}
+  ok 209 [mobile] › tests\browser\market-ui.spec.ts:66:1 › market review survives response loss/reload; other accounts and offline writes are refused (1.7s)
+[WebServer] {"event":"request_failed","requestId":"368b0a63-edf1-495b-9819-41073047c088","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"198c3b67-b708-424d-8728-efe26bc0a52a","code":"FORBIDDEN"}
+  ok 210 [mobile] › tests\browser\officer-dashboard-ui.spec.ts:25:1 › owner consent grants one farm, dashboard shows actual counts, revocation removes it (2.1s)
+[WebServer] {"event":"request_failed","requestId":"eddcd672-127a-4d40-a992-1d79988a5a25","code":"FORBIDDEN"}
+  ok 211 [mobile] › tests\browser\officer-dashboard-ui.spec.ts:51:1 › unassigned dashboard exposes no farmer directory and guessed owner pages deny (848ms)
+  ok 212 [mobile] › tests\browser\officer-dashboard-ui.spec.ts:59:1 › offline consent is disabled and typed details survive reconnect (709ms)
+  ok 213 [mobile] › tests\browser\officer-work-ui.spec.ts:29:1 › officer prepares a draft; only the named farmer reviews and accepts the exact details (3.6s)
+[WebServer] {"event":"request_failed","requestId":"6d504f79-0ad6-4cdb-877f-45bb4ed4c8bc","code":"FORBIDDEN"}
+  ok 214 [mobile] › tests\browser\officer-work-ui.spec.ts:53:1 › offline visit and photo survive reload, sync once, and revoked work stays recoverable (4.5s)
+  ok 215 [mobile] › tests\browser\offline-actions-ui.spec.ts:53:1 › MYF-P07-AC002 all eight actions work with the server stopped and survive a reload (8.3s)
+  ok 216 [mobile] › tests\browser\offline-actions-ui.spec.ts:143:1 › MYF-P07-AC001 a full phone says nothing was saved and keeps the farmer's input (6.8s)
+  ok 217 [mobile] › tests\browser\offline-replay-ui.spec.ts:14:1 › MYF-P07-AC004 the source's critical test: offline expense, lost acknowledgement, reconnect, one transaction (11.3s)
+  ok 218 [mobile] › tests\browser\offline-replay-ui.spec.ts:42:1 › MYF-P07-AC004 two tabs sending at once create one transaction (9.4s)
+  ok 219 [mobile] › tests\browser\offline-replay-ui.spec.ts:60:1 › MYF-P07-AC004 two phones finishing one task: one is accepted and the other asks for review (16.0s)
+  ok 220 [mobile] › tests\browser\offline-replay-ui.spec.ts:86:1 › MYF-P07-AC004 a revoked member keeps their entry but cannot commit it, and an ended session asks to sign in (10.2s)
+  ok 221 [mobile] › tests\browser\offline-replay-ui.spec.ts:114:1 › MYF-P07-AC004 an interrupted or expired pull keeps saved copies and unsent entries (8.0s)
+  ok 222 [mobile] › tests\browser\offline-replay-ui.spec.ts:141:1 › D-P07-002 entries older than the support window warn clearly and still send once, and a full queue refuses new ones (12.9s)
+  ok 223 [mobile] › tests\browser\offline-replay-ui.spec.ts:191:1 › D-P07-003 a shared phone keeps accounts apart, and unsent entries wait for their own account (13.0s)
+  ok 224 [mobile] › tests\browser\offline-replay-ui.spec.ts:229:1 › a service worker replaced while entries wait leaves them intact and they still send (11.1s)
+  ok 225 [mobile] › tests\browser\offline-replay-ui.spec.ts:254:1 › an exclusive browser sender recovers a reload's unexpired lease and records the expense once (11.1s)
+  ok 226 [mobile] › tests\browser\offline-shell-ui.spec.ts:21:1 › MYF-P07-AC001 the shell reopens with no network and signed-in pages are never stored (6.5s)
+  ok 227 [mobile] › tests\browser\offline-shell-ui.spec.ts:57:1 › MYF-P07-AC001 storage warnings are visible and a phone with no prepared account says so (931ms)
+[WebServer] {"event":"request_failed","requestId":"fb52ec3c-8c90-4e72-82cc-93f9d1fda13f","code":"UNAUTHENTICATED"}
+  ok 228 [mobile] › tests\browser\offline-shell-ui.spec.ts:75:1 › MYF-P07-AC001 eviction leaves a working empty shell, and sign-out clears cached data but keeps unsent entries (1.9s)
+  ok 229 [mobile] › tests\browser\offline-sync-ui.spec.ts:7:1 › MYF-P07-AC003 entries saved offline send on reconnecting, with a photo after its parent (11.7s)
+  ok 230 [mobile] › tests\browser\offline-sync-ui.spec.ts:53:1 › MYF-P07-AC003 a send abandoned by a crash goes again, once (9.9s)
+  ok 231 [mobile] › tests\browser\offline-sync-ui.spec.ts:71:1 › MYF-P07-AC003 a refused entry stays for repair, holds its child, and sends after fixing (12.0s)
+  ok 232 [mobile] › tests\browser\offline-sync-ui.spec.ts:109:1 › MYF-P07-AC003 a stale edit asks for review and never overwrites the newer change (11.2s)
+  ok 233 [mobile] › tests\browser\offline-sync-ui.spec.ts:140:1 › MYF-P07-AC003 a passing server failure retries, and a copy of unsent entries can be downloaded (9.8s)
+[WebServer] {"event":"request_failed","requestId":"7776ccba-ee58-47dc-b1bc-549337a1aa31","code":"FORBIDDEN"}
+  ok 234 [mobile] › tests\browser\payments-ui.spec.ts:57:1 › simulated trade payment, uncertain result, settlement and exact withdrawal on mobile and desktop (4.8s)
+[WebServer] {"event":"request_failed","requestId":"252eb9c5-a21a-4ded-aebd-4745080896e0","code":"FORBIDDEN"}
+  ok 235 [mobile] › tests\browser\pilot-ui.spec.ts:43:1 › MYF-P09-AC001 staff open a cohort, a farmer joins and is counted once, and leaving removes them (4.0s)
+[WebServer] {"event":"request_failed","requestId":"8d007703-ee10-46ec-bf97-a403b0c9983d","code":"INVALID_INPUT"}
+  ok 236 [mobile] › tests\browser\pilot-ui.spec.ts:131:1 › a wrong code is refused plainly and joins nothing (657ms)
+[WebServer] {"event":"request_failed","requestId":"7928f2e7-cef8-4127-9542-35681d67d716","code":"CONFLICT"}
+  ok 237 [mobile] › tests\browser\pilot-ui.spec.ts:141:1 › MYF-P09-AC002 staff record what they see, write findings on it, and decide only what the evidence allows (2.3s)
+  ok 238 [mobile] › tests\browser\poultry-batch-api.spec.ts:29:1 › authenticated poultry API creates, lists, reads and replays a committed normalized command (306ms)
+[WebServer] {"event":"request_failed","requestId":"c169a600-8d1a-4584-b470-8179c4a9a598","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"43c2b4ae-5e79-4623-804a-958dd66fcbc8","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"a12ecdb9-4dfa-4b80-97c6-3a7d0ad8cd7a","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"2668bc7e-4557-4687-a6cd-bc81b9f9cea4","code":"CONFLICT"}
+[WebServer] {"event":"request_failed","requestId":"80c31314-0949-4757-962d-6515ace3efaf","code":"CONFLICT"}
+[WebServer] {"event":"request_failed","requestId":"d9c6c25a-fd88-4ddc-91fa-5178c91c24f1","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"56c9b877-5343-4c22-9d2f-bd4da82d759b","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"ae11b658-8f36-4367-9262-065cf110c0b2","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"529e6f35-e73f-4a8b-bf44-565d31b5e65f","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"8c956218-771a-45a2-86ed-8a434fb2b70c","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"0b3ce704-ebce-4ac4-9742-de492e659e83","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"569a1026-82d4-4310-8d98-3e1047a5fda7","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"2ab7161d-4ac1-4df0-a99e-5fdb3daa6829","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"f9ca7100-a550-433c-b947-282c12205986","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"11772666-c84c-4b79-b3b6-7cb317b4b5e7","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"50a41ca6-ff0f-47e9-ab08-a4334fb076fb","code":"FORBIDDEN"}
+  ok 239 [mobile] › tests\browser\poultry-batch-api.spec.ts:45:1 › poultry API rejects fractional birds, duplicate labels, IDOR, forged scope, CSRF and changed replays (567ms)
+[WebServer] {"event":"request_failed","requestId":"a8f4287a-4aaf-4c65-83ca-928267bc0a40","code":"UNAUTHENTICATED"}
+  ok 240 [mobile] › tests\browser\poultry-batch-api.spec.ts:63:1 › poultry API checks a revoked server session (168ms)
+  ok 241 [mobile] › tests\browser\poultry-batch-ui.spec.ts:42:1 › empty/setup states → batch with whole count and provenance → separate farm histories (8.8s)
+[WebServer] {"event":"request_failed","requestId":"68870414-edae-4dce-8927-c0e7703c7812","code":"CONFLICT"}
+  ok 242 [mobile] › tests\browser\poultry-batch-ui.spec.ts:79:1 › a duplicate batch name on the farm fails without an effect, keeps the draft, then saves when renamed (3.2s)
+  ok 243 [mobile] › tests\browser\poultry-batch-ui.spec.ts:92:1 › offline open form reconnects without losing details or creating duplicate batches (1.8s)
+  ok 244 [mobile] › tests\browser\poultry-batch-ui.spec.ts:100:1 › lost response after committing a batch retries exactly once with its original request identity (1.9s)
+[WebServer] {"event":"request_failed","requestId":"302a7062-9e92-46ed-bfb6-ea62b5da50aa","code":"FORBIDDEN"}
+  ok 245 [mobile] › tests\browser\poultry-batch-ui.spec.ts:114:1 › nested farm links, foreign presets and other users deny access; revocation retains an unsaved draft (3.5s)
+[WebServer] ⨯ Error [FoundationError]: UNAVAILABLE
+[WebServer]     at d (D:\Myfarm\.next\server\chunks\ssr\[root-of-the-server]__1f0pufoym0267._.js:1:2357)
+[WebServer]     at async m (D:\Myfarm\.next\server\chunks\ssr\src_1pb-72qb3-2tq._.js:1:762) {
+[WebServer]   code: 'UNAVAILABLE',
+[WebServer]   digest: '1524788020'
+[WebServer] }
+[WebServer] {"event":"request_failed","requestId":"d8daed36-8c5a-44e6-bc39-b61f0fdcb29f","code":"UNAVAILABLE"}
+  ok 246 [mobile] › tests\browser\poultry-batch-ui.spec.ts:129:1 › provider failures remain errors, recover with retry, and never imply a saved record (2.3s)
+  ok 247 [mobile] › tests\browser\poultry-batch-ui.spec.ts:142:1 › later enterprise choices preserve the draft and batch list pagination stays scoped (3.3s)
+[WebServer] {"event":"request_failed","requestId":"30825f9e-01f4-4e4b-bb94-b162256d2187","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"96a9ecbe-381a-46d3-a46b-a1daeceff5cc","code":"UNAUTHENTICATED"}
+  ok 248 [mobile] › tests\browser\poultry-batch-ui.spec.ts:155:1 › closed or crop-only enterprises block setup; expired sessions cannot open it (1.1s)
+  ok 249 [mobile] › tests\browser\poultry-production-ui.spec.ts:4:1 › source flock reconstructs 105 birds after purchase, mortality and an atomic sale (2.2s)
+[WebServer] {"event":"request_failed","requestId":"b0818193-9001-4a14-92c1-c3903a923dc9","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"d21395a0-27bf-4d75-b7b2-4ab82302f803","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"a6f39912-4b49-4cc7-8e24-f08c9fb061fe","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"6c7028ba-08cf-4967-bb88-138cf2425828","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"31b1515d-68bb-4d9e-a801-52961c7e60d4","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"a19447ce-7b07-4839-a639-14c486f0068c","code":"CONFLICT"}
+  ok 250 [mobile] › tests\browser\production-acceptance.spec.ts:7:1 › AC001: two farms retain multi-enterprise, multi-season histories and separate quantities after retries (7.3s)
+  ok 251 [mobile] › tests\browser\production-ui.spec.ts:33:1 › farm → empty production lists → enterprise and overlapping seasons → correct farm histories (10.7s)
+  ok 252 [mobile] › tests\browser\production-ui.spec.ts:73:1 › offline save remains on the open form and succeeds exactly once after reconnecting (2.0s)
+  ok 253 [mobile] › tests\browser\production-ui.spec.ts:92:1 › a lost response after commit retries the same intent without duplicating the record (1.8s)
+  ok 254 [mobile] › tests\browser\production-ui.spec.ts:111:1 › another user and ADMIN cannot view farm production, even with guessed nested URLs (3.1s)
+[WebServer] {"event":"request_failed","requestId":"338179ab-8783-4f20-baf2-ab231c5de418","code":"FORBIDDEN"}
+  ok 255 [mobile] › tests\browser\production-ui.spec.ts:122:1 › membership revoked after the form opens denies the action and retains the farmer's input (784ms)
+[WebServer] {"event":"request_failed","requestId":"7a089bf5-c0c0-404c-b8cf-620cc376273d","code":"UNAUTHENTICATED"}
+  ok 256 [mobile] › tests\browser\production-ui.spec.ts:132:1 › expired server sessions cannot open the production forms (456ms)
+  ok 257 [mobile] › tests\browser\production-ui.spec.ts:139:1 › an unsupported enterprise type is saved with clear limits and no dead workflow controls (1.4s)
+  ok 258 [mobile] › tests\browser\production-ui.spec.ts:146:1 › list pagination works on both production lists without crossing farms (2.3s)
+[WebServer] ⨯ Error [FoundationError]: UNAVAILABLE
+[WebServer]     at d (D:\Myfarm\.next\server\chunks\ssr\[root-of-the-server]__1f0pufoym0267._.js:1:2357)
+[WebServer]     at async m (D:\Myfarm\.next\server\chunks\ssr\src_app_farms_[farmId]_seasons_page_tsx_0cbqtvjg07dhq._.js:1:325) {
+[WebServer]   code: 'UNAVAILABLE',
+[WebServer]   digest: '180865460'
+[WebServer] }
+  ok 259 [mobile] › tests\browser\production-ui.spec.ts:162:1 › provider failure is recoverable and is never shown as an empty season list (1.3s)
+[WebServer] {"event":"request_failed","requestId":"8cfcc793-68af-4da9-a7d8-b2657cb7f4f5","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"d76be5ce-0964-4561-bfde-031355a6a98c","code":"INVALID_INPUT"}
+[WebServer] {"event":"request_failed","requestId":"9e2ebb7a-ff6a-40e2-8dd9-52ee79c2bbaa","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"35e07670-2e11-4a9e-a4ac-e5ee35430055","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"df3218ff-bf8e-4786-a338-fb151ea1310e","code":"FORBIDDEN"}
+  ok 260 [mobile] › tests\browser\voice-api.spec.ts:17:1 › a reviewed source expense needs explicit confirmation and replays one real financial record through the API (408ms)
+  ok 261 [mobile] › tests\browser\voice-ui.spec.ts:25:1 › AC001 reviews the source total, creates nothing until confirmed, and opens the one saved expense (1.6s)
+  ok 262 [mobile] › tests\browser\voice-ui.spec.ts:34:1 › AC001 a mistaken amount must be reviewed again and discarding posts no expense (1.2s)
+  ok 263 [mobile] › tests\browser\voice-ui.spec.ts:41:1 › AC002 a lost response is retried as the same confirmation, with one financial effect (1.4s)
+  ok 264 [mobile] › tests\browser\voice-ui.spec.ts:50:1 › AC002 a pending review resumes after refresh but never carries confirmation consent (1.4s)
+  ok 265 [mobile] › tests\browser\voice-ui.spec.ts:54:1 › AC002 retrying the same confirmation response remains available (1.3s)
+[WebServer] {"event":"request_failed","requestId":"0bac34ac-a233-4c72-bc38-a0b054ab9584","code":"FORBIDDEN"}
+  ok 266 [mobile] › tests\browser\voice-ui.spec.ts:62:1 › AC002 access revoked after review prevents confirmation (1.0s)
+[WebServer] {"event":"request_failed","requestId":"e42b5721-d93e-48dd-81d2-3cf1e3a46787","code":"CONFLICT"}
+  ok 267 [mobile] › tests\browser\voice-ui.spec.ts:68:1 › AC002 editing invalidates a copied confirmation and expiry requires fresh review (1.0s)
+[WebServer] {"event":"request_failed","requestId":"939e012d-210f-449f-a4b2-6cbbe40780f8","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"0b6c97d7-b2e7-4719-a56d-716583b77947","code":"UNAUTHENTICATED"}
+  ok 268 [mobile] › tests\browser\voice-ui.spec.ts:82:1 › AC002 an expired session cannot commit, and offline review keeps input for reconnect (1.0s)
+  ok 269 [mobile] › tests\browser\voice-ui.spec.ts:91:1 › AC003 language choices promise no speech and fall back to text; the source example reviews two bags as one total (1.5s)
+[WebServer] {"event":"request_failed","requestId":"8f1c2cb2-4393-45cc-b1b3-28b433450695","code":"CONFLICT"}
+  ok 270 [mobile] › tests\browser\voice-ui.spec.ts:111:1 › AC002 editing a review already confirmed in another window recovers its receipt instead of posting a duplicate (1.8s)
+  ok 271 [mobile] › tests\browser\weather-ui.spec.ts:38:1 › AC001/AC002 names the task/time and changes one date only after exact separate confirmation (2.0s)
+  ok 272 [mobile] › tests\browser\weather-ui.spec.ts:51:1 › all six capabilities use synthetic fixtures and provider failure makes no weather claim (1.7s)
+  ok 273 [mobile] › tests\browser\weather-ui.spec.ts:60:1 › editing a reviewed date clears consent and discarding makes no change (1.1s)
+  ok 274 [mobile] › tests\browser\weather-ui.spec.ts:68:1 › a lost response retries the same confirmation without a second date move (1.3s)
+[WebServer] {"event":"request_failed","requestId":"ae5df248-6996-4eea-81f9-dce256f277a2","code":"FORBIDDEN"}
+  ok 275 [mobile] › tests\browser\weather-ui.spec.ts:75:1 › revocation after review refuses the move (1.0s)
+  ok 276 [mobile] › tests\browser\weather-ui.spec.ts:80:1 › expired review disables confirmation (1.0s)
+[WebServer] {"event":"request_failed","requestId":"fc7f013f-165d-4587-b211-cd2431b947df","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"b2e117ad-9262-4432-b654-16d3ab0f1f05","code":"UNAUTHENTICATED"}
+  ok 277 [mobile] › tests\browser\weather-ui.spec.ts:84:1 › a revoked session after review cannot confirm (1.0s)
+  ok 278 [mobile] › tests\browser\weather-ui.spec.ts:89:1 › offline check is explicit and never queues a date move (797ms)
+[WebServer] {"event":"request_failed","requestId":"20e1147f-1ad2-4891-afcc-d13e1cc2814d","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"da9d0957-b6de-423d-8733-6b89dd288b27","code":"FORBIDDEN"}
+  ok 279 [mobile] › tests\browser\weather-ui.spec.ts:93:1 › another farm and nested activity cannot be read through the weather endpoint (778ms)
+  ok 280 [mobile] › tests\browser\weather-ui.spec.ts:100:1 › an older selected activity remains available through paged choices (1.0s)
+
+  280 passed (17.7m)

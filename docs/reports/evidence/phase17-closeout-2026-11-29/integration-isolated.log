@@ -1,0 +1,8 @@
+
+ RUN  v5.0.3 D:/Myfarm
+
+
+ Test Files  46 passed (46)
+      Tests  515 passed (515)
+   Start at  00:02:57
+   Duration  192.34s (tests 91%, import 7%, transform 1%)

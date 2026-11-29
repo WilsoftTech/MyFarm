@@ -55,6 +55,16 @@ export default async function setup() {
       await cleanup.query("BEGIN");
       // Market children reference farm inventory; remove only this fixture's trade graph first.
       const marketUsers=Object.values(users);
+      const paymentWallets=(await cleanup.query('SELECT id FROM "PaymentWallet" WHERE "createdBy"=ANY($1::uuid[])',[marketUsers])).rows.map(row=>row.id);
+      await cleanup.query('DELETE FROM "WalletEntry" WHERE "walletId"=ANY($1::uuid[])',[paymentWallets]);
+      await cleanup.query('DELETE FROM "WalletJournal" WHERE "walletId"=ANY($1::uuid[]) AND "reversalOfId" IS NOT NULL',[paymentWallets]);
+      await cleanup.query('DELETE FROM "WalletJournal" WHERE "walletId"=ANY($1::uuid[])',[paymentWallets]);
+      await cleanup.query('DELETE FROM "PaymentProviderEvent" WHERE "attemptId" IN (SELECT id FROM "PaymentAttempt" WHERE "walletId"=ANY($1::uuid[]))',[paymentWallets]);
+      await cleanup.query('DELETE FROM "PaymentCommand" WHERE "operationId" IN (SELECT id FROM "PaymentOperation" WHERE "walletId"=ANY($1::uuid[]))',[paymentWallets]);
+      await cleanup.query('DELETE FROM "PaymentAttempt" WHERE "walletId"=ANY($1::uuid[])',[paymentWallets]);
+      await cleanup.query('DELETE FROM "PaymentOperation" WHERE "walletId"=ANY($1::uuid[]) AND "paymentId" IS NOT NULL',[paymentWallets]);
+      await cleanup.query('DELETE FROM "PaymentOperation" WHERE "walletId"=ANY($1::uuid[])',[paymentWallets]);
+      await cleanup.query('DELETE FROM "PaymentWallet" WHERE id=ANY($1::uuid[])',[paymentWallets]);
       const marketOrders=(await cleanup.query('SELECT o.id FROM "MarketOrder" o JOIN "MarketOffer" s ON s.id=o."offerId" JOIN "MarketRequest" r ON r.id=o."requestId" WHERE s."createdBy"=ANY($1::uuid[]) OR r."createdBy"=ANY($1::uuid[])',[marketUsers])).rows.map(row=>row.id);
       await cleanup.query('DELETE FROM "StockMovement" WHERE "marketOrderId"=ANY($1::uuid[])',[marketOrders]);
       await cleanup.query('DELETE FROM "MarketCollection" WHERE "orderId"=ANY($1::uuid[])',[marketOrders]);

@@ -1,0 +1,176 @@
+{
+  "target": "loopback synthetic myfarm_phase01_test",
+  "count": 34,
+  "migrations": [
+    {
+      "name": "202610080001_foundation",
+      "checksum": "17974af16198d00a53bd9c4462a6edef9c7b61009b88d8285ac005e38feb77b6",
+      "applied": true
+    },
+    {
+      "name": "202610080101_private_grant_rate_limit",
+      "checksum": "f9db2788363fa1f868dca0621de8c79b6b434cb83b93ae210cbd21e9f0270f4d",
+      "applied": true
+    },
+    {
+      "name": "202610090001_farmer_registry",
+      "checksum": "9288d81ef03e3da7bb9d228a3ee5fd72e314da33e8a1138a3c967d681b672f4e",
+      "applied": true
+    },
+    {
+      "name": "202610180001_enterprises_seasons",
+      "checksum": "62f8f54122d439f4445e35deb738c4ce115f37573172ea03caf20b828b57280e",
+      "applied": true
+    },
+    {
+      "name": "202610180002_crop_cycles",
+      "checksum": "7133de74ba60f276b9c1ef9f766823dde3133dc6d3f804f56bae607a6c008220",
+      "applied": true
+    },
+    {
+      "name": "202610190001_poultry_batches",
+      "checksum": "1e3c2e81d161ca456574ead65ac65af2e37966063ca0626a8630746cdfdf1991",
+      "applied": true
+    },
+    {
+      "name": "202610250001_crop_catalog_release",
+      "checksum": "373e136b705b8929f1eeb6275019937a65bc1b24996a0cb5330028409340491f",
+      "applied": true
+    },
+    {
+      "name": "202610250002_farm_accounting",
+      "checksum": "3720e866a6e9dd9a8f8a4261e3ae5f5a22afe45b1d327295f788c178f811e38d",
+      "applied": true
+    },
+    {
+      "name": "202610290001_harvest_inventory",
+      "checksum": "25f7f45cc2dd05bbaeade050d693c7b0be4b2887c9614f96e887f74a93ba739f",
+      "applied": true
+    },
+    {
+      "name": "202610290002_harvest_scope",
+      "checksum": "1f116b0e54dd253ec989bb6b59222e767d3b3ab6a420bce8bab93cf5e24ffaf4",
+      "applied": true
+    },
+    {
+      "name": "202610290003_poultry_production",
+      "checksum": "f57c58aac2838bb03fdc7e8c67b57ba51978f5b07427b2edf0de6bbaa3444546",
+      "applied": true
+    },
+    {
+      "name": "202610290004_stock_operations",
+      "checksum": "e34f725a7398be81ecca5039c42ed45f4eec3b789f733717a7dd7d73d1a24426",
+      "applied": true
+    },
+    {
+      "name": "202610290005_stock_integrity",
+      "checksum": "46c800b3a911bbd332d8598f3d785049d5caaaae2023e5c7d7f42ae7a365c9b2",
+      "applied": true
+    },
+    {
+      "name": "202611020001_production_activities",
+      "checksum": "2665164e6ac407cfe007d75bfb7da31374cb4982f4a2196651a596bfd09f8796",
+      "applied": true
+    },
+    {
+      "name": "202611020002_activity_completion",
+      "checksum": "0b88cc64158712e25d5910a9c350cff677580ed3113829ea4b0abd56791199a4",
+      "applied": true
+    },
+    {
+      "name": "202611020003_activity_recurrence",
+      "checksum": "74f216d78f8008c6d05b1d0ff5f897a6f2d81982aed4f2c95689ff9d3946b097",
+      "applied": true
+    },
+    {
+      "name": "202611030001_record_photos",
+      "checksum": "05d3a0e7cafb8c7463e5d3e8339bfaf3a6fcf245d9241762531e82fdea23e98c",
+      "applied": true
+    },
+    {
+      "name": "202611040001_metric_links",
+      "checksum": "4aaf149e0c5126a533c13f069adeaa18a77e88482527362bd49a7ffb41d920d7",
+      "applied": true
+    },
+    {
+      "name": "202611090001_field_pilot",
+      "checksum": "0d1b69726f530f263075d1ab5d380bf39e506182e3c6e31dadd6868651960a08",
+      "applied": true
+    },
+    {
+      "name": "202611100001_pilot_evidence",
+      "checksum": "06dbcfac8b605d61bd2c4844fc1e4f30cf307750dc1ee20b27c1fe5bc993103d",
+      "applied": true
+    },
+    {
+      "name": "202611100002_request_limits",
+      "checksum": "161d1980af6df02c8681c07ab9491ea0dc4916e4e45f5cc0eadeeb00fe8736dd",
+      "applied": true
+    },
+    {
+      "name": "202611120001_farm_insights",
+      "checksum": "f4176eee8ba1c655ecd2923985b76a079903ee0434d9534e03029d19f4f9877f",
+      "applied": true
+    },
+    {
+      "name": "202611120002_threshold_insights",
+      "checksum": "2bd7d66dfbfa2e076aa9cdc4f6d113f65916dd969f1cf984a81f4bf55b5a1fe1",
+      "applied": true
+    },
+    {
+      "name": "202611120003_assistant_questions",
+      "checksum": "66ad1f2a392ff0d2c570fbf4ac700f62599016781f260fcecde621ce9b76e275",
+      "applied": true
+    },
+    {
+      "name": "202611130001_assistant_question_types",
+      "checksum": "18c16177333c2d7e5a88400249e383e5c6fae457c9db2b0cf1bca90e87c1a7a2",
+      "applied": true
+    },
+    {
+      "name": "202611190001_voice_expense_drafts",
+      "checksum": "c068ac1472661399c0d5a9721d53fe1b879a19f8afec3033b1cc43a6d4771037",
+      "applied": true
+    },
+    {
+      "name": "20261121190000_officer_dashboard",
+      "checksum": "2f20ca660e84a7e837c9708afe9f38f0e889e8d045b22b562ce967c60860dfbb",
+      "applied": true
+    },
+    {
+      "name": "20261121233500_officer_registration_visits",
+      "checksum": "fa12e3a29d919bf60a8e26fe9289ae60fb202bea423e58bed730c48e8418ed45",
+      "applied": true
+    },
+    {
+      "name": "20261124000100_cooperative_operations",
+      "checksum": "829d20d52d2176c8ab2a8527ee1bfc3e080957bde8d4c6c224bff85a4ca41244",
+      "applied": true
+    },
+    {
+      "name": "20261125000100_market_linkages",
+      "checksum": "45c0e7c1fbf93e3f4cca5dc9036862a820f6de98e6a7cd5dc15eb5577dbd3f8c",
+      "applied": true
+    },
+    {
+      "name": "20261125000200_market_stock_origin",
+      "checksum": "f27df358286f1b25c5fe00b8ff93ced12c659c8f9913c68c95dd1e39d2f83ec5",
+      "applied": true
+    },
+    {
+      "name": "20261125000300_market_calendar",
+      "checksum": "681712cf882b35bc801b8e885ef2746595d1a981cb269c298c53e45afbfab117",
+      "applied": true
+    },
+    {
+      "name": "20261129000100_simulation_payments",
+      "checksum": "fab6cc4f63be937f642ffc46e173fe91cff2e31d52f76dca7ea7fae193e78481",
+      "applied": true
+    },
+    {
+      "name": "20261129000200_payment_receipt_required",
+      "checksum": "77e677cb89ff7b0df6d3802232bad0a39dc4c265e08e837d234f4c3aabce2f69",
+      "applied": true
+    }
+  ]
+}

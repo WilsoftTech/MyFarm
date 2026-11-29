@@ -1,0 +1,32 @@
+[WebServer] (node:12392) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:1336) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 9 tests using 1 worker
+
+(node:13544) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] {"event":"request_failed","requestId":"f8303dc8-ee4b-43c1-9696-e3b264b0a6f3","code":"FORBIDDEN"}
+  ok 1 [desktop] › tests\browser\payments-ui.spec.ts:57:1 › simulated trade payment, uncertain result, settlement and exact withdrawal on mobile and desktop (6.2s)
+  ok 2 [desktop] › tests\browser\poultry-batch-ui.spec.ts:42:1 › empty/setup states → batch with whole count and provenance → separate farm histories (8.4s)
+[WebServer] {"event":"request_failed","requestId":"747610d5-8380-4b0a-8e9c-b534df4307ab","code":"CONFLICT"}
+  ok 3 [desktop] › tests\browser\poultry-batch-ui.spec.ts:79:1 › a duplicate batch name on the farm fails without an effect, keeps the draft, then saves when renamed (3.6s)
+  ok 4 [desktop] › tests\browser\poultry-batch-ui.spec.ts:92:1 › offline open form reconnects without losing details or creating duplicate batches (1.8s)
+  ok 5 [desktop] › tests\browser\poultry-batch-ui.spec.ts:100:1 › lost response after committing a batch retries exactly once with its original request identity (2.1s)
+[WebServer] {"event":"request_failed","requestId":"4f8096e5-a20f-4275-a587-cf5a173bc964","code":"FORBIDDEN"}
+  ok 6 [desktop] › tests\browser\poultry-batch-ui.spec.ts:114:1 › nested farm links, foreign presets and other users deny access; revocation retains an unsaved draft (3.5s)
+[WebServer] ⨯ Error [FoundationError]: UNAVAILABLE
+[WebServer]     at d (D:\Myfarm\.next\server\chunks\ssr\[root-of-the-server]__1f0pufoym0267._.js:1:2357)
+[WebServer]     at async m (D:\Myfarm\.next\server\chunks\ssr\src_1pb-72qb3-2tq._.js:1:762) {
+[WebServer]   code: 'UNAVAILABLE',
+[WebServer]   digest: '1524788020'
+[WebServer] }
+[WebServer] {"event":"request_failed","requestId":"25d107fb-f841-4ae5-bbb9-e9da170cfb98","code":"UNAVAILABLE"}
+  ok 7 [desktop] › tests\browser\poultry-batch-ui.spec.ts:129:1 › provider failures remain errors, recover with retry, and never imply a saved record (2.7s)
+  ok 8 [desktop] › tests\browser\poultry-batch-ui.spec.ts:142:1 › later enterprise choices preserve the draft and batch list pagination stays scoped (3.4s)
+[WebServer] {"event":"request_failed","requestId":"3755d1a1-4142-40c2-ad0c-ba0dc618ea41","code":"UNAUTHENTICATED"}
+[WebServer] {"event":"request_failed","requestId":"c880f088-35f9-4c6d-8817-700c43ffa2de","code":"UNAUTHENTICATED"}
+  ok 9 [desktop] › tests\browser\poultry-batch-ui.spec.ts:155:1 › closed or crop-only enterprises block setup; expired sessions cannot open it (1.1s)
+
+  9 passed (39.5s)

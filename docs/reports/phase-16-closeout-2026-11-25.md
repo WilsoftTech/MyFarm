@@ -118,3 +118,7 @@ Visual evidence: [seller desktop](evidence/phase16-closeout-2026-11-25/market-se
 Documentation checks PASS: 217 Markdown documents have review metadata; changed-document local links resolve, the source extract is unchanged and `git diff --check` exits 0. Three raw migration hashes match PostgreSQL applied history across all 32 migrations. [Document inventory](evidence/phase16-closeout-2026-11-25/document-validation.json); [migration/privilege catalog](evidence/phase16-closeout-2026-11-25/migration-history.json).
 
 Archived console logs are decoded to UTF-8 with ANSI/trailing whitespace and blank EOF lines normalized; observed outcomes and exit statuses are preserved.
+
+## Owner advancement request - 2026-11-29
+
+The owner instructed "proceed with next phase" after this local conditional closeout. The current repository has Phase 16 committed locally at 356fd362d99a471cc4c862b56739c631e63ab6bc. This accepts the local software checkpoint for sequencing and starts Phase 17 preparatory work under D-P17-001. Remote origin/main was observed at Phase 15 commit 9bcb50835221a257112021ed34b4ba19c300da26; no Phase 16 hosted CI success is claimed. P16-C1's publication/CI and C2 through C4 remain. No push, hosted SQL, deployment or real payment authority is inferred. [Transition and Phase 17 pending decisions](phase-16-17-transition-2026-11-29.md).

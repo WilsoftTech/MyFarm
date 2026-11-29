@@ -1,0 +1,38 @@
+[
+  {
+    "name": "targeted",
+    "command": "node node_modules/vitest/vitest.mjs run --project unit tests/unit/payment-provider-observation.test.ts tests/unit/mvp-scope.test.ts --maxWorkers=1",
+    "exitCode": 0,
+    "error": null
+  },
+  {
+    "name": "lint",
+    "command": "npm.cmd run lint",
+    "exitCode": 0,
+    "error": null
+  },
+  {
+    "name": "typecheck",
+    "command": "npm.cmd run typecheck",
+    "exitCode": 0,
+    "error": null
+  },
+  {
+    "name": "boundaries",
+    "command": "npm.cmd run check:boundaries",
+    "exitCode": 0,
+    "error": null
+  },
+  {
+    "name": "unit",
+    "command": "npm.cmd test -- --maxWorkers=2",
+    "exitCode": 0,
+    "error": null
+  },
+  {
+    "name": "build",
+    "command": "npm.cmd run build",
+    "exitCode": 0,
+    "error": null
+  }
+]

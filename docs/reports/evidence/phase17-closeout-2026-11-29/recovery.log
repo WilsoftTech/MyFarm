@@ -1,0 +1,1 @@
+PASS actual payment dump/restore; active reservation, all seven source tables, migration checksums and runtime/browser security preserved {"PaymentWallet":1,"PaymentOperation":4,"PaymentAttempt":4,"PaymentCommand":6,"PaymentProviderEvent":6,"WalletJournal":5,"WalletEntry":10}

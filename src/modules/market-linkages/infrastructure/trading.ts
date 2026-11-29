@@ -44,6 +44,9 @@ export async function accept(tx: Tx, actor: string, cmd: Extract<MarketCommand,{
   return { targetId:row.id,version:1 };
 }
 export async function changeOrder(tx: Tx, actor: string, order: OrderWithParties, cmd: Extract<MarketCommand,{orderId:string}>, now: Date): Promise<MarketReceipt> {
+  // Payment creation takes this same row lock before binding the current receipt.
+  // Read the financial freeze only after waiting, so a racing correction cannot pass it.
+  await tx.$queryRaw`SELECT id FROM "MarketOrder" WHERE id=${order.id}::uuid FOR UPDATE`;
   await authorizeSide(tx,actor,order,cmd.asSide);
   const state = effectiveStatus(order.status,order.holdUntil,now);
   if (order.version !== cmd.expectedVersion || ["EXPIRED","CANCELLED"].includes(state)) conflict();
@@ -57,6 +60,7 @@ export async function changeOrder(tx: Tx, actor: string, order: OrderWithParties
     await tx.marketCollection.update({where:{id:latest!.id},data:{disputed:true}});
     await tx.marketOrder.update({where:{id:order.id},data:{status:state==="COLLECTED"?state:"DISPUTED",reason:cmd.reason,version}});
   } else if (cmd.type === "PROPOSE" || cmd.type === "RESOLVE_CANCEL") {
+    if (await tx.paymentOperation.findUnique({ where: { orderId: order.id } })) throw new FoundationError("CONFLICT");
     if (cmd.type === "RESOLVE_CANCEL" && state === "COLLECTED") conflict();
     const cancel = cmd.type === "RESOLVE_CANCEL";
     const quantity = cancel ? order.quantity.toString() : marketQuantityKg(cmd.quantity,cmd.unit);

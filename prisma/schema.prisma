@@ -62,6 +62,12 @@ enum PoultryPurpose {
   BREEDING
 }
 model User {
+  paymentWallets PaymentWallet[]
+  paymentOperations PaymentOperation[]
+  paymentCommands PaymentCommand[]
+  paymentProviderEvents PaymentProviderEvent[]
+  paymentAttempts PaymentAttempt[]
+  walletJournals WalletJournal[]
   marketOffers MarketOffer[]
   marketRequests MarketRequest[]
   marketOrders MarketOrder[]
@@ -123,6 +129,8 @@ model User {
   receivedRegistrations OfficerRegistrationDraft[] @relation("RegistrationTarget")
 }
 model Organization {
+  paymentWallets PaymentWallet[]
+  payerOperations PaymentOperation[]
   marketOffers MarketOffer[]
   marketRequests MarketRequest[]
 
@@ -176,6 +184,7 @@ model FarmerProfile {
   farmer Farmer @relation(fields: [farmerId], references: [id], onDelete: Restrict)
 }
 model Farm {
+  paymentWallets PaymentWallet[]
   id String @id @db.Uuid
   tenantId String @db.Uuid
   ownerFarmerId String @db.Uuid
@@ -1635,6 +1644,7 @@ model MarketRequest {
   @@index([closed,expiresAt,id])
 }
 model MarketOrder {
+  payment PaymentOperation?
   movements StockMovement[]
   id String @id @default(uuid()) @db.Uuid
   createdBy String @db.Uuid
@@ -1657,6 +1667,7 @@ model MarketOrder {
   @@index([requestId,id])
 }
 model MarketCollection {
+  payment PaymentOperation?
   id String @id @default(uuid()) @db.Uuid
   orderId String @db.Uuid
   sequence Int
@@ -1690,4 +1701,141 @@ model MarketCommand {
   createdAt DateTime @default(now()) @db.Timestamptz(6)
   actor User @relation(fields:[actorId], references:[id], onDelete:Restrict)
   @@unique([actorId,requestId])
+}
+
+model PaymentWallet {
+  id String @id @default(uuid()) @db.Uuid
+  scopeKey String @db.VarChar(80)
+  farmId String? @db.Uuid
+  tenantId String? @db.Uuid
+  organizationId String? @db.Uuid
+  currency String @db.VarChar(3)
+  createdBy String @db.Uuid
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  creator User @relation(fields:[createdBy],references:[id],onDelete:Restrict)
+  farm Farm? @relation(fields:[farmId,tenantId],references:[id,tenantId],onDelete:Restrict)
+  organization Organization? @relation(fields:[organizationId],references:[id],onDelete:Restrict)
+  operations PaymentOperation[]
+  journals WalletJournal[]
+  entries WalletEntry[]
+  @@unique([scopeKey,currency])
+  @@unique([id,currency])
+  @@index([farmId,tenantId])
+  @@index([organizationId])
+  @@index([createdBy])
+}
+model PaymentOperation {
+  id String @id @default(uuid()) @db.Uuid
+  walletId String @db.Uuid
+  kind String @db.VarChar(16)
+  paymentId String? @db.Uuid
+  orderId String? @unique @db.Uuid
+  collectionId String? @unique @db.Uuid
+  receiptHash String? @db.VarChar(64)
+  payerOrganizationId String? @db.Uuid
+  amount Decimal @db.Decimal(20,4)
+  currency String @db.VarChar(3)
+  status String @default("PENDING") @db.VarChar(16)
+  version Int @default(1)
+  createdBy String @db.Uuid
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  creator User @relation(fields:[createdBy],references:[id],onDelete:Restrict)
+  wallet PaymentWallet @relation(fields:[walletId,currency],references:[id,currency],onDelete:Restrict)
+  payment PaymentOperation? @relation("PaymentChildren",fields:[paymentId],references:[id],onDelete:Restrict)
+  children PaymentOperation[] @relation("PaymentChildren")
+  order MarketOrder? @relation(fields:[orderId],references:[id],onDelete:Restrict)
+  collection MarketCollection? @relation(fields:[collectionId],references:[id],onDelete:Restrict)
+  payer Organization? @relation(fields:[payerOrganizationId],references:[id],onDelete:Restrict)
+  attempts PaymentAttempt[]
+  journals WalletJournal[]
+  commands PaymentCommand[]
+  @@unique([id,walletId,currency])
+  @@index([walletId,id])
+  @@index([paymentId])
+  @@index([payerOrganizationId,id])
+  @@index([createdBy])
+}
+model PaymentAttempt {
+  id String @id @default(uuid()) @db.Uuid
+  operationId String @db.Uuid
+  walletId String @db.Uuid
+  currency String @db.VarChar(3)
+  sequence Int
+  commandId String @db.Uuid
+  createdBy String @db.Uuid
+  creator User @relation(fields:[createdBy],references:[id],onDelete:Restrict)
+  status String @default("PENDING") @db.VarChar(16)
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  operation PaymentOperation @relation(fields:[operationId,walletId,currency],references:[id,walletId,currency],onDelete:Restrict)
+  events PaymentProviderEvent[]
+  journals WalletJournal[]
+  commands PaymentCommand[]
+  @@unique([operationId,sequence])
+  @@index([createdBy])
+}
+model PaymentCommand {
+  id String @id @default(uuid()) @db.Uuid
+  actorId String @db.Uuid
+  requestId String @db.Uuid
+  requestHash String @db.VarChar(64)
+  payload Json
+  operationId String @db.Uuid
+  attemptId String @db.Uuid
+  applied Boolean @default(false)
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  actor User @relation(fields:[actorId],references:[id],onDelete:Restrict)
+  operation PaymentOperation @relation(fields:[operationId],references:[id],onDelete:Restrict)
+  attempt PaymentAttempt @relation(fields:[attemptId],references:[id],onDelete:Restrict)
+  @@unique([actorId,requestId])
+  @@index([operationId])
+  @@index([attemptId])
+}
+model PaymentProviderEvent {
+  id String @id @default(uuid()) @db.Uuid
+  actorId String @db.Uuid
+  requestId String @db.Uuid
+  attemptId String @db.Uuid
+  payloadHash String @db.VarChar(64)
+  evidence Json
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  actor User @relation(fields:[actorId],references:[id],onDelete:Restrict)
+  attempt PaymentAttempt @relation(fields:[attemptId],references:[id],onDelete:Restrict)
+  @@unique([actorId,requestId])
+  @@index([attemptId])
+}
+model WalletJournal {
+  id String @id @default(uuid()) @db.Uuid
+  walletId String @db.Uuid
+  operationId String @db.Uuid
+  attemptId String @db.Uuid
+  currency String @db.VarChar(3)
+  stage String @db.VarChar(16)
+  reversalOfId String? @unique @db.Uuid
+  createdBy String @db.Uuid
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  creator User @relation(fields:[createdBy],references:[id],onDelete:Restrict)
+  wallet PaymentWallet @relation(fields:[walletId],references:[id],onDelete:Restrict)
+  operation PaymentOperation @relation(fields:[operationId,walletId,currency],references:[id,walletId,currency],onDelete:Restrict)
+  attempt PaymentAttempt @relation(fields:[attemptId],references:[id],onDelete:Restrict)
+  reversalOf WalletJournal? @relation("JournalCompensation",fields:[reversalOfId],references:[id],onDelete:Restrict)
+  compensation WalletJournal? @relation("JournalCompensation")
+  entries WalletEntry[]
+  @@unique([attemptId,stage])
+  @@unique([id,walletId,currency])
+  @@index([walletId])
+  @@index([operationId])
+  @@index([createdBy])
+}
+model WalletEntry {
+  id String @id @default(uuid()) @db.Uuid
+  journalId String @db.Uuid
+  walletId String @db.Uuid
+  currency String @db.VarChar(3)
+  account String @db.VarChar(16)
+  delta Decimal @db.Decimal(20,4)
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  journal WalletJournal @relation(fields:[journalId,walletId,currency],references:[id,walletId,currency],onDelete:Restrict)
+  wallet PaymentWallet @relation(fields:[walletId],references:[id],onDelete:Restrict)
+  @@unique([journalId,account])
+  @@index([walletId,id])
 }

@@ -35,6 +35,8 @@ jobs:
       - run: npm test
       - run: npm run db:migrate
       - run: npm run test:integration
+        env:
+          MYFARM_TEST_CONTAINER: ${{ job.services.postgres.id }}
       - name: Non-UTC stock, accounting, activity, analytics, pilot and intelligence verification
         run: npm run test:integration -- tests/integration/harvest-service.test.ts tests/integration/poultry-production.test.ts tests/integration/stock-operations.test.ts tests/integration/stock-reconstruction.test.ts tests/integration/farm-accounting-service.test.ts tests/integration/activity-service.test.ts tests/integration/activity-lifecycle.test.ts tests/integration/activity-recurrence.test.ts tests/integration/offline-server.test.ts tests/integration/analytics-profitability.test.ts tests/integration/analytics-metrics.test.ts tests/integration/analytics-trends.test.ts tests/integration/mvp-journey.test.ts tests/integration/field-pilot-service.test.ts tests/integration/field-pilot-evidence.test.ts tests/integration/farm-intelligence-service.test.ts
         env:
@@ -59,6 +61,11 @@ jobs:
       - name: Officer consent and visit recovery rehearsal
         run: node tests/support/phase14-recovery.mjs
         env:
+          MYFARM_TEST_CONTAINER: ${{ job.services.postgres.id }}
+      - name: Payment reconciliation and journal verification outside UTC
+        run: npm run test:integration -- tests/integration/payments-wallet.test.ts
+        env:
+          TZ: Africa/Nairobi
           MYFARM_TEST_CONTAINER: ${{ job.services.postgres.id }}
       - name: Cooperative consent, procurement and ledger verification outside UTC
         run: npm run test:integration -- tests/integration/cooperatives.test.ts

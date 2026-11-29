@@ -3,6 +3,8 @@ import type { Prisma, PrismaClient } from "@/generated/prisma/client";
 import { claimCommandReceipt } from "@/modules/engineering-foundation/infrastructure/command-receipts";
 import { requireProductionWriteAccess } from "@/modules/enterprises-seasons/infrastructure/production-access";
 import { EXPORT_FILES, type ExportColumn, type ExportFile } from "../domain/catalog";
+import { ownerFarm } from "@/modules/extension-officers/infrastructure/repository";
+import { FoundationError } from "@/modules/engineering-foundation/domain/errors";
 import type { ExportPhoto, FarmExportRepository } from "../contracts/export";
 
 const ISO = `'YYYY-MM-DD"T"HH24:MI:SS"Z"'`;
@@ -12,6 +14,9 @@ const cell = (column: ExportColumn, index: number) =>
 function tableSql(file: ExportFile): string {
   const where = file.scope === "market-order" ? `EXISTS(SELECT 1 FROM "MarketOffer" mo WHERE mo.id="MarketOrder"."offerId" AND mo."farmId"=$1::uuid AND mo."tenantId"=$2::uuid)`
     : file.scope === "market-collection" ? `EXISTS(SELECT 1 FROM "MarketOrder" mr JOIN "MarketOffer" mo ON mo.id=mr."offerId" WHERE mr.id="MarketCollection"."orderId" AND mo."farmId"=$1::uuid AND mo."tenantId"=$2::uuid)`
+    : file.scope === "wallet" ? `EXISTS(SELECT 1 FROM "PaymentWallet" w WHERE w.id="${file.table}"."walletId" AND w."farmId"=$1::uuid AND w."tenantId"=$2::uuid)`
+    : file.scope === "wallet-event" ? `EXISTS(SELECT 1 FROM "PaymentAttempt" a JOIN "PaymentWallet" w ON w.id=a."walletId" WHERE a.id="PaymentProviderEvent"."attemptId" AND w."farmId"=$1::uuid AND w."tenantId"=$2::uuid)`
+    : file.scope === "wallet-command" ? `EXISTS(SELECT 1 FROM "PaymentOperation" p JOIN "PaymentWallet" w ON w.id=p."walletId" WHERE p.id="PaymentCommand"."operationId" AND w."farmId"=$1::uuid AND w."tenantId"=$2::uuid)`
     : file.scope === "self" ? `"id" = $1::uuid AND "tenantId" = $2::uuid`
     : file.scope === "mine" ? `"farmId" = $1::uuid AND "tenantId" = $2::uuid AND "actorId" = $3::uuid` : `"farmId" = $1::uuid AND "tenantId" = $2::uuid`;
   return `SELECT ${file.columns.map(cell).join(", ")} FROM "${file.table}" WHERE ${where}${file.only ? " AND " + file.only : ""} ORDER BY "createdAt", "id"`;
@@ -27,8 +32,14 @@ export function farmExportRepository(db: PrismaClient): FarmExportRepository {
   return {
     snapshot: (scope, requestId) => db.$transaction(async (tx: Prisma.TransactionClient) => {
       await requireProductionWriteAccess(tx, scope);
+      let paymentAccess = false;
+      try { await ownerFarm(tx, scope.actorId, scope.farmId); paymentAccess = true; }
+      catch (error) { if (!(error instanceof FoundationError) || error.code !== "FORBIDDEN") throw error; }
       const tables = [];
-      for (const file of EXPORT_FILES) tables.push({ file: file.file, rows: (await tx.$queryRawUnsafe<Record<string, unknown>[]>(tableSql(file), ...tableParams(file, scope))).map(text) });
+      for (const file of EXPORT_FILES) {
+        const financial = file.table === "PaymentWallet" || file.scope === "wallet" || file.scope === "wallet-command" || file.scope === "wallet-event";
+        tables.push({ file: file.file, rows: financial && !paymentAccess ? [] : (await tx.$queryRawUnsafe<Record<string, unknown>[]>(tableSql(file), ...tableParams(file, scope))).map(text) });
+      }
       const profile = (await tx.$queryRawUnsafe<Record<string, unknown>[]>(PROFILE_SQL, scope.actorId)).map(text);
       await claimCommandReceipt(tx, { actorId: scope.actorId, tenantId: scope.tenantId, requestId, action: "FARM_EXPORTED", targetId: scope.farmId });
       return { tables, profile };

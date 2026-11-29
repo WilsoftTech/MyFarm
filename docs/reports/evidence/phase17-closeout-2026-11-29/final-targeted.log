@@ -1,0 +1,33 @@
+
+ RUN  v5.0.3 D:/Myfarm
+
+ ❯ |integration| tests/integration/payments-wallet.test.ts (8 tests | 1 failed) 17351ms
+   ❯ simulation payments against isolated PostgreSQL (8)
+     × settles an organization-owned sale only into that organization's manager-controlled wallet 1123ms
+
+ Test Files  1 failed | 2 passed (3)
+      Tests  1 failed | 36 passed (37)
+   Start at  23:55:51
+   Duration  38.77s (tests 94%, import 4%, transform 2%)
+
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  |integration| tests/integration/payments-wallet.test.ts > simulation payments against isolated PostgreSQL > settles an organization-owned sale only into that organization's manager-controlled wallet
+PrismaClientKnownRequestError:
+Invalid `f.owner.cooperativeMember.findFirstOrThrow()` invocation in
+D:/Myfarm/tests/integration/payments-wallet.test.ts:168:160
+
+  165 const payment=await service(g).command({...base(),type:"PAY",orderId:order.targetId,collectionId:c.id,receiptHash:issued.receiptHash,expectedAmount:"20000",currency:"UGX"});await service(f).command({...base(),type:"SETTLE",paymentId:payment.operationId});
+  166 const view=await service(f).read({organizationId:sellerOrg});expect(view.wallets).toHaveLength(1);expect(view.wallets[0]).toMatchObject({available:"20000",pending:"0",reserved:"0"});
+  167 await expect(service(g).read({organizationId:sellerOrg})).rejects.toMatchObject({code:"FORBIDDEN"});await expect(service(g).command({...base(),type:"PAYOUT",walletId:view.wallets[0].id,amount:"1"})).rejects.toMatchObject({code:"FORBIDDEN"});
+→ 168 const membership=await f.owner.cooperativeMember.findFirstOrThrow(
+Database error. Code: `23514`. Message: `Invalid cooperative version`
+ ❯ vn.handleRequestError node_modules/@prisma/client/src/runtime/RequestHandler.ts:238:13
+ ❯ vn.handleAndLogRequestError node_modules/@prisma/client/src/runtime/RequestHandler.ts:184:12
+ ❯ vn.request node_modules/@prisma/client/src/runtime/RequestHandler.ts:153:12
+ ❯ a node_modules/@prisma/client/src/runtime/getPrismaClient.ts:1014:24
+ ❯ tests/integration/payments-wallet.test.ts:168:128
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
