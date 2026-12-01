@@ -26,7 +26,7 @@ GRANT UPDATE(applied) ON "PaymentCommand" TO myfarm_runtime;
 DROP POLICY IF EXISTS myfarm_server_create ON "PaymentWallet";
 CREATE POLICY myfarm_server_create ON "PaymentWallet" FOR INSERT TO myfarm_runtime WITH CHECK(EXISTS(SELECT 1 FROM "User" WHERE id="PaymentWallet"."createdBy" AND status='ACTIVE'));
 DROP POLICY IF EXISTS myfarm_server_create ON "PaymentOperation";
-CREATE POLICY myfarm_server_create ON "PaymentOperation" FOR INSERT TO myfarm_runtime WITH CHECK(myfarm_private.payment_wallet_owner("walletId","createdBy") OR (kind='PAYMENT' AND EXISTS(SELECT 1 FROM "CooperativeMember" m JOIN "User" u ON u.id=m."userId" AND u.status='ACTIVE' WHERE m."organizationId"="PaymentOperation"."payerOrganizationId" AND m."userId"="PaymentOperation"."createdBy" AND m.status='ACTIVE' AND m.role IN ('MANAGER','BUYER'))));
+CREATE POLICY myfarm_server_create ON "PaymentOperation" FOR INSERT TO myfarm_runtime WITH CHECK(myfarm_private.payment_wallet_owner("walletId","createdBy") OR (kind='PAYMENT' AND EXISTS(SELECT 1 FROM "CooperativeMember" m JOIN "User" u ON u.id=m."userId" AND u.status='ACTIVE' WHERE m."organizationId"="PaymentOperation"."payerOrganizationId" AND m."userId"="PaymentOperation"."createdBy" AND m.status='ACTIVE' AND (m.role='MANAGER' OR m.role='BUYER'))));
 DROP POLICY IF EXISTS myfarm_server_create ON "PaymentAttempt";
 CREATE POLICY myfarm_server_create ON "PaymentAttempt" FOR INSERT TO myfarm_runtime WITH CHECK(myfarm_private.payment_operation_actor("operationId","createdBy"));
 DROP POLICY IF EXISTS myfarm_server_create ON "PaymentCommand";
