@@ -1,13 +1,13 @@
 # Decision log
 
 <!-- MYFARM-STATUS-START -->
-- Documentation review: REVIEWED - Phase 18 approved scope, implementation, security, migration and final local acceptance evidence.
-- Implementation status: REFERENCE ONLY - Phase 18 software verified locally at 7/7; owner/hosted/release conditions remain.
+- Documentation review: REVIEWED - Phase 19 approved Q29 simulation scope, implementation, security, migration and final local acceptance evidence.
+- Implementation status: REFERENCE ONLY - Phase 19 software verified locally at 7/7 (synthetic partner only); owner/hosted/real-partner/release conditions remain.
 - Last reviewed: 2026-12-01 (Africa/Nairobi).
-- Related phase/task IDs: MYF-P18-T001 through T007; MYF-P18-R001/R002; D-P18-002/D-P18-003.
-- Verified completed work: 1638 unit/component, 525 integration, 13 final non-UTC, 104 anonymous and 282 signed-in desktop/mobile cases; normal/fixture builds, zero drift, 35 migration checksums and actual recovery pass.
-- Remaining work/blockers: P18-C1 through C4 and inherited release conditions; no commit/push, hosted rollout or Phase 19 authorization.
-- Evidence/report links: [Phase 18 closeout](reports/phase-18-closeout-2026-12-01.md); [document review](reports/phase-18-document-review-2026-12-01.md).
+- Related phase/task IDs: MYF-P19-T001 through T007; MYF-P19-R001/R002; D-P19-001/D-P19-002/D-P19-003.
+- Verified completed work: 1663 unit/component, 534 integration (Africa/Nairobi), 108 anonymous and 286 signed-in desktop/mobile cases; normal/fixture builds, zero drift, 36 migration checksums and actual partner/profile dump/restore pass.
+- Remaining work/blockers: P19-C1 through C4 (owner review/commit, hosted rollout, real partner/regulatory review, field acceptance), inherited P18 and earlier release conditions; no commit/push or Phase 20 authorization.
+- Evidence/report links: [Phase 19 closeout](reports/phase-19-closeout-2026-12-01.md); [verification](reports/evidence/phase19-closeout-2026-12-01/verification.json).
 <!-- MYFARM-STATUS-END -->
 
 Date: 2026-10-08, Africa/Nairobi. Human owner roles below are **unassigned**, not invented personnel. No field research has been verified. Phase1 local engineering/test evidence is in the current closeout. [ADRs](architecture/architecture-decisions.md) explain tradeoffs.
@@ -846,3 +846,21 @@ APPROVED, owner 2026-11-30: "complete T001 -T007", followed by "Approve the docu
 Engineering record, 2026-12-01: T001-T007 and both approved scoped ACs pass local verification under D-P18-002. 1638 unit/component, 525 integration, 13 final non-UTC, 104 anonymous and 282 signed-in desktop/mobile checks, normal/fixture builds, zero drift, 35 migration checksums and actual frozen-profile/consent dump/restore pass. Verdict **PASS WITH CONDITIONS - LOCAL VERIFICATION**; [closeout](reports/phase-18-closeout-2026-12-01.md) records P18-C1 through C4 and inherited owner/hosted/operational/release gates. This records engineering evidence, not new owner acceptance or policy approval. The additive migration/policy is synthetic local only; no commit, push, hosted rollout or Phase 19 authorization is inferred.
 
 The earlier cumulative mobile officer setup returned 503 in two runs. Subsequent full diagnostic and final clean-source acceptance runs each pass 282 checks; temporary diagnostics and the debugger were removed. No root cause or application fix is claimed. Stability review of that earlier behavior remains part of P18-C2 before hosted activation.
+
+## D-P19-001 - Phase 19 start; Q29 pending at start
+
+AUTHORIZED, owner 2026-12-01: "proceed to next phase" after the Phase 18 7/7 local software checkpoint. Start Phase 19, Financing and Insurance Integrations, and accept the Phase 18 checkpoint for sequencing only. Hosted CI, production readiness, real partner readiness, publication and the earlier unexplained officer 503s are not asserted. P18-C1 through C4 and inherited release conditions carry forward. No commit, push, hosted SQL or deployment is inferred. Q29 (partners, contracts, disclosures, savings, insurance, disputes, regulatory review) was not selected by starting the phase. See the [transition](reports/phase-18-19-transition-2026-12-01.md).
+
+## D-P19-002 - Q29 simulation defaults approved
+
+APPROVED, owner 2026-12-01: "Approve simulation defaults (Recommended)" in direct response to the combined Q29 question. The five defaults in the [transition](reports/phase-18-19-transition-2026-12-01.md) apply to local synthetic implementation only: (1) a conspicuously labeled synthetic partner and offers on isolated test data; MyFarm does not lend, underwrite, bind insurance, move funds or hold savings; (2) only input-financing and crop-insurance examples are available, other products visibly unavailable; (3) submission needs a separate exact owner confirmation of the named recipient, frozen Phase 18 snapshot, fields, purpose and current consent, rechecked on every disclosure, with revocation blocking future disclosure; (4) offers carry exact immutable terms, all fees and conditions, and a partner-supplied expiry; acceptance records simulated confirmation only; (5) atomic, deduplicated, retry-safe intent/receipts, partner calls outside transactions, visible unknown outcomes, preserved history and no automatic accounting/wallet/stock/coverage posting. Real partners, contracts, regulatory review, hosted activation and paid services remain unauthorized.
+
+Recorded 2026-12-01 (Claude) from the transition report, which captured both owner instructions but had not yet been copied into this log.
+
+## D-P19-003 - Local software verification checkpoint
+
+Engineering record, 2026-12-01: T001-T007 and both approved scoped ACs pass local verification under D-P19-002 with the synthetic partner only. 1663 unit/component, 534 integration (Africa/Nairobi), 108 anonymous and 286 signed-in desktop/mobile cases; normal/fixture builds, zero drift, 36 migration checksums and actual partner/profile dump/restore pass. Verdict **PASS WITH CONDITIONS - LOCAL VERIFICATION**; the [closeout](reports/phase-19-closeout-2026-12-01.md) records P19-C1 through C4, the defects fixed during verification and inherited conditions. The owner answered "No commit yet" for Phase 18/19 on 2026-12-01. This records engineering evidence, not owner acceptance, real partner readiness or Phase 20 authorization. The additive migration/policy is applied to the disposable local database only.
+
+## D-P19-004 - Local commits of Phase 18 and Phase 19
+
+AUTHORIZED, owner 2026-12-02: "commit phase 18 and 19 locally". Phase 18 is committed separately from Phase 19 (Phase 19 hunks in shared files excluded from the Phase 18 commit); the unrelated Phase 13 document edit stays uncommitted. No push, hosted CI, hosted SQL or deployment is requested. This is not owner acceptance of either phase or Phase 20 authorization.

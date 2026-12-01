@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Africa/Nairobi",
+  "baseCommit": "bcc7538f0ce294ed3fdc24e9f29c592d13605b36",
+  "scope": "uncommitted approved Phase 19 synthetic financing/insurance implementation (with uncommitted Phase 18); synthetic local data only",
+  "database": "disposable loopback container myfarm-p16-20261125, 127.0.0.1:55486, myfarm_phase01_test",
+  "checks": [
+    {"command": "npm run lint", "exitCode": 0, "log": "lint.log"},
+    {"command": "npm run typecheck", "exitCode": 0},
+    {"command": "npm run check:boundaries", "exitCode": 0},
+    {"command": "npm test (PowerShell)", "exitCode": 0, "tests": 1663, "files": 104, "log": "unit.log"},
+    {"command": "npx vitest run --project integration (TZ=Africa/Nairobi, MYFARM_TEST_CONTAINER set)", "exitCode": 0, "tests": 534, "files": 48, "log": "integration-full.log"},
+    {"command": "actual partner/profile pg_dump and pg_restore via integration suite (tests/support/phase19-recovery.mjs)", "exitCode": 0, "log": "recovery.log"},
+    {"command": "Prisma generate and Next build, signed-in fixture configuration", "exitCode": 0, "log": "build-fixture.log"},
+    {"command": "node node_modules/@playwright/test/cli.js test --config playwright.production.config.ts tests/browser/financing-ui.spec.ts", "exitCode": 0, "tests": 4, "log": "browser-focused.log"},
+    {"command": "node node_modules/@playwright/test/cli.js test --config playwright.production.config.ts", "exitCode": 0, "tests": 286, "log": "browser-full.log"},
+    {"command": "npm run build (normal configuration, built in place beside an owner dev server using .next/dev)", "exitCode": 0, "log": "build-normal.log"},
+    {"command": "node node_modules/@playwright/test/cli.js test (test:e2e equivalent, against normal build)", "exitCode": 0, "tests": 108, "log": "anonymous.log"},
+    {"command": "prisma migrate diff --from-config-datasource --to-schema prisma/schema.prisma --exit-code (local datasource)", "exitCode": 0, "log": "drift.log"},
+    {"command": "sha256 of every prisma/migrations/*/migration.sql vs _prisma_migrations.checksum", "exitCode": 0, "applied": 36, "mismatched": 0}
+  ],
+  "migrationCount": 36,
+  "fixedDuringVerification": [
+    "Lint: unused imports in tests/integration/financing-insurance.test.ts; missing recovery test added instead of deleting them",
+    "tests/unit/mvp-scope.test.ts: removed financing|insurance per D-P19-001/D-P19-002; loans/lending/credit and provider packages/secrets still forbidden",
+    "tests/support/phase19-recovery.mjs: RLS/grant comparison extended to partner tables",
+    "tests/browser/financing-ui.spec.ts: setup POSTs lacked same-origin Origin header (403 by correct CSRF guard)",
+    "tests/browser/financing-ui.spec.ts: accounting-record check made before/after so it does not depend on suite order"
+  ],
+  "initialFailures": [
+    {"result": "Git Bash: all Vitest files fail 'failed to find the current suite' (D:/ vs d:/ path case); PowerShell runs pass. Environmental."},
+    {"log": "browser-full-initial.log", "result": "282 passed, 4 Phase 19 journeys failed on order-dependent accounting count; fixed and full rerun passes 286."},
+    {"result": "Before the Origin-header fix the focused Phase 19 journeys failed 4/4 with 403 in setup."},
+    {"result": "Normal build first could not move .next held by an owner dev server; built in place instead. A first anonymous run that used the fixture build is not counted."}
+  ],
+  "notRun": ["hosted CI", "hosted SQL and deployment", "real financial partner or insurer", "real phones/field acceptance"],
+  "uxFollowUps": ["Application timestamps render as raw UTC ISO strings", "Status history is not shown in chronological order"]
+}

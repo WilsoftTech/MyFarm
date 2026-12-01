@@ -7,6 +7,7 @@ import { procurementTotal } from "@/modules/cooperatives/domain/operations";
 import { createCooperativeSchema, operationCommandSchema, relationshipCommandSchema } from "@/modules/cooperatives/contracts/cooperative";
 import { marketCommandSchema } from "@/modules/market-linkages/contracts/market";
 import { profileCommandSchema } from "@/modules/economic-profile/contracts/profile";
+import { partnerCommandSchema } from "@/modules/financing-insurance/contracts/partner";
 import { paymentCommandSchema } from "@/modules/payments-wallet/contracts/payment";
 export interface Field { name: string; label: string; type?: "text" | "date" | "checkbox" | "checkboxes" | "datetime-local"; options?: { value: string; label: string }[]; optional?: boolean; initial?: string }
 const messages: Record<string, string> = { FORBIDDEN: "Your access has changed. Reload to check your access. Your details are still here.", CONFLICT: "These details conflict with the current records. Reload and review before making a new request.", INVALID_INPUT: "Check quantities, dates and other details. Your details are still here.", RATE_LIMITED: "Too many attempts. Wait a minute, then retry the same review.", UNAUTHENTICATED: "Your session has ended. Sign in again, then retry." };
@@ -34,7 +35,7 @@ function ReviewedCommandForm({ actorId, title, endpoint, fixed = {}, fields = []
       try {
         const saved: unknown = JSON.parse(sessionStorage.getItem(recoveryKey) ?? "null");
         if (!saved || typeof saved !== "object" || !("review" in saved) || !("submitted" in saved)) return;
-        const parsed = endpoint === "/api/v1/economic-profile" ? profileCommandSchema.safeParse(saved.review) : endpoint === "/api/v1/payments" ? paymentCommandSchema.safeParse(saved.review) : endpoint === "/api/v1/market" ? marketCommandSchema.safeParse(saved.review) : endpoint === "/api/v1/cooperatives" ? createCooperativeSchema.safeParse(saved.review) : endpoint.endsWith("/relationships") ? relationshipCommandSchema.safeParse(saved.review) : operationCommandSchema.safeParse(saved.review);
+        const parsed = endpoint === "/api/v1/financing" ? partnerCommandSchema.safeParse(saved.review) : endpoint === "/api/v1/economic-profile" ? profileCommandSchema.safeParse(saved.review) : endpoint === "/api/v1/payments" ? paymentCommandSchema.safeParse(saved.review) : endpoint === "/api/v1/market" ? marketCommandSchema.safeParse(saved.review) : endpoint === "/api/v1/cooperatives" ? createCooperativeSchema.safeParse(saved.review) : endpoint.endsWith("/relationships") ? relationshipCommandSchema.safeParse(saved.review) : operationCommandSchema.safeParse(saved.review);
         if (parsed.success) { setReview(parsed.data); setUncertain(saved.submitted === true); setMessage("Recovered this tab’s exact review. Retry it to recover any saved result."); }
       } catch { /* A browser may deny session storage; saves check persistence before sending. */ }
     }
@@ -60,8 +61,8 @@ function ReviewedCommandForm({ actorId, title, endpoint, fixed = {}, fields = []
       catch { setMessage("Check the quantity and price. Eggs and birds must be whole numbers, and the total must be greater than zero."); return; }
     }
     let candidate: Record<string, CommandValue> = { ...values, requestId: crypto.randomUUID(), confirmed: true };
-    if (endpoint === "/api/v1/market" || endpoint === "/api/v1/payments" || endpoint === "/api/v1/economic-profile") {
-      const parsed = endpoint === "/api/v1/economic-profile" ? profileCommandSchema.safeParse(candidate) : endpoint === "/api/v1/payments" ? paymentCommandSchema.safeParse(candidate) : marketCommandSchema.safeParse(candidate);
+    if (endpoint === "/api/v1/market" || endpoint === "/api/v1/payments" || endpoint === "/api/v1/economic-profile" || endpoint === "/api/v1/financing") {
+      const parsed = endpoint === "/api/v1/financing" ? partnerCommandSchema.safeParse(candidate) : endpoint === "/api/v1/economic-profile" ? profileCommandSchema.safeParse(candidate) : endpoint === "/api/v1/payments" ? paymentCommandSchema.safeParse(candidate) : marketCommandSchema.safeParse(candidate);
       if (!parsed.success) { setMessage("Check the quantities, dates and other details before reviewing."); return; }
       // Use the same validated key order before the first send and after recovery.
       candidate = parsed.data;

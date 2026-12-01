@@ -11,7 +11,9 @@ import { join } from "node:path";
 // and secrets stay forbidden until the owner chooses a provider (D-P11-002: a fake explains answers until then).
 // Phase 12 test adapters and text fallback authorized on 2026-11-18 (D-P12-001); provider packages remain forbidden.
 // Phase 16 commercial market authorized by D-P16-003; provider execution remains forbidden.
-const later = /^(marketplace|wallets?|mobile-money|momo|mpesa|loans?|lending|credit|financing|insurance|billing|subscriptions?|checkout)$/i;
+// Phase 19 synthetic financing/insurance partner simulation authorized by D-P19-001/D-P19-002; MyFarm itself still
+// does not lend, so loans/lending/credit and real partner packages/secrets remain forbidden.
+const later = /^(marketplace|wallets?|mobile-money|momo|mpesa|loans?|lending|credit|billing|subscriptions?|checkout)$/i;
 const laterPackages = /^(openai|@anthropic-ai\/.+|@google\/(generative-ai|genai)|langchain|@langchain\/.+|ai|@ai-sdk\/.+|stripe|@stripe\/.+|paystack.*|flutterwave.*|@flutterwave\/.+|mtn-momo.*|africastalking|twilio)$/;
 const laterSecrets = /process\.env\.(OPENAI|ANTHROPIC|GEMINI|STRIPE|PAYSTACK|FLUTTERWAVE|MOMO|MPESA|TWILIO|AFRICASTALKING)\w*/;
 

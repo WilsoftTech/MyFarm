@@ -17,6 +17,7 @@ throw new FoundationError("UNAVAILABLE");
 return <section><div className="flex flex-wrap items-start justify-between gap-5"><div><p className="text-sm text-primary">Your workspace</p><h1 className="mt-2 text-3xl font-bold">Welcome to MyFarm</h1></div><SignOutForm /><OfflineSetup /></div>
 <p className="mt-6 leading-7">Your account is verified. Choose an available workspace below.</p>
 <Link href="/market" className="mt-5 inline-block min-h-12 rounded-xl border px-5 py-3 underline">Produce market</Link>
+<Link href="/financing" className="mt-5 inline-block min-h-12 rounded-xl border px-5 py-3 underline">Financing and insurance examples</Link>
 <Link href="/profiles" className="mt-5 inline-block min-h-12 rounded-xl border px-5 py-3 underline">Farm Economic Profiles</Link>
 <Link href="/payments" className="mt-5 inline-block min-h-12 rounded-xl border px-5 py-3 underline">Payment and wallet simulation</Link>
 <Link href="/cooperatives" className="mt-5 inline-block min-h-12 rounded-xl border px-5 py-3 underline">My cooperatives and agribusinesses</Link>

@@ -1,13 +1,13 @@
 COMPLETED, hosted CI verified, owner accepted 2026-11-09; AC004 PASS locally; Phase 0 gate rests on owner acceptance, not farmer evidence ([audit](reports/phase-08-closeout-2026-11-08.md)) |COMPLETED, hosted CI verified, owner accepted 2026-11-09; AC003 PASS locally ([audit](reports/phase-08-closeout-2026-11-08.md)) |COMPLETED, hosted CI verified, owner accepted 2026-11-09; AC002 PASS locally ([audit](reports/phase-08-closeout-2026-11-08.md)) |COMPLETED, hosted CI verified, owner accepted 2026-11-09; AC001 PASS locally ([audit](reports/phase-08-closeout-2026-11-08.md)) |# Requirements traceability
 
 <!-- MYFARM-STATUS-START -->
-- Documentation review: REVIEWED - Phase 18 approved scope, implementation, security, migration and final local acceptance evidence.
-- Implementation status: REFERENCE ONLY - Phase 18 software verified locally at 7/7; owner/hosted/release conditions remain.
+- Documentation review: REVIEWED - Phase 19 approved Q29 simulation scope, implementation, security, migration and final local acceptance evidence.
+- Implementation status: REFERENCE ONLY - Phase 19 software verified locally at 7/7 (synthetic partner only); owner/hosted/real-partner/release conditions remain.
 - Last reviewed: 2026-12-01 (Africa/Nairobi).
-- Related phase/task IDs: MYF-P18-T001 through T007; MYF-P18-R001/R002; D-P18-002/D-P18-003.
-- Verified completed work: 1638 unit/component, 525 integration, 13 final non-UTC, 104 anonymous and 282 signed-in desktop/mobile cases; normal/fixture builds, zero drift, 35 migration checksums and actual recovery pass.
-- Remaining work/blockers: P18-C1 through C4 and inherited release conditions; no commit/push, hosted rollout or Phase 19 authorization.
-- Evidence/report links: [Phase 18 closeout](reports/phase-18-closeout-2026-12-01.md); [document review](reports/phase-18-document-review-2026-12-01.md).
+- Related phase/task IDs: MYF-P19-T001 through T007; MYF-P19-R001/R002; D-P19-001/D-P19-002/D-P19-003.
+- Verified completed work: 1663 unit/component, 534 integration (Africa/Nairobi), 108 anonymous and 286 signed-in desktop/mobile cases; normal/fixture builds, zero drift, 36 migration checksums and actual partner/profile dump/restore pass.
+- Remaining work/blockers: P19-C1 through C4 (owner review/commit, hosted rollout, real partner/regulatory review, field acceptance), inherited P18 and earlier release conditions; no commit/push or Phase 20 authorization.
+- Evidence/report links: [Phase 19 closeout](reports/phase-19-closeout-2026-12-01.md); [verification](reports/evidence/phase19-closeout-2026-12-01/verification.json).
 <!-- MYFARM-STATUS-END -->
 
 Status date: 2026-10-08. Grouped explicit capabilities map to unique requirements/tasks/acceptance tests below. Phase0 is COMPLETED100% by owner acceptance, without empirical research verification. Phase1 is BLOCKED30.77% (4/13 verified tasks); Phases2–24 remain NOT STARTED0%. Proposed safeguards/schema are identified in phase F and [decisions](DECISION-LOG.md). Paragraph locators refer to [complete normalized source](reports/source-extract.md), not guessed page numbers.
@@ -172,8 +172,8 @@ Status date: 2026-10-08. Grouped explicit capabilities map to unique requirement
 
 | ID | Source | Requirement | Phase/task | Acceptance | Test expectation | Status |
 |---|---|---|---|---|---|---|
-| MYF-P19-R001 | P0866–P0876 | Farmer→MyFarm→partner→offer→farmer accepts; MyFarm initially not lender. | [Phase 19](phases/phase-19-financing-insurance.md) / MYF-P19-T001, MYF-P19-T002, MYF-P19-T003 | MYF-P19-AC001: Submission shares only consented fields; acceptance binds exact terms/actor. | Unauthorized disclosure, expired offer, duplicate submit/accept and outage. | NOT STARTED |
-| MYF-P19-R002 | P0877–P0884 | Possible input/equipment financing, seasonal loan, crop/livestock insurance, savings. | [Phase 19](phases/phase-19-financing-insurance.md) / MYF-P19-T004, MYF-P19-T005, MYF-P19-T006 | MYF-P19-AC002: Only partner-supported reviewed products advertised; unavailable products not promised. | Capability flags, missing disclosure, unsupported product and event replay. | NOT STARTED |
+| MYF-P19-R001 | P0866–P0876 | Farmer→MyFarm→partner→offer→farmer accepts; MyFarm initially not lender. | [Phase 19](phases/phase-19-financing-insurance.md) / MYF-P19-T001, MYF-P19-T002, MYF-P19-T003 | MYF-P19-AC001: Submission shares only consented fields; acceptance binds exact terms/actor. | Unauthorized disclosure, expired offer, duplicate submit/accept and outage. | VERIFIED LOCALLY - synthetic partner ([closeout](reports/phase-19-closeout-2026-12-01.md)) |
+| MYF-P19-R002 | P0877–P0884 | Possible input/equipment financing, seasonal loan, crop/livestock insurance, savings. | [Phase 19](phases/phase-19-financing-insurance.md) / MYF-P19-T004, MYF-P19-T005, MYF-P19-T006 | MYF-P19-AC002: Only partner-supported reviewed products advertised; unavailable products not promised. | Capability flags, missing disclosure, unsupported product and event replay. | VERIFIED LOCALLY - synthetic partner ([closeout](reports/phase-19-closeout-2026-12-01.md)) |
 
 ## Phase 20 Image Based Crop Intelligence
 

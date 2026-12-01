@@ -9,7 +9,7 @@ export interface ExportColumn { header: string; sql: string; kind?: ExportColumn
 export interface ExportFile {
   file: string; table: string;
   /** How rows are found: by farm, by the farm's own id, or by farm and the person exporting (rows private to them). */
-  scope: "farm" | "self" | "mine" | "market-order" | "market-collection" | "wallet" | "wallet-event" | "wallet-command" | "economic-profile";
+  scope: "farm" | "self" | "mine" | "market-order" | "market-collection" | "wallet" | "wallet-event" | "wallet-command" | "economic-profile" | "partner";
   /** A fixed extra condition written in code, never from a request. */
   only?: string;
   description: string; columns: readonly ExportColumn[];
@@ -22,6 +22,11 @@ const created = time("createdAt");
 // Frozen farmer facts are exportable; internal version/checkpoint/hash keys remain private.
 const profileSourceExport = `jsonb_build_object('farmName',source->'farmName','asOfDay',source->'asOfDay',${["records","seasons","cycles","harvests","operations","production"].map(key => "'"+key+"',COALESCE((SELECT jsonb_agg(v-'version') FROM jsonb_array_elements(source->'"+key+"') v),'[]'::jsonb)").join(",")})`;
 export const EXPORT_FILES: readonly ExportFile[] = Object.freeze([
+  {file:"synthetic-partner-applications.csv",table:"PartnerApplication",scope:"partner",description:"Your simulation applications and selected disclosure only; no real lending or cover",columns:[col("applicationId","id"),col("snapshotId"),col("consentId"),col("product"),col("status"),col("purpose"),col("selectedProfile","disclosure"),col("attemptCount"),time("lastAttemptAt"),created]},
+  {file:"synthetic-partner-offers.csv",table:"PartnerOffer",scope:"partner",description:"Immutable complete synthetic terms and provider expiry",columns:[col("offerId","id"),col("applicationId"),col("termsVersion"),col("terms"),time("expiresAt"),created]},
+  {file:"synthetic-partner-acceptances.csv",table:"PartnerOfferAcceptance",scope:"partner",description:"Your immutable synthetic confirmations; no real contracts",columns:[col("acceptanceId","id"),col("applicationId"),col("offerId"),created]},
+  {file:"synthetic-partner-status.csv",table:"PartnerStatusEvent",scope:"partner",description:"Your simulation status and private local notes; internal payloads omitted",columns:[col("eventId","id"),col("applicationId"),col("kind"),{header:"privateNote",sql:"COALESCE(payload->>'note',payload->>'reason')"},created]},
+  {file:"synthetic-partner-commands.csv",table:"PartnerCommand",scope:"mine",description:"Your simulation command receipts, without payloads or request identifiers",columns:[col("commandId","id"),col("applicationId"),col("kind"),created]},
   {file:"economic-profile-snapshots.csv",table:"EconomicProfileSnapshot",scope:"economic-profile",description:"Your frozen profile and recorded evidence; harvest quantities are kg; internal versions and user identities omitted",columns:[col("snapshotId","id"),time("asOf"),col("formulaVersion"),col("profile","body"),{header:"recordedSource",sql:profileSourceExport},created]},
   {file:"economic-profile-consents.csv",table:"EconomicProfileConsent",scope:"economic-profile",description:"Your named-recipient consent and revocation history; account identifiers omitted",columns:[col("consentId","id"),col("snapshotId"),col("recipientLabel"),col("purpose"),col("fields"),time("expiresAt"),time("revokedAt"),created]},
   {file:"economic-profile-commands.csv",table:"EconomicProfileCommand",scope:"mine",description:"Your profile command receipts; payloads and request identifiers omitted",columns:[col("commandId","id"),col("kind"),col("snapshotId"),col("consentId"),created]},

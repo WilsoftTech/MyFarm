@@ -1,0 +1,27 @@
+
+Running 4 tests using 1 worker
+
+  ok 1 [desktop] › tests\browser\financing-ui.spec.ts:13:59 › INPUT_FINANCING: separate disclosure, uncertain retry, full terms, exact acceptance and revoked access (4.7s)
+  ok 2 [desktop] › tests\browser\financing-ui.spec.ts:13:59 › CROP_INSURANCE: separate disclosure, uncertain retry, full terms, exact acceptance and revoked access (3.1s)
+  ok 3 [mobile] › tests\browser\financing-ui.spec.ts:13:59 › INPUT_FINANCING: separate disclosure, uncertain retry, full terms, exact acceptance and revoked access (4.2s)
+  ok 4 [mobile] › tests\browser\financing-ui.spec.ts:13:59 › CROP_INSURANCE: separate disclosure, uncertain retry, full terms, exact acceptance and revoked access (3.7s)
+
+  4 passed (23.4s)
+[WebServer] (node:16744) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:15620) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+(node:13464) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] {"event":"request_failed","requestId":"b8073adc-48fc-4a8e-b406-5de1a0da73d9","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"bf9dad35-9ff5-4f7d-9a59-f995352b761f","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"ed89df2f-de3c-4c33-a9a5-87664ea2e936","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"0a4d8703-21bc-4403-b48b-fa991df75a33","code":"FORBIDDEN"}
+(node:19892) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] {"event":"request_failed","requestId":"eb8a55df-e4cd-417a-87b3-72372995c78e","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"6d10d195-b48d-4c27-9ffd-4cce3ea7542a","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"a088b639-2ad8-4e93-9829-e86fbe7a26c7","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"d7e1cc7c-f24d-4546-8c20-ab7a08b64d5a","code":"FORBIDDEN"}
+
+EXIT 0
