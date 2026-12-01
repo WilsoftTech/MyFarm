@@ -55,6 +55,7 @@ export default async function setup() {
       await cleanup.query("BEGIN");
       // Market children reference farm inventory; remove only this fixture's trade graph first.
       const marketUsers=Object.values(users);
+      for(const table of ["EconomicProfileCommand","EconomicProfileConsent","EconomicProfileSnapshot"])await cleanup.query('DELETE FROM "'+table+'" WHERE "tenantId"=ANY($1::uuid[])',[Object.values(tenants)]);
       const paymentWallets=(await cleanup.query('SELECT id FROM "PaymentWallet" WHERE "createdBy"=ANY($1::uuid[])',[marketUsers])).rows.map(row=>row.id);
       await cleanup.query('DELETE FROM "WalletEntry" WHERE "walletId"=ANY($1::uuid[])',[paymentWallets]);
       await cleanup.query('DELETE FROM "WalletJournal" WHERE "walletId"=ANY($1::uuid[]) AND "reversalOfId" IS NOT NULL',[paymentWallets]);

@@ -1,0 +1,1 @@
+PASS actual profile dump/restore: source facts, body hashes, consent fields, commands, migration checksums and read grants preserved; immutable snapshot and revocation enforced {"EconomicProfileSnapshot":1,"EconomicProfileConsent":4,"EconomicProfileCommand":6}

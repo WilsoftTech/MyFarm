@@ -1,13 +1,13 @@
 # Decision log
 
 <!-- MYFARM-STATUS-START -->
-- Documentation review: REVIEWED - approved Phase 17 simulation, source boundaries, implementation, audit and final observed evidence.
-- Implementation status: REFERENCE ONLY - Phase 17 software tasks locally verified; historical implementation statuses retained below.
-- Last reviewed: 2026-11-30 (Africa/Nairobi).
-- Related phase/task IDs: MYF-P17-T001 through T007; MYF-P17-AC001/AC002; D-P17-002/D-P17-003.
-- Verified completed work: Approved simulation and immutable source journals; 1599 unit/component, 515 integration, 100 anonymous and 280 signed-in desktop/mobile checks pass; builds, recovery and drift pass.
-- Remaining work/blockers: P17-C1 through C4; owner acceptance, hosted CI/rollout, real-provider/legal and inherited release gates remain separate.
-- Evidence/report links: [Phase 17 closeout](reports/phase-17-closeout-2026-11-29.md); [document review](reports/phase-17-document-review-2026-11-29.md).
+- Documentation review: REVIEWED - Phase 18 approved scope, implementation, security, migration and final local acceptance evidence.
+- Implementation status: REFERENCE ONLY - Phase 18 software verified locally at 7/7; owner/hosted/release conditions remain.
+- Last reviewed: 2026-12-01 (Africa/Nairobi).
+- Related phase/task IDs: MYF-P18-T001 through T007; MYF-P18-R001/R002; D-P18-002/D-P18-003.
+- Verified completed work: 1638 unit/component, 525 integration, 13 final non-UTC, 104 anonymous and 282 signed-in desktop/mobile cases; normal/fixture builds, zero drift, 35 migration checksums and actual recovery pass.
+- Remaining work/blockers: P18-C1 through C4 and inherited release conditions; no commit/push, hosted rollout or Phase 19 authorization.
+- Evidence/report links: [Phase 18 closeout](reports/phase-18-closeout-2026-12-01.md); [document review](reports/phase-18-document-review-2026-12-01.md).
 <!-- MYFARM-STATUS-END -->
 
 Date: 2026-10-08, Africa/Nairobi. Human owner roles below are **unassigned**, not invented personnel. No field research has been verified. Phase1 local engineering/test evidence is in the current closeout. [ADRs](architecture/architecture-decisions.md) explain tradeoffs.
@@ -832,3 +832,17 @@ APPROVED, owner 2026-11-29: "approved" in direct response to the combined Q26/Q2
 ## D-P17-004 - Local software verification and conditional closeout
 
 Engineering record, 2026-11-30: all seven Phase 17 tasks and both scoped acceptance criteria pass in D-P17-003's approved simulation. Final isolated checks: 1599 unit/component, 515 integration, 100 anonymous, 280 signed-in desktop/mobile, normal/fixture builds, zero drift, all 34 applied migration checksums, and actual active-reservation dump/restore. Verdict **PASS WITH CONDITIONS - LOCAL VERIFICATION**; P17-C1 through C4 retain owner/hosted/real-provider/legal and inherited release gates. Corrected fixture/concurrency failures and isolated reruns are distinguished in the [closeout](reports/phase-17-closeout-2026-11-29.md). D-P17-002 authorizes the completed commit; no push, hosted SQL, real funds or later-phase advancement is inferred.
+
+## D-P18-001 - Phase 18 start; Q28 remains pending
+
+AUTHORIZED, owner 2026-11-30: "proceed with next milestone" following the Phase 17 simulation implementation commit bcc7538. Start Phase 18, Farm Economic Profile, from the roadmap's next milestone. The instruction accepts Phase 17's local conditional checkpoint for sequencing; its publication/hosted/live-provider/legal and inherited conditions remain. Q28's window/coverage/verified years/repayment/sharing-expiry choices are not inferred. A concrete owner-only, three-completed-years plus current-year, unknown-history, exact-metrics and named-recipient field/purpose consent proposal is pending in the [transition](reports/phase-17-18-transition-2026-11-30.md). Pure provenance/recorded-coverage preparation is implemented and checked; T001 remains partial, 0/7 tasks complete. No profile calculation, snapshot, consent, recipient disclosure, migration, new commit/push or Phase 19 work is authorized by silence.
+
+## D-P18-002 - Complete all seven tasks; Q28 defaults approved
+
+APPROVED, owner 2026-11-30: "complete T001 -T007", followed by "Approve the documented defaults" in direct response to the combined Q28 question. Implement the owner-only Farm Economic Profile using three completed calendar years plus current-year recorded figures, existing exact formulas, explicitly unknown operating years/repayment/incomplete history, and no simulated-wallet evidence. Immutable reproducible snapshots may be shared only by separate owner confirmation with a named signed-in recipient, selected field groups and purpose, expiry within 30 days and revocation blocking future access. The proposal in the Phase 17-18 transition is approved for this scope. Real financial partners, underwriting and Phase 19 remain deferred. No new commit/push or hosted rollout is requested. Existing record/audit retention, privacy and inherited release conditions remain.
+
+## D-P18-003 - Local software verification checkpoint
+
+Engineering record, 2026-12-01: T001-T007 and both approved scoped ACs pass local verification under D-P18-002. 1638 unit/component, 525 integration, 13 final non-UTC, 104 anonymous and 282 signed-in desktop/mobile checks, normal/fixture builds, zero drift, 35 migration checksums and actual frozen-profile/consent dump/restore pass. Verdict **PASS WITH CONDITIONS - LOCAL VERIFICATION**; [closeout](reports/phase-18-closeout-2026-12-01.md) records P18-C1 through C4 and inherited owner/hosted/operational/release gates. This records engineering evidence, not new owner acceptance or policy approval. The additive migration/policy is synthetic local only; no commit, push, hosted rollout or Phase 19 authorization is inferred.
+
+The earlier cumulative mobile officer setup returned 503 in two runs. Subsequent full diagnostic and final clean-source acceptance runs each pass 282 checks; temporary diagnostics and the debugger were removed. No root cause or application fix is claimed. Stability review of that earlier behavior remains part of P18-C2 before hosted activation.

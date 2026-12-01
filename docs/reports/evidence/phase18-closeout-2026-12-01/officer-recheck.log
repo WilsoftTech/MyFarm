@@ -1,0 +1,53 @@
+[WebServer] (node:7204) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:3228) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 20 tests using 1 worker
+
+(node:3184) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] {"event":"request_failed","requestId":"1d0b09e6-69ad-4421-8a63-865c16e0e5b7","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"c05a9e26-2c42-4285-b3a7-d041e600200c","code":"FORBIDDEN"}
+  ok  1 [desktop] › tests\browser\officer-dashboard-ui.spec.ts:25:1 › owner consent grants one farm, dashboard shows actual counts, revocation removes it (3.3s)
+[WebServer] {"event":"request_failed","requestId":"2deafb67-e5b0-4069-bffe-cb9fe841e6f0","code":"FORBIDDEN"}
+  ok  2 [desktop] › tests\browser\officer-dashboard-ui.spec.ts:51:1 › unassigned dashboard exposes no farmer directory and guessed owner pages deny (1.1s)
+  ok  3 [desktop] › tests\browser\officer-dashboard-ui.spec.ts:59:1 › offline consent is disabled and typed details survive reconnect (788ms)
+  ok  4 [desktop] › tests\browser\officer-work-ui.spec.ts:29:1 › officer prepares a draft; only the named farmer reviews and accepts the exact details (4.5s)
+[WebServer] {"event":"request_failed","requestId":"43be6150-8644-438f-b76c-63aee5f27cbf","code":"FORBIDDEN"}
+  ok  5 [desktop] › tests\browser\officer-work-ui.spec.ts:53:1 › offline visit and photo survive reload, sync once, and revoked work stays recoverable (5.5s)
+(node:18972) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] {"event":"request_failed","requestId":"ef242865-8f51-46cd-82f1-f4e36caff3fb","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"1bdda9c6-722f-430e-95b1-bec3828de8b5","code":"FORBIDDEN"}
+  ok  6 [desktop] › tests\browser\officer-dashboard-ui.spec.ts:25:1 › owner consent grants one farm, dashboard shows actual counts, revocation removes it (2.7s)
+[WebServer] {"event":"request_failed","requestId":"08f425d6-c55f-4090-ae5d-f7825d97085f","code":"FORBIDDEN"}
+  ok  7 [desktop] › tests\browser\officer-dashboard-ui.spec.ts:51:1 › unassigned dashboard exposes no farmer directory and guessed owner pages deny (851ms)
+  ok  8 [desktop] › tests\browser\officer-dashboard-ui.spec.ts:59:1 › offline consent is disabled and typed details survive reconnect (432ms)
+  ok  9 [desktop] › tests\browser\officer-work-ui.spec.ts:29:1 › officer prepares a draft; only the named farmer reviews and accepts the exact details (4.4s)
+[WebServer] {"event":"request_failed","requestId":"e07e92db-f3cf-4516-91a6-f9ab865bae57","code":"FORBIDDEN"}
+  ok 10 [desktop] › tests\browser\officer-work-ui.spec.ts:53:1 › offline visit and photo survive reload, sync once, and revoked work stays recoverable (5.0s)
+(node:2148) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] {"event":"request_failed","requestId":"98de2819-22bd-4dbf-9c3c-a4e3bccc0d48","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"12fce0e3-6a1a-4b35-b629-830365c6ab60","code":"FORBIDDEN"}
+  ok 11 [mobile] › tests\browser\officer-dashboard-ui.spec.ts:25:1 › owner consent grants one farm, dashboard shows actual counts, revocation removes it (2.7s)
+[WebServer] {"event":"request_failed","requestId":"187de5e4-67f1-4ca4-bf99-b029a5ea4a40","code":"FORBIDDEN"}
+  ok 12 [mobile] › tests\browser\officer-dashboard-ui.spec.ts:51:1 › unassigned dashboard exposes no farmer directory and guessed owner pages deny (1.0s)
+  ok 13 [mobile] › tests\browser\officer-dashboard-ui.spec.ts:59:1 › offline consent is disabled and typed details survive reconnect (699ms)
+  ok 14 [mobile] › tests\browser\officer-work-ui.spec.ts:29:1 › officer prepares a draft; only the named farmer reviews and accepts the exact details (4.2s)
+[WebServer] {"event":"request_failed","requestId":"3ef9f814-16e1-4c85-bbe5-206119b9f5ac","code":"FORBIDDEN"}
+  ok 15 [mobile] › tests\browser\officer-work-ui.spec.ts:53:1 › offline visit and photo survive reload, sync once, and revoked work stays recoverable (4.5s)
+(node:9812) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] {"event":"request_failed","requestId":"09485f57-1df2-4596-a671-76af0e909612","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"338a316f-7854-4416-8be6-d7f6a317637b","code":"FORBIDDEN"}
+  ok 16 [mobile] › tests\browser\officer-dashboard-ui.spec.ts:25:1 › owner consent grants one farm, dashboard shows actual counts, revocation removes it (2.3s)
+[WebServer] {"event":"request_failed","requestId":"2193af1a-de9e-4cf9-955a-a688375f8752","code":"FORBIDDEN"}
+  ok 17 [mobile] › tests\browser\officer-dashboard-ui.spec.ts:51:1 › unassigned dashboard exposes no farmer directory and guessed owner pages deny (855ms)
+  ok 18 [mobile] › tests\browser\officer-dashboard-ui.spec.ts:59:1 › offline consent is disabled and typed details survive reconnect (420ms)
+  ok 19 [mobile] › tests\browser\officer-work-ui.spec.ts:29:1 › officer prepares a draft; only the named farmer reviews and accepts the exact details (3.9s)
+[WebServer] {"event":"request_failed","requestId":"d7f48db6-89e3-4d76-b48f-3e2c3b69af38","code":"FORBIDDEN"}
+  ok 20 [mobile] › tests\browser\officer-work-ui.spec.ts:53:1 › offline visit and photo survive reload, sync once, and revoked work stays recoverable (5.1s)
+
+  20 passed (1.1m)

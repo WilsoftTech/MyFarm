@@ -1,0 +1,19 @@
+[WebServer] (node:2840) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:8104) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 2 tests using 1 worker
+
+(node:12504) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] {"event":"request_failed","requestId":"4c4e1ecf-6c87-4756-928a-2db7aac4ea8b","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"ad4752df-1768-4ffd-8638-c58a06ec7681","code":"FORBIDDEN"}
+  ok 1 [desktop] › tests\browser\economic-profile-ui.spec.ts:13:1 › private reproducible profile, exact selected sharing, dropped response recovery and revocation (5.4s)
+(node:3168) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] {"event":"request_failed","requestId":"1835562d-3465-494e-8689-c8db9d93373e","code":"FORBIDDEN"}
+[WebServer] {"event":"request_failed","requestId":"adc9b020-adc6-443f-8ec4-fcbeccb2730e","code":"FORBIDDEN"}
+  ok 2 [mobile] › tests\browser\economic-profile-ui.spec.ts:13:1 › private reproducible profile, exact selected sharing, dropped response recovery and revocation (4.3s)
+
+  2 passed (17.9s)

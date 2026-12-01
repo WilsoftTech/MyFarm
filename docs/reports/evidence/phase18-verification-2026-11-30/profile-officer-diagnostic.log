@@ -1,0 +1,49 @@
+[WebServer] (node:3496) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:2924) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 12 tests using 1 worker
+
+(node:2268) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] P18_LOCAL_DIAGNOSTIC { name: 'FoundationError', code: 'FORBIDDEN' }
+[WebServer] {"event":"request_failed","requestId":"7c6de45e-7ccf-4867-b2fe-907962eca5e7","code":"FORBIDDEN"}
+[WebServer] P18_LOCAL_DIAGNOSTIC { name: 'FoundationError', code: 'FORBIDDEN' }
+[WebServer] {"event":"request_failed","requestId":"15b16ca2-a7a1-427b-b0cb-fa4295d2ae16","code":"FORBIDDEN"}
+  ok  1 [desktop] › tests\browser\economic-profile-ui.spec.ts:13:1 › private reproducible profile, exact selected sharing, dropped response recovery and revocation (4.4s)
+[WebServer] P18_LOCAL_DIAGNOSTIC { name: 'FoundationError', code: 'FORBIDDEN' }
+[WebServer] {"event":"request_failed","requestId":"44505586-5a39-4486-8125-abea0d363331","code":"FORBIDDEN"}
+[WebServer] P18_LOCAL_DIAGNOSTIC { name: 'FoundationError', code: 'FORBIDDEN' }
+[WebServer] {"event":"request_failed","requestId":"24ea410c-a9d1-491d-aa2c-e30adf2c1991","code":"FORBIDDEN"}
+  ok  2 [desktop] › tests\browser\officer-dashboard-ui.spec.ts:25:1 › owner consent grants one farm, dashboard shows actual counts, revocation removes it (2.9s)
+[WebServer] P18_LOCAL_DIAGNOSTIC { name: 'FoundationError', code: 'FORBIDDEN' }
+[WebServer] {"event":"request_failed","requestId":"b210b1af-92e0-485e-b135-d7063fb12ec9","code":"FORBIDDEN"}
+  ok  3 [desktop] › tests\browser\officer-dashboard-ui.spec.ts:51:1 › unassigned dashboard exposes no farmer directory and guessed owner pages deny (879ms)
+  ok  4 [desktop] › tests\browser\officer-dashboard-ui.spec.ts:59:1 › offline consent is disabled and typed details survive reconnect (424ms)
+  ok  5 [desktop] › tests\browser\officer-work-ui.spec.ts:29:1 › officer prepares a draft; only the named farmer reviews and accepts the exact details (4.1s)
+[WebServer] P18_LOCAL_DIAGNOSTIC { name: 'FoundationError', code: 'FORBIDDEN' }
+[WebServer] {"event":"request_failed","requestId":"e26b9597-ea07-4eb9-bae6-6c240b7877f9","code":"FORBIDDEN"}
+  ok  6 [desktop] › tests\browser\officer-work-ui.spec.ts:53:1 › offline visit and photo survive reload, sync once, and revoked work stays recoverable (4.9s)
+(node:19096) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] P18_LOCAL_DIAGNOSTIC { name: 'FoundationError', code: 'FORBIDDEN' }
+[WebServer] {"event":"request_failed","requestId":"80abb863-b6d7-450d-bb0c-68213fec1699","code":"FORBIDDEN"}
+[WebServer] P18_LOCAL_DIAGNOSTIC { name: 'FoundationError', code: 'FORBIDDEN' }
+[WebServer] {"event":"request_failed","requestId":"9c06fc09-9e77-48a4-a168-29ee77c1ffb0","code":"FORBIDDEN"}
+  ok  7 [mobile] › tests\browser\economic-profile-ui.spec.ts:13:1 › private reproducible profile, exact selected sharing, dropped response recovery and revocation (4.0s)
+[WebServer] P18_LOCAL_DIAGNOSTIC { name: 'FoundationError', code: 'FORBIDDEN' }
+[WebServer] {"event":"request_failed","requestId":"74764664-1cdb-49c6-965d-f3a94f187c14","code":"FORBIDDEN"}
+[WebServer] P18_LOCAL_DIAGNOSTIC { name: 'FoundationError', code: 'FORBIDDEN' }
+[WebServer] {"event":"request_failed","requestId":"b7b0362b-ff81-4269-a954-892f5377b993","code":"FORBIDDEN"}
+  ok  8 [mobile] › tests\browser\officer-dashboard-ui.spec.ts:25:1 › owner consent grants one farm, dashboard shows actual counts, revocation removes it (2.4s)
+[WebServer] P18_LOCAL_DIAGNOSTIC { name: 'FoundationError', code: 'FORBIDDEN' }
+[WebServer] {"event":"request_failed","requestId":"d6418de1-4158-498c-94bf-9a7f9dfe5e90","code":"FORBIDDEN"}
+  ok  9 [mobile] › tests\browser\officer-dashboard-ui.spec.ts:51:1 › unassigned dashboard exposes no farmer directory and guessed owner pages deny (994ms)
+  ok 10 [mobile] › tests\browser\officer-dashboard-ui.spec.ts:59:1 › offline consent is disabled and typed details survive reconnect (723ms)
+  ok 11 [mobile] › tests\browser\officer-work-ui.spec.ts:29:1 › officer prepares a draft; only the named farmer reviews and accepts the exact details (4.7s)
+[WebServer] P18_LOCAL_DIAGNOSTIC { name: 'FoundationError', code: 'FORBIDDEN' }
+[WebServer] {"event":"request_failed","requestId":"de2fba71-0952-4f56-b111-fe454de22ba5","code":"FORBIDDEN"}
+  ok 12 [mobile] › tests\browser\officer-work-ui.spec.ts:53:1 › offline visit and photo survive reload, sync once, and revoked work stays recoverable (4.9s)
+
+  12 passed (42.8s)

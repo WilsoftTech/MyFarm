@@ -62,6 +62,10 @@ enum PoultryPurpose {
   BREEDING
 }
 model User {
+  economicSnapshots EconomicProfileSnapshot[]
+  grantedEconomicConsents EconomicProfileConsent[] @relation("ProfileOwner")
+  receivedEconomicConsents EconomicProfileConsent[] @relation("ProfileRecipient")
+  economicCommands EconomicProfileCommand[]
   paymentWallets PaymentWallet[]
   paymentOperations PaymentOperation[]
   paymentCommands PaymentCommand[]
@@ -184,6 +188,9 @@ model FarmerProfile {
   farmer Farmer @relation(fields: [farmerId], references: [id], onDelete: Restrict)
 }
 model Farm {
+  economicSnapshots EconomicProfileSnapshot[]
+  economicConsents EconomicProfileConsent[]
+  economicCommands EconomicProfileCommand[]
   paymentWallets PaymentWallet[]
   id String @id @db.Uuid
   tenantId String @db.Uuid
@@ -1839,3 +1846,72 @@ model WalletEntry {
   @@unique([journalId,account])
   @@index([walletId,id])
 }
+
+// Phase 18: frozen source facts are private; disclosure is a separately revocable grant.
+model EconomicProfileSnapshot {
+  id String @id @default(uuid()) @db.Uuid
+  farmId String @db.Uuid
+  tenantId String @db.Uuid
+  ownerId String @db.Uuid
+  asOf DateTime @db.Timestamptz(6)
+  formulaVersion String @db.VarChar(32)
+  sourceCheckpoint String @db.VarChar(200)
+  sourceHash String @db.VarChar(64)
+  contentHash String @db.VarChar(64)
+  source Json
+  body Json
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  farm Farm @relation(fields:[farmId,tenantId],references:[id,tenantId],onDelete:Restrict)
+  owner User @relation(fields:[ownerId],references:[id],onDelete:Restrict)
+  consents EconomicProfileConsent[]
+  commands EconomicProfileCommand[]
+  @@unique([id,farmId,tenantId,ownerId])
+  @@index([tenantId,farmId,ownerId,id])
+  @@index([ownerId])
+}
+model EconomicProfileConsent {
+  id String @id @default(uuid()) @db.Uuid
+  snapshotId String @db.Uuid
+  farmId String @db.Uuid
+  tenantId String @db.Uuid
+  ownerId String @db.Uuid
+  recipientId String @db.Uuid
+  recipientLabel String @db.VarChar(80)
+  purpose String @db.VarChar(500)
+  fields String[]
+  expiresAt DateTime @db.Timestamptz(6)
+  revokedAt DateTime? @db.Timestamptz(6)
+  version Int @default(1)
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  snapshot EconomicProfileSnapshot @relation(fields:[snapshotId,farmId,tenantId,ownerId],references:[id,farmId,tenantId,ownerId],onDelete:Restrict)
+  farm Farm @relation(fields:[farmId,tenantId],references:[id,tenantId],onDelete:Restrict)
+  owner User @relation("ProfileOwner",fields:[ownerId],references:[id],onDelete:Restrict)
+  recipient User @relation("ProfileRecipient",fields:[recipientId],references:[id],onDelete:Restrict)
+  commands EconomicProfileCommand[]
+  @@unique([id,snapshotId,farmId,tenantId])
+  @@index([recipientId,id])
+  @@index([tenantId,farmId,snapshotId,id])
+  @@index([ownerId])
+}
+model EconomicProfileCommand {
+  id String @id @default(uuid()) @db.Uuid
+  actorId String @db.Uuid
+  requestId String @db.Uuid
+  requestHash String @db.VarChar(64)
+  kind String @db.VarChar(10)
+  farmId String @db.Uuid
+  tenantId String @db.Uuid
+  snapshotId String @db.Uuid
+  consentId String? @db.Uuid
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  actor User @relation(fields:[actorId],references:[id],onDelete:Restrict)
+  farm Farm @relation(fields:[farmId,tenantId],references:[id,tenantId],onDelete:Restrict)
+  snapshot EconomicProfileSnapshot @relation(fields:[snapshotId,farmId,tenantId,actorId],references:[id,farmId,tenantId,ownerId],onDelete:Restrict)
+  consent EconomicProfileConsent? @relation(fields:[consentId,snapshotId,farmId,tenantId],references:[id,snapshotId,farmId,tenantId],onDelete:Restrict)
+  @@unique([actorId,requestId])
+  @@index([tenantId,farmId,id])
+  @@index([snapshotId,farmId,tenantId,actorId])
+  @@index([consentId,snapshotId,farmId,tenantId])
+}
+
+// Phase 19: global synthetic catalog; all application histories remain farm/owner scoped.

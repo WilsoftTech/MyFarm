@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Africa/Nairobi",
+  "baseCommit": "bcc7538f0ce294ed3fdc24e9f29c592d13605b36",
+  "scope": "uncommitted approved Phase 18 implementation; synthetic local data only",
+  "checks": [
+    {
+      "command": "npm run lint",
+      "exitCode": 0,
+      "log": "lint.log"
+    },
+    {
+      "command": "npm run typecheck",
+      "exitCode": 0,
+      "log": "typecheck.log"
+    },
+    {
+      "command": "npm run check:boundaries",
+      "exitCode": 0,
+      "log": "boundaries.log"
+    },
+    {
+      "command": "npm test",
+      "exitCode": 0,
+      "tests": 1638,
+      "log": "unit.log"
+    },
+    {
+      "command": "node node_modules/vitest/vitest.mjs run --project integration (test:integration script equivalent)",
+      "exitCode": 0,
+      "tests": 525,
+      "log": "integration-restored.log"
+    },
+    {
+      "command": "node node_modules/@playwright/test/cli.js test (test:e2e script equivalent)",
+      "exitCode": 0,
+      "tests": 104,
+      "log": "anonymous-ready.log"
+    },
+    {
+      "command": "node node_modules/@playwright/test/cli.js test --config playwright.production.config.ts --max-failures 1",
+      "exitCode": 0,
+      "tests": 282,
+      "log": "browser-full.log"
+    },
+    {
+      "command": "node node_modules/vitest/vitest.mjs run --project integration tests/integration/economic-profile.test.ts tests/integration/farm-export.test.ts (TZ=Africa/Nairobi)",
+      "exitCode": 0,
+      "tests": 13,
+      "log": "non-utc-final.log"
+    },
+    {
+      "command": "npm run build",
+      "exitCode": 0,
+      "log": "build-normal.log"
+    },
+    {
+      "command": "node .cache/p18-build-final.mjs fixture (Prisma generate and Next build, signed-in fixture configuration)",
+      "exitCode": 0,
+      "log": "build-fixture.log"
+    },
+    {
+      "command": "prisma migrate diff --from-config-datasource --to-schema prisma/schema.prisma --exit-code",
+      "exitCode": 0,
+      "log": "drift.log"
+    },
+    {
+      "command": "actual frozen snapshot/consent pg_dump and pg_restore via integration suite",
+      "exitCode": 0,
+      "log": "recovery.log"
+    },
+    {
+      "command": "node node_modules/@playwright/test/cli.js test --config playwright.production.config.ts tests/browser/officer-dashboard-ui.spec.ts tests/browser/officer-work-ui.spec.ts --repeat-each 2",
+      "exitCode": 0,
+      "tests": 20,
+      "log": "officer-recheck.log"
+    },
+    {
+      "command": ".cache/actionlint/actionlint.exe .github/workflows/quality.yml",
+      "exitCode": 0
+    },
+    {
+      "command": "git diff --exit-code -- src/modules/engineering-foundation/infrastructure/http.ts src/modules/engineering-foundation/infrastructure/sessions.ts",
+      "exitCode": 0
+    }
+  ],
+  "migrationCount": 35,
+  "notRun": [
+    "hosted CI",
+    "hosted SQL and deployment",
+    "real financial partner verification",
+    "real phones/field acceptance"
+  ],
+  "initialFailures": [
+    {
+      "log": "integration-current.log",
+      "reason": "Existing disposable database container was stopped; setup failed with ECONNREFUSED. Restarted it and all 525 integration cases passed."
+    },
+    {
+      "log": "browser-focused.log",
+      "reason": "No production BUILD_ID in the active cache. Fresh fixture build and focused/full acceptance passed."
+    },
+    {
+      "reason": "Sandbox anonymous server did not become responsive; interrupted and reran outside sandbox. All 104 checks passed."
+    },
+    {
+      "reason": "PowerShell stderr redirection made the initial typecheck launcher report exit 1 without TypeScript errors; npm run typecheck rerun through captured process returned exit 0."
+    },
+    {
+      "log": "browser-full-initial.log",
+      "result": "281 passed, one existing mobile officer setup returned generic 503/UNAVAILABLE. No database error in the exact log window. The second full run also reproduced the failure; smaller sequences and a fully diagnostic run passed. Temporary diagnostics were removed, foundation source was verified unchanged, and final fresh-build acceptance passed. Root cause remains unconfirmed; retain stability review before hosted activation."
+    }
+  ],
+  "unrelatedFinding": "git diff --check reports existing Phase 13 whitespace errors; that file was preserved.",
+  "debuggerObservation": {
+    "date": "2026-12-01",
+    "timezone": "Africa/Nairobi",
+    "mode": "conditional caught-error Node debugger on verified disposable local test server",
+    "armedHandlers": 7,
+    "sourceInstrumentation": false,
+    "foundationSourceUnchanged": true,
+    "requestDataCaptured": false,
+    "officerCase216": "PASS",
+    "observerDisconnected": true,
+    "localInspectorStopped": true,
+    "observedErrors": []
+  },
+  "activeWorkspaceBuild": "normal production build after acceptance; no signed-in fixture overrides supplied",
+  "evidenceEncoding": "Original PowerShell unit log was UTF-16LE with BOM; published unit evidence is decoded UTF-8 with unchanged results."
+}

@@ -1,13 +1,13 @@
 COMPLETED, hosted CI verified, owner accepted 2026-11-09; AC004 PASS locally; Phase 0 gate rests on owner acceptance, not farmer evidence ([audit](reports/phase-08-closeout-2026-11-08.md)) |COMPLETED, hosted CI verified, owner accepted 2026-11-09; AC003 PASS locally ([audit](reports/phase-08-closeout-2026-11-08.md)) |COMPLETED, hosted CI verified, owner accepted 2026-11-09; AC002 PASS locally ([audit](reports/phase-08-closeout-2026-11-08.md)) |COMPLETED, hosted CI verified, owner accepted 2026-11-09; AC001 PASS locally ([audit](reports/phase-08-closeout-2026-11-08.md)) |# Requirements traceability
 
 <!-- MYFARM-STATUS-START -->
-- Documentation review: REVIEWED - approved Phase 17 simulation, source boundaries, implementation, audit and final observed evidence.
-- Implementation status: REFERENCE ONLY - Phase 17 software tasks locally verified; historical implementation statuses retained below.
-- Last reviewed: 2026-11-30 (Africa/Nairobi).
-- Related phase/task IDs: MYF-P17-T001 through T007; MYF-P17-AC001/AC002; D-P17-002/D-P17-003.
-- Verified completed work: Approved simulation and immutable source journals; 1599 unit/component, 515 integration, 100 anonymous and 280 signed-in desktop/mobile checks pass; builds, recovery and drift pass.
-- Remaining work/blockers: P17-C1 through C4; owner acceptance, hosted CI/rollout, real-provider/legal and inherited release gates remain separate.
-- Evidence/report links: [Phase 17 closeout](reports/phase-17-closeout-2026-11-29.md); [document review](reports/phase-17-document-review-2026-11-29.md).
+- Documentation review: REVIEWED - Phase 18 approved scope, implementation, security, migration and final local acceptance evidence.
+- Implementation status: REFERENCE ONLY - Phase 18 software verified locally at 7/7; owner/hosted/release conditions remain.
+- Last reviewed: 2026-12-01 (Africa/Nairobi).
+- Related phase/task IDs: MYF-P18-T001 through T007; MYF-P18-R001/R002; D-P18-002/D-P18-003.
+- Verified completed work: 1638 unit/component, 525 integration, 13 final non-UTC, 104 anonymous and 282 signed-in desktop/mobile cases; normal/fixture builds, zero drift, 35 migration checksums and actual recovery pass.
+- Remaining work/blockers: P18-C1 through C4 and inherited release conditions; no commit/push, hosted rollout or Phase 19 authorization.
+- Evidence/report links: [Phase 18 closeout](reports/phase-18-closeout-2026-12-01.md); [document review](reports/phase-18-document-review-2026-12-01.md).
 <!-- MYFARM-STATUS-END -->
 
 Status date: 2026-10-08. Grouped explicit capabilities map to unique requirements/tasks/acceptance tests below. Phase0 is COMPLETED100% by owner acceptance, without empirical research verification. Phase1 is BLOCKED30.77% (4/13 verified tasks); Phases2–24 remain NOT STARTED0%. Proposed safeguards/schema are identified in phase F and [decisions](DECISION-LOG.md). Paragraph locators refer to [complete normalized source](reports/source-extract.md), not guessed page numbers.
@@ -165,8 +165,8 @@ Status date: 2026-10-08. Grouped explicit capabilities map to unique requirement
 
 | ID | Source | Requirement | Phase/task | Acceptance | Test expectation | Status |
 |---|---|---|---|---|---|---|
-| MYF-P18-R001 | P0837–P0854 | Profile years operating, seasons, annual revenue, margin, yield, transaction/repayment history, production consistency. | [Phase 18](phases/phase-18-economic-profile.md) / MYF-P18-T001, MYF-P18-T002, MYF-P18-T003 | MYF-P18-AC001: Example values not seeded as facts; missing/incomplete history clearly labeled. | Partial-year, seasons, absent repayment and reproducible snapshots. | NOT STARTED |
-| MYF-P18-R002 | P0855–P0863 | Explicit consent for SACCO/bank/input/equipment financier/insurance interaction; call Farm Economic Profile. | [Phase 18](phases/phase-18-economic-profile.md) / MYF-P18-T004, MYF-P18-T005, MYF-P18-T006 | MYF-P18-AC002: Recipient sees approved fields only until expiry; revoke denies future fetch. | Wrong recipient, consent revoke/expiry, guessed link and disclosure audit. | NOT STARTED |
+| MYF-P18-R001 | P0837–P0854 | Profile years operating, seasons, annual revenue, margin, yield, transaction/repayment history, production consistency. | [Phase 18](phases/phase-18-economic-profile.md) / MYF-P18-T001, MYF-P18-T002, MYF-P18-T003 | MYF-P18-AC001: Example values not seeded as facts; missing/incomplete history clearly labeled. | Partial-year, seasons, absent repayment and reproducible snapshots. | COMPLETED - 3/3 linked software tasks; scoped AC PASS locally under D-P18-002. Owner/hosted/release conditions remain. [Evidence](reports/phase-18-closeout-2026-12-01.md). |
+| MYF-P18-R002 | P0855–P0863 | Explicit consent for SACCO/bank/input/equipment financier/insurance interaction; call Farm Economic Profile. | [Phase 18](phases/phase-18-economic-profile.md) / MYF-P18-T004, MYF-P18-T005, MYF-P18-T006 | MYF-P18-AC002: Recipient sees approved fields only until expiry; revoke denies future fetch. | Wrong recipient, consent revoke/expiry, guessed link and disclosure audit. | COMPLETED - 3/3 linked software tasks; scoped AC PASS locally under D-P18-002. Owner/hosted/release conditions remain. [Evidence](reports/phase-18-closeout-2026-12-01.md). |
 
 ## Phase 19 Financing and Insurance Integrations
 

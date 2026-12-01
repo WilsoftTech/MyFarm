@@ -100,3 +100,7 @@ AC001 applies to trusted synthetic evidence only; real webhook authenticity rema
 Current phase task checklist, status/roadmap, requirement traceability, approved decisions and affected financial architecture are reconciled to final observed results. Historical checkpoints and authoritative Farm Master source bytes are retained. The document register records affected-content review separately from metadata/title/status inventory; it does not revalidate every earlier implementation or complete later tasks.
 
 Final review found an unrelated worktree edit in `docs/phases/phase-13-weather-intelligence.md`, including trailing whitespace. It is preserved unchanged and excluded from this Phase 17 commit and changed-document link scope. Whitespace review applies to the staged Phase 17 changes; the entire working tree is not represented as clean.
+
+## Owner advancement request - 2026-11-30
+
+After commit bcc7538, the owner requested "proceed with next milestone". D-P18-001 starts Phase 18 and accepts this local software checkpoint for sequencing. Publication/hosted CI, live-provider/legal activation, hosted rollout and inherited conditions remain unverified; no additional Git publication or external activation is inferred. [Phase 18 transition and pending Q28 proposal](phase-17-18-transition-2026-11-30.md).

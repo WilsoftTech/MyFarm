@@ -9,7 +9,7 @@ export interface ExportColumn { header: string; sql: string; kind?: ExportColumn
 export interface ExportFile {
   file: string; table: string;
   /** How rows are found: by farm, by the farm's own id, or by farm and the person exporting (rows private to them). */
-  scope: "farm" | "self" | "mine" | "market-order" | "market-collection" | "wallet" | "wallet-event" | "wallet-command";
+  scope: "farm" | "self" | "mine" | "market-order" | "market-collection" | "wallet" | "wallet-event" | "wallet-command" | "economic-profile";
   /** A fixed extra condition written in code, never from a request. */
   only?: string;
   description: string; columns: readonly ExportColumn[];
@@ -19,7 +19,12 @@ const col = (header: string, sql = header, kind: ExportColumnKind = "text"): Exp
 const time = (header: string, sql = header) => col(header, sql, "time");
 const created = time("createdAt");
 
+// Frozen farmer facts are exportable; internal version/checkpoint/hash keys remain private.
+const profileSourceExport = `jsonb_build_object('farmName',source->'farmName','asOfDay',source->'asOfDay',${["records","seasons","cycles","harvests","operations","production"].map(key => "'"+key+"',COALESCE((SELECT jsonb_agg(v-'version') FROM jsonb_array_elements(source->'"+key+"') v),'[]'::jsonb)").join(",")})`;
 export const EXPORT_FILES: readonly ExportFile[] = Object.freeze([
+  {file:"economic-profile-snapshots.csv",table:"EconomicProfileSnapshot",scope:"economic-profile",description:"Your frozen profile and recorded evidence; harvest quantities are kg; internal versions and user identities omitted",columns:[col("snapshotId","id"),time("asOf"),col("formulaVersion"),col("profile","body"),{header:"recordedSource",sql:profileSourceExport},created]},
+  {file:"economic-profile-consents.csv",table:"EconomicProfileConsent",scope:"economic-profile",description:"Your named-recipient consent and revocation history; account identifiers omitted",columns:[col("consentId","id"),col("snapshotId"),col("recipientLabel"),col("purpose"),col("fields"),time("expiresAt"),time("revokedAt"),created]},
+  {file:"economic-profile-commands.csv",table:"EconomicProfileCommand",scope:"mine",description:"Your profile command receipts; payloads and request identifiers omitted",columns:[col("commandId","id"),col("kind"),col("snapshotId"),col("consentId"),created]},
   {file:"simulated-wallets.csv",table:"PaymentWallet",scope:"farm",description:"Synthetic seller wallets, no real funds",columns:[col("walletId","id"),col("currency"),created]},
   {file:"simulated-payments.csv",table:"PaymentOperation",scope:"wallet",description:"Synthetic financial intents and current workflow status",columns:[col("operationId","id"),col("kind"),col("paymentId"),col("orderId"),col("collectionId"),col("amount"),col("currency"),col("status"),created]},
   {file:"simulated-payment-attempts.csv",table:"PaymentAttempt",scope:"wallet",description:"Stable synthetic payment attempts",columns:[col("attemptId","id"),col("operationId"),col("sequence"),col("status"),created]},

@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Africa/Nairobi",
+  "mode": "conditional caught-error Node debugger on verified disposable local test server",
+  "armedHandlers": 7,
+  "sourceInstrumentation": false,
+  "foundationSourceUnchanged": true,
+  "requestDataCaptured": false,
+  "officerCase216": "PASS",
+  "observerDisconnected": true,
+  "localInspectorStopped": true,
+  "observedErrors": []
+}

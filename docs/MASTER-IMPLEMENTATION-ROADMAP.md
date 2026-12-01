@@ -1,6 +1,8 @@
 # Master implementation roadmap
 
-**Current execution checkpoint - 2026-11-30:** Phase 17 T001-T007 software tasks COMPLETED (7/7, 100%), PASS WITH CONDITIONS - LOCAL VERIFICATION in the explicitly approved simulation-only scope (D-P17-003). 1599 unit/component, 515 integration in Africa/Nairobi, 37 focused financial/market/export, 100 anonymous and 280 signed-in desktop/mobile checks pass; normal/fixture builds, zero drift, all 34 migration byte checksums and actual active-reservation dump/restore pass. Two additive migrations/policy are local synthetic only. P17-C1 through C4 retain owner, hosted CI/rollout, real-provider/legal and inherited release gates. Commit is authorized; no push, hosted SQL, real funds or Phase 18 start. [Closeout and evidence](reports/phase-17-closeout-2026-11-29.md).
+**Current execution checkpoint - 2026-12-01:** Phase 18 T001-T007 software tasks COMPLETED (7/7, 100%), PASS WITH CONDITIONS - LOCAL VERIFICATION under approved Q28 defaults (D-P18-002). Private reproducible recorded-history snapshots, explicit named-recipient field/purpose consent, expiry/revocation and audited disclosure pass acceptance. 1638 unit/component, 525 integration, 13 final non-UTC, 104 anonymous and 282 signed-in desktop/mobile checks, normal/fixture builds, zero drift, 35 migration checksums and actual dump/restore pass. One additive migration/policy is synthetic local only. Owner acceptance, publication/hosted rollout, review of the earlier unexplained officer 503s and inherited release conditions remain; no commit/push or Phase 19 work. [Closeout and evidence](reports/phase-18-closeout-2026-12-01.md).
+
+**Previous execution checkpoint - 2026-11-30:** Phase 17 T001-T007 software tasks COMPLETED (7/7, 100%), PASS WITH CONDITIONS - LOCAL VERIFICATION in the explicitly approved simulation-only scope (D-P17-003). 1599 unit/component, 515 integration in Africa/Nairobi, 37 focused financial/market/export, 100 anonymous and 280 signed-in desktop/mobile checks pass; normal/fixture builds, zero drift, all 34 migration byte checksums and actual active-reservation dump/restore pass. Two additive migrations/policy are local synthetic only. P17-C1 through C4 retain owner, hosted CI/rollout, real-provider/legal and inherited release gates. Commit is authorized; no push, hosted SQL, real funds or Phase 18 start. [Closeout and evidence](reports/phase-17-closeout-2026-11-29.md).
 
 **Previous execution checkpoint - 2026-11-29:** Phase 17 STARTED - T001 preparatory contracts/domain, 0/7 tasks complete. Provider-independent evidence assessment passes 34 new unit cases; 1566 cumulative unit/component cases, lint, typecheck, boundaries and normal build pass. Q26/Q27 proposals remain unapproved before dependent payment/ledger work. Phase 16's local conditional closeout is accepted for sequencing; hosted CI/publication and P16 release conditions remain. No schema/provider/hosted/Git publication change. [Transition and pending proposals](reports/phase-16-17-transition-2026-11-29.md).
 
@@ -15,13 +17,13 @@
 **Hosted CI follow-up - 2026-11-23:** Final Phase 14 implementation `73dddd0` passed [MyFarm quality run 44995078487](https://github.com/WilsoftTech/MyFarm/actions/runs/44995078487). P14-C1's CI requirement is verified; owner acceptance and P14-C2 through C4 remain pending. No Phase 15 authorization, hosted-development SQL or deployment is inferred. [Evidence](reports/phase-14-closeout-2026-11-22.md#hosted-ci-follow-up---2026-11-23).
 
 <!-- MYFARM-STATUS-START -->
-- Documentation review: REVIEWED - approved Phase 17 simulation, source boundaries, implementation, audit and final observed evidence.
-- Implementation status: REFERENCE ONLY - Phase 17 software tasks locally verified; historical implementation statuses retained below.
-- Last reviewed: 2026-11-30 (Africa/Nairobi).
-- Related phase/task IDs: MYF-P17-T001 through T007; MYF-P17-AC001/AC002; D-P17-002/D-P17-003.
-- Verified completed work: Approved simulation and immutable source journals; 1599 unit/component, 515 integration, 100 anonymous and 280 signed-in desktop/mobile checks pass; builds, recovery and drift pass.
-- Remaining work/blockers: P17-C1 through C4; owner acceptance, hosted CI/rollout, real-provider/legal and inherited release gates remain separate.
-- Evidence/report links: [Phase 17 closeout](reports/phase-17-closeout-2026-11-29.md); [document review](reports/phase-17-document-review-2026-11-29.md).
+- Documentation review: REVIEWED - Phase 18 approved scope, implementation, security, migration and final local acceptance evidence.
+- Implementation status: REFERENCE ONLY - Phase 18 software verified locally at 7/7; owner/hosted/release conditions remain.
+- Last reviewed: 2026-12-01 (Africa/Nairobi).
+- Related phase/task IDs: MYF-P18-T001 through T007; MYF-P18-R001/R002; D-P18-002/D-P18-003.
+- Verified completed work: 1638 unit/component, 525 integration, 13 final non-UTC, 104 anonymous and 282 signed-in desktop/mobile cases; normal/fixture builds, zero drift, 35 migration checksums and actual recovery pass.
+- Remaining work/blockers: P18-C1 through C4 and inherited release conditions; no commit/push, hosted rollout or Phase 19 authorization.
+- Evidence/report links: [Phase 18 closeout](reports/phase-18-closeout-2026-12-01.md); [document review](reports/phase-18-document-review-2026-12-01.md).
 <!-- MYFARM-STATUS-END -->
 
 **Previous execution checkpoint - 2026-11-22:** Phase 14 T001-T007 software tasks locally verified (7/7); PASS WITH CONDITIONS - LOCAL VERIFICATION. Owner acceptance and hosted rollout remain pending. 1469 unit/component, 460 integration, 21 non-UTC officer, 88 anonymous and 268 signed-in desktop/mobile tests pass; normal/fixture builds, zero drift and actual officer dump/restore pass. Migrations/policies are local synthetic only. Phase 13 remains owner-accepted closed with its carried conditions. [Closeout](reports/phase-14-closeout-2026-11-22.md).

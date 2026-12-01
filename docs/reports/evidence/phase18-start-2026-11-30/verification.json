@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Africa/Nairobi",
+  "checks": [
+    {
+      "command": "npm.cmd test -- tests/unit/economic-profile-coverage.test.ts",
+      "exitCode": 0,
+      "tests": 24
+    },
+    {
+      "command": "npm.cmd run lint",
+      "exitCode": 0
+    },
+    {
+      "command": "npm.cmd run typecheck",
+      "exitCode": 0
+    },
+    {
+      "command": "npm.cmd test",
+      "exitCode": 0,
+      "tests": 1623,
+      "files": 100
+    },
+    {
+      "command": "npm.cmd run build",
+      "exitCode": 0
+    },
+    {
+      "command": "npm.cmd run check:boundaries",
+      "exitCode": 0
+    }
+  ],
+  "notRun": {
+    "integration": "No persisted service or SQL change in this pure increment",
+    "browser": "No new route or UI",
+    "migration": "No schema/migration change",
+    "provider": "No external provider or recipient disclosure"
+  }
+}

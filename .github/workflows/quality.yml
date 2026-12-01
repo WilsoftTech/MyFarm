@@ -62,6 +62,11 @@ jobs:
         run: node tests/support/phase14-recovery.mjs
         env:
           MYFARM_TEST_CONTAINER: ${{ job.services.postgres.id }}
+      - name: Economic snapshot, consent and recovery verification outside UTC
+        run: npm run test:integration -- tests/integration/economic-profile.test.ts
+        env:
+          TZ: Africa/Nairobi
+          MYFARM_TEST_CONTAINER: ${{ job.services.postgres.id }}
       - name: Payment reconciliation and journal verification outside UTC
         run: npm run test:integration -- tests/integration/payments-wallet.test.ts
         env:

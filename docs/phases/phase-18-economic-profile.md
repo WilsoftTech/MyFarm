@@ -1,16 +1,16 @@
 # Phase 18 Farmer Economic Profile
 
 <!-- MYFARM-STATUS-START -->
-- Documentation review: REVIEWED — T013 metadata/status scope and evidence-link relevance; historical and future-phase facts unchanged.
-- Implementation status: NOT STARTED — 0% (0/7 verified tasks).
-- Last reviewed: 2026-10-25 (Africa/Nairobi), T013 audit.
-- Related phase/task IDs: Phase 18; MYF-P18-T001 through MYF-P18-T007; review session Phase01; Phase02 review session (MYF-P02-T001–T013).
-- Verified completed work: No tasks implemented or verified in this phase; status/provider applicability reviewed only.
-- Remaining work/blockers: All 7 tasks and their acceptance/exit gates pending; Phase01 completion and future phase authorization required.
-- Evidence/report links: [Phase02 closeout](../reports/phase-02-closeout-2026-10-09.md); [Phase02 every-document review](../reports/phase-02-document-review-2026-10-09.md); [Phase01 closeout](../reports/phase-01-closeout-2026-10-08.md); [every-document review](../reports/phase-01-document-review-2026-10-08.md); [latest provider/security report](../reports/phase-01-provider-verification-2026-10-08.md). [T013 audit](../reports/phase-03-closeout-2026-10-25.md).
+- Documentation review: REVIEWED - Phase 18 approved scope, implementation, security, migration and final local acceptance evidence.
+- Implementation status: COMPLETED - 7/7 software tasks, 100%; PASS WITH CONDITIONS - LOCAL VERIFICATION.
+- Last reviewed: 2026-12-01 (Africa/Nairobi).
+- Related phase/task IDs: MYF-P18-T001 through T007; MYF-P18-R001/R002; D-P18-002/D-P18-003.
+- Verified completed work: 1638 unit/component, 525 integration, 13 final non-UTC, 104 anonymous and 282 signed-in desktop/mobile cases; normal/fixture builds, zero drift, 35 migration checksums and actual recovery pass.
+- Remaining work/blockers: P18-C1 through C4 and inherited release conditions; no commit/push, hosted rollout or Phase 19 authorization.
+- Evidence/report links: [Phase 18 closeout](../reports/phase-18-closeout-2026-12-01.md); [document review](../reports/phase-18-document-review-2026-12-01.md).
 <!-- MYFARM-STATUS-END -->
 
-Status: **NOT STARTED**. Date: 2026-10-08. This is a specification, not implementation approval. Related: [architecture](../architecture/system-architecture.md), [security](../architecture/security-architecture.md), [testing](../architecture/testing-strategy.md), [decisions](../DECISION-LOG.md), [traceability](../REQUIREMENTS-TRACEABILITY.md).
+Status: **COMPLETED - 7/7 software tasks, 100%**, 2026-12-01; **PASS WITH CONDITIONS - LOCAL VERIFICATION** under D-P18-002. Q28 defaults are approved. Both scoped ACs pass; owner acceptance and P18-C1 through C4 remain. [Closeout](../reports/phase-18-closeout-2026-12-01.md).
 
 ## A. Phase Overview
 
@@ -20,9 +20,9 @@ Target users: Farmers/authorized financial partners. Expected outcomes: K's obse
 
 ## B. Source Requirements
 
-Source: P0835–P0863 in [complete extract](../reports/source-extract.md). Examples are illustrative. Exclusions: later phase features and any application implementation during this assignment. No universal credit score. Missing repayment history unknown. Revocation stops future access, cannot recall existing copies.
+Source: P0835–P0863 in [complete extract](../reports/source-extract.md). Examples are illustrative. Exclusions: later-phase features and unapproved partner/provider activation. D-P18-002 supersedes the original documentation-only preparation boundary with explicit implementation authorization. No universal credit score. Missing repayment history unknown. Revocation stops future access, cannot recall existing copies.
 
-Ambiguities: Q28 windows/coverage/verified years/repayment/consent expiry. Resolve affected policy before dependent tasks; do not invent rules.
+Q28 defaults are approved in D-P18-002. Three completed calendar years plus current year to date, explicitly unknown unverified history, exact existing formulas and named-recipient field/purpose consent with expiry within 30 days govern the implemented scope. Cumulative verification and T007 pass locally; real financial-partner capability and hosted/owner/release gates remain outside this checkpoint.
 
 | Requirement | Source | Capability |
 |---|---|---|
@@ -59,7 +59,7 @@ Offline: see [sync](../architecture/offline-sync-architecture.md); Phases 1–6 
 
 ## F. Database Design
 
-**Proposal until implementation approval. No migrations created now.**
+**Approved additive implementation under D-P18-002:** EconomicProfileSnapshot stores farm/tenant/owner, capture time, formula version, transaction checkpoint, source/body fingerprints and immutable source/body JSON. EconomicProfileConsent binds the snapshot to a named recipient, selected fields, purpose, expiry and revocation/version. EconomicProfileCommand provides request identity and replay results. Migration 20261130000100_economic_profile and the runtime policy are exercised only on disposable local synthetic data. The original conceptual schema below remains reference design, not an assertion of exact implemented fields. Final cumulative verification passes locally; owner/hosted/release conditions remain.
 
 EconomicProfileSnapshot(id UUID,tenantId UUID,farmerId UUID,asOfSequence bigint,formulaVersion text,coverage json,metrics json,generatedAt timestamp); SharingConsent(id UUID,farmerId UUID,recipientId UUID,purpose text,fields text[],validUntil timestamp,revokedAt timestamp?); ProfileShare(id UUID,profileId UUID,consentId UUID,recipientId UUID,expiresAt timestamp,accessedAt timestamp?).
 
@@ -79,7 +79,7 @@ Loading announced; recoverable errors retain input and safe retry. Empty states 
 
 ## H. Implementation Tasks
 
-Execute these small stages sequentially after authorization. Field/model/provider policies remain proposals until affected decisions are resolved. Each capability separates contract/domain work, authorized service/evidence work, and user-visible acceptance. All task IDs remain pending.
+Execute these small stages sequentially after authorization. Field/model/provider policies remain proposals until affected decisions are resolved. Each capability separates contract/domain work, authorized service/evidence work, and user-visible acceptance. T001-T007 and both approved scoped acceptance criteria are verified locally; the task definitions below remain the acceptance contract. Hosted/owner/release conditions are separate.
 
 ### MYF-P18-T001 — Specify and implement domain contract for MYF-P18-R001
 
@@ -167,7 +167,7 @@ Proposed gate: reproducible historical profile; explicit recipient/field consent
 
 ## M. Risks and Limitations
 
-Technical: concurrency, browser/provider compatibility and unbounded queries. Operational: support/training, shared-device privacy and recovery ownership. Integrity: wrong scope/unit/currency, missing history, duplicated retries, misunderstood metrics. Specific unknowns: Q28 windows/coverage/verified years/repayment/consent expiry. Deferred: later phases and unapproved provider capabilities; schemas/policies remain proposals.
+Technical: concurrency, browser/provider compatibility and unbounded queries. Operational: support/training, shared-device privacy and recovery ownership. Integrity: wrong scope/unit/currency, missing history, duplicated retries, misunderstood metrics. Q28 defaults are approved; verified operating years, complete averages, repayment and consistency remain explicitly unknown without approved evidence. Deferred: real partner verification, later phases, hosted rollout and inherited release conditions.
 
 ## N. Deliverables
 
@@ -175,14 +175,14 @@ Reviewed phase module/mobile UI, approved/rehearsed migrations where needed, API
 
 ## O. Completion Checklist
 
-- [ ] MYF-P18-T001 complete with evidence.
-- [ ] MYF-P18-T002 complete with evidence.
-- [ ] MYF-P18-T003 complete with evidence.
-- [ ] MYF-P18-T004 complete with evidence.
-- [ ] MYF-P18-T005 complete with evidence.
-- [ ] MYF-P18-T006 complete with evidence.
-- [ ] MYF-P18-T007 complete with evidence.
-- [ ] Every K criterion verified.
-- [ ] Security/integrity audit, remediation and retest complete.
-- [ ] Applicable quality/E2E/integration/migration evidence recorded.
-- [ ] L gate approved; closeout/status updated from evidence.
+- [x] MYF-P18-T001 complete with evidence.
+- [x] MYF-P18-T002 complete with evidence.
+- [x] MYF-P18-T003 complete with evidence.
+- [x] MYF-P18-T004 complete with evidence.
+- [x] MYF-P18-T005 complete with evidence.
+- [x] MYF-P18-T006 complete with evidence.
+- [x] MYF-P18-T007 complete with evidence.
+- [x] Every K criterion verified.
+- [x] Security/integrity audit, remediation and retest complete.
+- [x] Applicable quality/E2E/integration/migration evidence recorded.
+- [x] Approved scoped local L gate verified; closeout/status updated from evidence. Owner acceptance and release conditions remain open.

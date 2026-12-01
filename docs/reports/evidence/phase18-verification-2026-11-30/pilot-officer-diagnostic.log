@@ -1,0 +1,37 @@
+[WebServer] (node:12960) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:8888) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 10 tests using 1 worker
+
+(node:9312) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 [desktop] › tests\browser\officer-work-ui.spec.ts:29:1 › officer prepares a draft; only the named farmer reviews and accepts the exact details (6.1s)
+[WebServer] P18_LOCAL_DIAGNOSTIC { name: 'FoundationError', code: 'FORBIDDEN' }
+[WebServer] {"event":"request_failed","requestId":"fdf567b3-f291-4de1-9646-94af079dad17","code":"FORBIDDEN"}
+  ok  2 [desktop] › tests\browser\officer-work-ui.spec.ts:53:1 › offline visit and photo survive reload, sync once, and revoked work stays recoverable (5.2s)
+[WebServer] P18_LOCAL_DIAGNOSTIC { name: 'FoundationError', code: 'FORBIDDEN' }
+[WebServer] {"event":"request_failed","requestId":"477d1e68-a36a-4769-8cc9-79c1b875fd26","code":"FORBIDDEN"}
+  ok  3 [desktop] › tests\browser\pilot-ui.spec.ts:43:1 › MYF-P09-AC001 staff open a cohort, a farmer joins and is counted once, and leaving removes them (5.1s)
+[WebServer] {"event":"request_failed","requestId":"85b83263-f2e5-430c-ae35-7b3e9a28d3a9","code":"INVALID_INPUT"}
+  ok  4 [desktop] › tests\browser\pilot-ui.spec.ts:131:1 › a wrong code is refused plainly and joins nothing (777ms)
+[WebServer] P18_LOCAL_DIAGNOSTIC { name: 'FoundationError', code: 'CONFLICT' }
+[WebServer] {"event":"request_failed","requestId":"5075dd9c-866f-4cc1-bf79-ed06543b2d59","code":"CONFLICT"}
+  ok  5 [desktop] › tests\browser\pilot-ui.spec.ts:141:1 › MYF-P09-AC002 staff record what they see, write findings on it, and decide only what the evidence allows (2.6s)
+(node:17900) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  6 [mobile] › tests\browser\officer-work-ui.spec.ts:29:1 › officer prepares a draft; only the named farmer reviews and accepts the exact details (4.3s)
+[WebServer] P18_LOCAL_DIAGNOSTIC { name: 'FoundationError', code: 'FORBIDDEN' }
+[WebServer] {"event":"request_failed","requestId":"d389cff0-ae26-455c-9e3a-223d08bdb434","code":"FORBIDDEN"}
+  ok  7 [mobile] › tests\browser\officer-work-ui.spec.ts:53:1 › offline visit and photo survive reload, sync once, and revoked work stays recoverable (5.1s)
+[WebServer] P18_LOCAL_DIAGNOSTIC { name: 'FoundationError', code: 'FORBIDDEN' }
+[WebServer] {"event":"request_failed","requestId":"a4c2df9b-f85b-46dc-b401-48e069a16a4e","code":"FORBIDDEN"}
+  ok  8 [mobile] › tests\browser\pilot-ui.spec.ts:43:1 › MYF-P09-AC001 staff open a cohort, a farmer joins and is counted once, and leaving removes them (4.2s)
+[WebServer] {"event":"request_failed","requestId":"c43c2fe1-403f-48bb-b029-3985c890e180","code":"INVALID_INPUT"}
+  ok  9 [mobile] › tests\browser\pilot-ui.spec.ts:131:1 › a wrong code is refused plainly and joins nothing (939ms)
+[WebServer] P18_LOCAL_DIAGNOSTIC { name: 'FoundationError', code: 'CONFLICT' }
+[WebServer] {"event":"request_failed","requestId":"086c30d4-ed61-470b-94db-23f99f119b8d","code":"CONFLICT"}
+  ok 10 [mobile] › tests\browser\pilot-ui.spec.ts:141:1 › MYF-P09-AC002 staff record what they see, write findings on it, and decide only what the evidence allows (2.5s)
+
+  10 passed (44.4s)
