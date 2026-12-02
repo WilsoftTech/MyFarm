@@ -1,0 +1,56 @@
+{
+ "preservation": [],
+ "newTables": 33,
+ "newTableRows": {
+  "public.FinancialPartner": "1"
+ },
+ "migrations": {
+  "n": 37,
+  "bad": 0
+ },
+ "rlsDisabled": [],
+ "browserTablePrivileges": [],
+ "runtimeMutationOnImmutable": [
+  {
+   "t": "\"PartnerOfferAcceptance\"",
+   "upd": false,
+   "del": false
+  },
+  {
+   "t": "\"PartnerOffer\"",
+   "upd": false,
+   "del": false
+  },
+  {
+   "t": "\"EconomicProfileSnapshot\"",
+   "upd": false,
+   "del": false
+  },
+  {
+   "t": "\"WalletEntry\"",
+   "upd": false,
+   "del": false
+  },
+  {
+   "t": "\"StockMovement\"",
+   "upd": false,
+   "del": false
+  }
+ ],
+ "runtimeRole": {
+  "rolcanlogin": true,
+  "rolsuper": false,
+  "rolbypassrls": false
+ },
+ "policyCount": 189,
+ "runtimeReads": {
+  "MarketOffer": "ok",
+  "MarketOrder": "ok",
+  "CooperativeMember": "ok",
+  "PaymentWallet": "ok",
+  "EconomicProfileSnapshot": "ok",
+  "PartnerApplication": "ok",
+  "FinancialPartner": "ok",
+  "OfficerAssignment": "ok"
+ }
+}

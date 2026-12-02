@@ -1,0 +1,53 @@
+Datasource "db": PostgreSQL database "postgres", schema "public" at "aws-1-eu-central-1.pooler.supabase.com:5432"
+
+36 migrations found in prisma/migrations
+
+Applying migration `20261121190000_officer_dashboard`
+Applying migration `20261121233500_officer_registration_visits`
+Applying migration `20261124000100_cooperative_operations`
+Applying migration `20261125000100_market_linkages`
+Applying migration `20261125000200_market_stock_origin`
+Applying migration `20261125000300_market_calendar`
+Applying migration `20261129000100_simulation_payments`
+Applying migration `20261129000200_payment_receipt_required`
+Applying migration `20261130000100_economic_profile`
+Applying migration `20261201000100_financing_insurance`
+
+The following migration(s) have been applied:
+
+migrations/
+  └─ 20261121190000_officer_dashboard/
+    └─ migration.sql
+  └─ 20261121233500_officer_registration_visits/
+    └─ migration.sql
+  └─ 20261124000100_cooperative_operations/
+    └─ migration.sql
+  └─ 20261125000100_market_linkages/
+    └─ migration.sql
+  └─ 20261125000200_market_stock_origin/
+    └─ migration.sql
+  └─ 20261125000300_market_calendar/
+    └─ migration.sql
+  └─ 20261129000100_simulation_payments/
+    └─ migration.sql
+  └─ 20261129000200_payment_receipt_required/
+    └─ migration.sql
+  └─ 20261130000100_economic_profile/
+    └─ migration.sql
+  └─ 20261201000100_financing_insurance/
+    └─ migration.sql
+
+All migrations have been successfully applied.
+Loaded Prisma config from prisma.config.ts.
+
+Prisma schema loaded from prisma\schema.prisma.
+┌─────────────────────────────────────────────────────────┐
+│  Update available 7.10.0 -> 8.0.0-rc.36                 │
+│                                                         │
+│  This is a major update - please follow the guide at    │
+│  https://pris.ly/d/major-version-upgrade                │
+│                                                         │
+│  Run the following to update                            │
+│    npm i --save-dev prisma@latest                       │
+│    npm i @prisma/client@latest                          │
+└─────────────────────────────────────────────────────────┘

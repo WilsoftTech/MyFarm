@@ -1,0 +1,132 @@
+[
+ {
+  "file": "supabase/policies/foundation-hardening.sql",
+  "ok": true,
+  "ms": 234
+ },
+ {
+  "file": "supabase/policies/private-storage.sql",
+  "ok": true,
+  "ms": 250
+ },
+ {
+  "file": "supabase/policies/runtime-role.sql",
+  "ok": true,
+  "ms": 246
+ },
+ {
+  "file": "supabase/policies/farmer-registry-runtime.sql",
+  "ok": true,
+  "ms": 259
+ },
+ {
+  "file": "supabase/policies/production-runtime.sql",
+  "ok": true,
+  "ms": 241
+ },
+ {
+  "file": "supabase/policies/crop-cycle-runtime.sql",
+  "ok": true,
+  "ms": 235
+ },
+ {
+  "file": "supabase/policies/poultry-batch-runtime.sql",
+  "ok": true,
+  "ms": 234
+ },
+ {
+  "file": "supabase/policies/production-closure-runtime.sql",
+  "ok": true,
+  "ms": 265
+ },
+ {
+  "file": "supabase/policies/farm-accounting-runtime.sql",
+  "ok": true,
+  "ms": 252
+ },
+ {
+  "file": "supabase/policies/harvest-inventory-runtime.sql",
+  "ok": true,
+  "ms": 247
+ },
+ {
+  "file": "supabase/policies/farm-activities-runtime.sql",
+  "ok": true,
+  "ms": 259
+ },
+ {
+  "file": "supabase/policies/offline-photos-runtime.sql",
+  "ok": true,
+  "ms": 247
+ },
+ {
+  "file": "supabase/policies/field-pilot-runtime.sql",
+  "ok": true,
+  "ms": 263
+ },
+ {
+  "file": "supabase/policies/request-limits-runtime.sql",
+  "ok": true,
+  "ms": 237
+ },
+ {
+  "file": "supabase/policies/farm-intelligence-runtime.sql",
+  "ok": true,
+  "ms": 244
+ },
+ {
+  "file": "supabase/policies/ai-assistant-runtime.sql",
+  "ok": true,
+  "ms": 248
+ },
+ {
+  "file": "supabase/policies/voice-experience-runtime.sql",
+  "ok": true,
+  "ms": 265
+ },
+ {
+  "file": "supabase/policies/weather-runtime.sql",
+  "ok": true,
+  "ms": 239
+ },
+ {
+  "file": "supabase/policies/extension-officers-runtime.sql",
+  "ok": true,
+  "ms": 241
+ },
+ {
+  "file": "supabase/policies/officer-work-runtime.sql",
+  "ok": true,
+  "ms": 282
+ },
+ {
+  "file": "supabase/policies/cooperatives-runtime.sql",
+  "ok": true,
+  "ms": 246
+ },
+ {
+  "file": "supabase/policies/market-runtime.sql",
+  "ok": true,
+  "ms": 255
+ },
+ {
+  "file": "supabase/policies/payments-wallet-runtime.sql",
+  "ok": true,
+  "ms": 248
+ },
+ {
+  "file": "supabase/policies/economic-profile-runtime.sql",
+  "ok": true,
+  "ms": 235
+ },
+ {
+  "file": "supabase/policies/financing-insurance-runtime.sql",
+  "ok": true,
+  "ms": 252
+ },
+ {
+  "file": "supabase/policies/browser-role-lockdown.sql",
+  "ok": true,
+  "ms": 244
+ }
+]

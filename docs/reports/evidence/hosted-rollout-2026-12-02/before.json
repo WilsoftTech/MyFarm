@@ -1,0 +1,58 @@
+{
+ "at": "2026-12-02T20:42:08.270Z",
+ "version": "17.11",
+ "schemas": [
+  "auth",
+  "extensions",
+  "graphql",
+  "graphql_public",
+  "myfarm_private",
+  "public",
+  "realtime",
+  "storage",
+  "supabase_migrations",
+  "vault"
+ ],
+ "appliedCount": 27,
+ "notInRepo": [
+  "202610240001_poultry_batches"
+ ],
+ "unfinishedOrRolledBack": [],
+ "missing": [
+  "20261121190000_officer_dashboard",
+  "20261121233500_officer_registration_visits",
+  "20261124000100_cooperative_operations",
+  "20261125000100_market_linkages",
+  "20261125000200_market_stock_origin",
+  "20261125000300_market_calendar",
+  "20261129000100_simulation_payments",
+  "20261129000200_payment_receipt_required",
+  "20261130000100_economic_profile",
+  "20261201000100_financing_insurance"
+ ],
+ "tableCount": 48,
+ "nonEmptyTables": {
+  "public.AccountingRecord": "4",
+  "public.AnimalTypeCatalog": "4",
+  "public.AuditEvent": "13",
+  "public.CropCatalog": "14",
+  "public.CropCycle": "1",
+  "public.Enterprise": "2",
+  "public.Farm": "1",
+  "public.FarmMember": "1",
+  "public.Farmer": "1",
+  "public.FarmerProfile": "1",
+  "public.Membership": "1",
+  "public.Organization": "1",
+  "public.PaymentAllocation": "1",
+  "public.PaymentMethod": "3",
+  "public.PaymentRecord": "1",
+  "public.Plot": "1",
+  "public.PoultryBatch": "1",
+  "public.RequestCount": "6",
+  "public.Season": "1",
+  "public.TransactionCategory": "17",
+  "public.User": "1",
+  "public._prisma_migrations": "27"
+ }
+}
