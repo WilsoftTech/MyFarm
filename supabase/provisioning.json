@@ -27,6 +27,7 @@
     "supabase/policies/payments-wallet-runtime.sql",
     "supabase/policies/economic-profile-runtime.sql",
     "supabase/policies/financing-insurance-runtime.sql",
+    "supabase/policies/image-intelligence-runtime.sql",
     "supabase/policies/browser-role-lockdown.sql"
   ]
 }

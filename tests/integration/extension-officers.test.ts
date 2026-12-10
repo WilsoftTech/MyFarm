@@ -1,4 +1,4 @@
-import { afterAll, beforeAll, describe, expect, it } from "vitest";
+import { afterAll, beforeAll, describe, expect, it, vi } from "vitest";
 import { Client } from "pg";
 import { inventoryFixture } from "../support/inventory-fixture";
 import { AuthorizationService } from "@/modules/engineering-foundation/application/authorization";
@@ -124,5 +124,15 @@ describe("Phase 14 explicit assignments and scoped dashboard on real PostgreSQL"
       expect((await next.read(organizationId)).dashboard.counts).toEqual({ myFarmers: 1, visitsToday: 0, followUps: 0, problems: 0 });
       expect((await officer.read(organizationId)).dashboard.counts?.myFarmers).toBe(0);
     } finally { await mine.owner.membership.delete({ where: { userId_organizationId: { userId: nextId, organizationId } } }); }
+  });
+  it("an app server clock ahead of the database still grants, and the officer sees the farm at once", async () => {
+    await reset();
+    // Prisma fills @default(now()) from the app clock; the grant must take its start time from the database instead.
+    vi.useFakeTimers({ toFake: ["Date"], now: Date.now() + 5_000 });
+    try {
+      const granted = await assignments.grant(mine.scope.farmId, command());
+      expect(Date.parse(granted.grantedAt)).toBeLessThan(Date.now() - 1_000);
+      expect((await officer.read(organizationId)).dashboard.counts?.myFarmers).toBe(1);
+    } finally { vi.useRealTimers(); await reset(); }
   });
 });

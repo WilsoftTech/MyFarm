@@ -2,7 +2,7 @@ import "server-only";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import type { PrivateStoragePort } from "../contracts/storage";
 import { FoundationError } from "../domain/errors";
-export function privateStorage(client: SupabaseClient, bucket: string, namespace?: "officer-visits"): PrivateStoragePort {
+export function privateStorage(client: SupabaseClient, bucket: string, namespace?: "officer-visits" | "image-assessments"): PrivateStoragePort {
 return { async signedRead(scope, objectId) {
 // Opaque UUID path is derived from authorized membership; no user-supplied path/bucket.
 const path = scope.organizationId + "/" + (namespace ? namespace + "/" : "") + objectId;

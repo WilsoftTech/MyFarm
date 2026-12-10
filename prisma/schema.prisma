@@ -116,6 +116,9 @@ model User {
   activityRecurrences ActivityRecurrence[]
   cancelledActivities ProductionActivity[] @relation("ActivityCanceller")
   recordPhotos RecordPhoto[]
+  imageAssessments ImageAssessment[]
+  imageSharesMade ImageReviewShare[] @relation("ImageShareSharer")
+  imageSharesWithdrawn ImageReviewShare[] @relation("ImageShareWithdrawer")
   acknowledgedInsights FarmInsight[]
   assistantQuestions AssistantQuestion[]
   voiceExpenseDrafts VoiceExpenseDraft[]
@@ -222,6 +225,7 @@ model Farm {
   productionActivities ProductionActivity[]
   activityRecurrences ActivityRecurrence[]
   recordPhotos RecordPhoto[]
+  imageAssessments ImageAssessment[]
   insights FarmInsight[]
   assistantQuestions AssistantQuestion[]
   voiceExpenseDrafts VoiceExpenseDraft[]
@@ -317,6 +321,7 @@ model OfficerAssignment {
   officer User @relation("AssignedOfficer", fields: [officerId], references: [id], onDelete: Restrict)
   owner User @relation("AssigningOwner", fields: [grantedByOwnerId], references: [id], onDelete: Restrict)
   visits OfficerVisit[]
+  imageShares ImageReviewShare[]
   @@unique([id, farmId, tenantId, officerId])
   @@index([officerId, farmId, validFrom, id])
   @@index([tenantId, farmId, createdAt, id])
@@ -435,6 +440,8 @@ model CropCatalog {
   active Boolean @default(true)
   createdAt DateTime @default(now()) @db.Timestamptz(6)
   cycles CropCycle[]
+  imageAssessments ImageAssessment[]
+  imageKnowledge ImageKnowledgeCoverage[]
   @@index([active, createdAt, id])
 }
 
@@ -482,6 +489,8 @@ model AnimalTypeCatalog {
   active Boolean @default(true)
   createdAt DateTime @default(now()) @db.Timestamptz(6)
   batches PoultryBatch[]
+  imageAssessments ImageAssessment[]
+  imageKnowledge ImageKnowledgeCoverage[]
   @@index([active, createdAt, id])
 }
 model PoultryBatch {
@@ -2031,4 +2040,108 @@ model PartnerCommand {
   @@unique([actorId,requestId])
   @@index([applicationId,farmId,tenantId,actorId])
   @@index([tenantId,farmId,id])
+}
+
+// Phase 20 image based crop intelligence (D-P20-002). An assessment is immutable apart from the one-way photo
+// storage mark; reviews are appended, never edited. Only the SIM_VISION_V1 test adapter produces results.
+/// D-P20-002: which synthetic knowledge entries a release covers for each catalog crop or animal. Global,
+/// versioned reference data seeded by migration, so catalog crops need no crop-specific code (D-P03-012).
+model ImageKnowledgeCoverage {
+  id String @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  knowledgeVersion String @db.VarChar(60)
+  conditionId String @db.VarChar(40)
+  subject String @db.VarChar(10)
+  cropId String? @db.Uuid
+  animalTypeId String? @db.Uuid
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  crop CropCatalog? @relation(fields: [cropId], references: [id], onDelete: Restrict)
+  animalType AnimalTypeCatalog? @relation(fields: [animalTypeId], references: [id], onDelete: Restrict)
+  @@unique([knowledgeVersion, conditionId, subject, cropId], map: "ImageKnowledgeCoverage_crop_key")
+  @@unique([knowledgeVersion, conditionId, subject, animalTypeId], map: "ImageKnowledgeCoverage_animal_key")
+  @@index([knowledgeVersion, subject, cropId], map: "ImageKnowledgeCoverage_crop_lookup_idx")
+  @@index([knowledgeVersion, subject, animalTypeId], map: "ImageKnowledgeCoverage_animal_lookup_idx")
+  @@index([cropId])
+  @@index([animalTypeId])
+}
+model ImageAssessment {
+  id String @id @db.Uuid
+  tenantId String @db.Uuid
+  farmId String @db.Uuid
+  createdBy String @db.Uuid
+  subject String @db.VarChar(10)
+  cropId String? @db.Uuid
+  animalTypeId String? @db.Uuid
+  // Creation snapshot: catalog renaming does not rewrite history.
+  subjectLabel String @db.VarChar(120)
+  contentType String @db.VarChar(40)
+  byteSize Int
+  width Int
+  height Int
+  sha256 String @db.Char(64)
+  qualityHints String[]
+  adapter String @db.VarChar(40)
+  modelVersion String @db.VarChar(60)
+  knowledgeVersion String @db.VarChar(60)
+  rulesVersion String @db.VarChar(40)
+  outcome String @db.VarChar(24)
+  reason String? @db.VarChar(24)
+  candidates Json
+  riskClass String @db.VarChar(12)
+  reviewRecommended Boolean
+  storedAt DateTime? @db.Timestamptz(6)
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  farm Farm @relation(fields: [farmId, tenantId], references: [id, tenantId], onDelete: Restrict)
+  creator User @relation(fields: [createdBy], references: [id], onDelete: Restrict)
+  crop CropCatalog? @relation(fields: [cropId], references: [id], onDelete: Restrict)
+  animalType AnimalTypeCatalog? @relation(fields: [animalTypeId], references: [id], onDelete: Restrict)
+  shares ImageReviewShare[]
+  @@unique([id, farmId, tenantId])
+  @@index([tenantId, farmId, createdAt, id])
+  @@index([farmId, tenantId])
+  @@index([createdBy])
+  @@index([cropId])
+  @@index([animalTypeId])
+}
+
+// The farm owner's explicit, revocable choice to show one assessment and its photo to one assigned officer.
+model ImageReviewShare {
+  id String @id @db.Uuid
+  tenantId String @db.Uuid
+  farmId String @db.Uuid
+  assessmentId String @db.Uuid
+  assignmentId String @db.Uuid
+  officerId String @db.Uuid
+  sharedBy String @db.Uuid
+  revokedAt DateTime? @db.Timestamptz(6)
+  revokedBy String? @db.Uuid
+  version Int @default(1)
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  updatedAt DateTime @default(now()) @updatedAt @db.Timestamptz(6)
+  assessment ImageAssessment @relation(fields: [assessmentId, farmId, tenantId], references: [id, farmId, tenantId], onDelete: Restrict)
+  assignment OfficerAssignment @relation(fields: [assignmentId, farmId, tenantId, officerId], references: [id, farmId, tenantId, officerId], onDelete: Restrict)
+  sharer User @relation("ImageShareSharer", fields: [sharedBy], references: [id], onDelete: Restrict)
+  withdrawer User? @relation("ImageShareWithdrawer", fields: [revokedBy], references: [id], onDelete: Restrict)
+  reviews ImageReview[]
+  @@unique([id, assessmentId, farmId, tenantId, officerId])
+  @@index([officerId, createdAt, id])
+  @@index([assessmentId, farmId, tenantId])
+  @@index([assignmentId, farmId, tenantId, officerId])
+  @@index([tenantId, farmId, createdAt, id])
+  @@index([sharedBy])
+  @@index([revokedBy])
+}
+
+model ImageReview {
+  id String @id @db.Uuid
+  tenantId String @db.Uuid
+  farmId String @db.Uuid
+  assessmentId String @db.Uuid
+  shareId String @db.Uuid
+  reviewerId String @db.Uuid
+  outcome String @db.VarChar(32)
+  note String @db.VarChar(1000)
+  createdAt DateTime @default(now()) @db.Timestamptz(6)
+  share ImageReviewShare @relation(fields: [shareId, assessmentId, farmId, tenantId, reviewerId], references: [id, assessmentId, farmId, tenantId, officerId], onDelete: Restrict)
+  @@index([shareId, assessmentId, farmId, tenantId, reviewerId])
+  @@index([tenantId, farmId, createdAt, id])
 }

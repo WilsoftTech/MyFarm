@@ -30,6 +30,9 @@ describe("which limit a request counts against", () => {
     expect(requestActionFor("POST", "/api/v1/sync/push", false)).toBe("SYNC_PUSH");
     expect(requestActionFor("GET", "/api/v1/sync/pull", false)).toBe("SYNC_PULL");
     expect(requestActionFor("POST", farm + "/photos", false)).toBe("PHOTO_UPLOAD");
+    expect(requestActionFor("POST", farm + "/image-assessments", false)).toBe("PHOTO_UPLOAD");
+    expect(requestActionFor("POST", farm + "/image-shares", false)).toBe("SAVE");
+    expect(requestActionFor("POST", "/api/v1/agent/image-reviews", false)).toBe("SAVE");
     expect(requestActionFor("GET", farm + "/accounting/summary/export", false)).toBe("MONEY_EXPORT");
     expect(requestActionFor("GET", farm + "/export", false)).toBe("FARM_EXPORT");
     expect(requestActionFor("POST", "/api/v1/scopes/" + crypto.randomUUID() + "/pilot/cohorts", false)).toBe("PILOT_STAFF");
@@ -43,6 +46,8 @@ describe("which limit a request counts against", () => {
     expect(requestActionFor("GET", farm + "/accounting/records", false)).toBeNull();
     expect(requestActionFor("GET", farm + "/photos", false)).toBeNull();
     expect(requestActionFor("POST", farm + "/photos/" + crypto.randomUUID() + "/view", false)).toBeNull();
+    expect(requestActionFor("POST", farm + "/image-assessments/" + crypto.randomUUID() + "/view", false)).toBeNull();
+    expect(requestActionFor("POST", "/api/v1/agent/image-reviews/" + crypto.randomUUID() + "/view", false)).toBeNull();
     expect(requestActionFor("POST", "/api/v1/scopes/a/files/b", false)).toBeNull();
     expect(requestActionFor("DELETE", "/api/v1/session", false)).toBeNull();
     expect(requestActionFor("POST", "/farms/x/accounting", false)).toBeNull();

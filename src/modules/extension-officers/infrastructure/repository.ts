@@ -89,7 +89,10 @@ export function officerRepository(db: PrismaClient) {
           if (!row) throw new FoundationError("CONFLICT");
           return view(row);
         }
-        return view(await tx.officerAssignment.create({ data: { id, tenantId: farm.tenantId, farmId, farmerId: farm.ownerFarmerId, officerId: command.officerId, grantedByOwnerId: actorId, permissions: [...command.permissions].sort(), requestHash: digest } }));
+        // Prisma fills @default(now()) from the app server's clock; the policy and every read compare validFrom with the
+        // database clock, so take the grant time from the database (an app clock even 1 ms ahead was refused by RLS).
+        const validFrom = await clock(tx);
+        return view(await tx.officerAssignment.create({ data: { id, tenantId: farm.tenantId, farmId, farmerId: farm.ownerFarmerId, officerId: command.officerId, grantedByOwnerId: actorId, permissions: [...command.permissions].sort(), requestHash: digest, validFrom } }));
       }); } catch (error) {
         if (error instanceof Prisma.PrismaClientKnownRequestError && error.code === "P2002") throw new FoundationError("CONFLICT");
         throw error;
